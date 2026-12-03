@@ -148,6 +148,24 @@ Vite serves the app on your computer and proxies `/api` and `/ws` to the box. `n
 
 **Why there is no service worker:** a service worker (true offline PWA) needs HTTPS, and the box serves plain HTTP on its own network. The app has a web manifest and icon, so "Add to Home Screen" works. The box itself is the "offline" copy.
 
+### Making a change
+
+Changes reach `main` through a pull request that merges itself when CI's `ci-ok` check passes. Make a branch from `main`, check the change locally, open a pull request and run `gh pr merge --auto --merge`. If a check fails, fix it on the same branch. The repository [README](../README.md#making-changes) has the steps.
+
+Before pushing a firmware change:
+
+- **Web app** (`web/` or `data/`): run `npm ci` and `npm run build` in `web/`, then commit the regenerated `data/www`. CI rebuilds the app and fails if the committed `data/www` doesn't match the build.
+- **Firmware** (anything else under `firmware/`): build the configurations your change affects. A change to `main/board.h` or `app_main.c` affects all four, and one to the drive code affects both drives. CI builds all four with ESP-IDF v5.4.1 for the esp32c6:
+
+  ```sh
+  idf.py -B build/mg90s-xiao    -D SDKCONFIG=build/mg90s-xiao/sdkconfig    -D SDKCONFIG_DEFAULTS="sdkconfig.defaults" build
+  idf.py -B build/n20-xiao      -D SDKCONFIG=build/n20-xiao/sdkconfig      -D SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.n20" build
+  idf.py -B build/n20-supermini -D SDKCONFIG=build/n20-supermini/sdkconfig -D SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.n20;sdkconfig.supermini" build
+  idf.py -B build/xiao-bare     -D SDKCONFIG=build/xiao-bare/sdkconfig     -D SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.xiao-bare" build
+  ```
+
+A change to only this README or `AGENTS.md` skips the firmware builds in CI.
+
 ## Stories
 
 A **playlist** (`/data/playlists/<name>.json`) is an ordered list of up to 16 story names. Play one with `POST /api/play {"playlist":"<name>"}` or from the Stories tab. It plays each story once, in order, then starts again; stories missing from the box are skipped. The loop flag and rest settings don't apply inside a playlist. Double-press or `POST /api/next` skips to the next story, and Stop ends the playlist. In the editor, changing a story's or playlist's name before Save saves a copy and leaves the original alone.
