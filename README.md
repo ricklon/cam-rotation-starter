@@ -40,9 +40,21 @@ drives/
 firmware/     ESP-IDF firmware and the Vite web app it serves (shared by all drives)
 hardware/     fastener list and McMaster STEP models (shared)
 classroom/    how stories work, example stories, teaching notes (shared)
+.github/      CI workflow, the docs check script, issue templates
 ```
 
 Each drive folder is self-contained: its `cad/` and `docs/` sit side by side, so the scripts and links inside it work the same way for every drive.
+
+## Making changes
+
+Every change reaches `main` through a pull request, and merges only when CI's `ci-ok` check passes.
+
+1. Make a branch from the latest `main`, for one change: a fix, a doc update, a CAD revision.
+2. Check it locally: run `python .github/scripts/check_docs.py` for any change. After a web app change, also run `npm run build` in `firmware/web` and commit the regenerated `firmware/data/www`. After a firmware change, also build the firmware ([firmware/README.md](firmware/README.md#build-and-flash)).
+3. Push, open a pull request to `main`, and turn on auto-merge: `gh pr merge --auto --merge`. When `ci-ok` passes, the pull request merges itself and its branch is deleted.
+4. If a check fails, fix it on the same branch and push again. Auto-merge waits for the new run.
+
+CI only runs what a change touches. The docs check (links, anchors, story JSON, wire IDs) runs every time. The web app build runs when `firmware/web/` or `firmware/data/` changes, and the four firmware builds when `firmware/` changes. A docs- or CAD-only pull request is checked in under a minute. The details are in [AGENTS.md](AGENTS.md#checks).
 
 ## Versions
 
