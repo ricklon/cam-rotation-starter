@@ -76,6 +76,8 @@ jobs:
           cache-dependency-path: firmware/web/package-lock.json
       - name: Install
         run: npm ci --no-audit --no-fund
+      - name: Type-check (tsc --checkJs over src/main.js)
+        run: npm run check
       - name: Build (vite build, then tools/pack_web.mjs gzips dist into data/www)
         run: npm run build
       - name: Committed data/www matches the build
