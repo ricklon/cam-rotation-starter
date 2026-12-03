@@ -154,7 +154,7 @@ Changes reach `main` through a pull request that merges itself when CI's `ci-ok`
 
 Before pushing a firmware change:
 
-- **Web app** (`web/` or `data/`): run `npm ci` and `npm run build` in `web/`, then commit the regenerated `data/www`. CI rebuilds the app and fails if the committed `data/www` doesn't match the build.
+- **Web app** (`web/` or `data/`): run `npm ci`, `npm run check` and `npm run build` in `web/`, then commit the regenerated `data/www`. CI runs the same type check, rebuilds the app, and fails if the committed `data/www` doesn't match the build.
 - **Firmware** (anything else under `firmware/`): build the configurations your change affects. A change to `main/board.h` or `app_main.c` affects all four, and one to the drive code affects both drives. CI builds all four with ESP-IDF v5.4.1 for the esp32c6:
 
   ```sh

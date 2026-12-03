@@ -50,7 +50,7 @@ Each drive folder is self-contained: its `cad/` and `docs/` sit side by side, so
 Every change reaches `main` through a pull request, and merges only when CI's `ci-ok` check passes.
 
 1. Make a branch from the latest `main`, for one change: a fix, a doc update, a CAD revision.
-2. Check it locally: run `python .github/scripts/check_docs.py` for any change. After a web app change, also run `npm run build` in `firmware/web` and commit the regenerated `firmware/data/www`. After a firmware change, also build the firmware ([firmware/README.md](firmware/README.md#build-and-flash)).
+2. Check it locally: run `python .github/scripts/check_docs.py` for any change. After a web app change, also run `npm run check` and `npm run build` in `firmware/web` and commit the regenerated `firmware/data/www`. After a firmware change, also build the firmware ([firmware/README.md](firmware/README.md#build-and-flash)).
 3. Push, open a pull request to `main`, and turn on auto-merge: `gh pr merge --auto --merge`. When `ci-ok` passes, the pull request merges itself and its branch is deleted.
 4. If a check fails, fix it on the same branch and push again. Auto-merge waits for the new run.
 
