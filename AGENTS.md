@@ -26,6 +26,17 @@ There is one folder per drive version under `drives/` (`mg90s`, `n20`). Each has
 - The pod's interior is 23 × 34 × 22 mm; check clearances (Fusion interference or boolean intersection) after moving anything inside it.
 - In Fusion, moving occurrences in a parametric design needs `design.snapshots.add()` afterwards, or a later parameter change resets their positions.
 
+## Checks
+
+CI (`.github/workflows/ci.yml`) runs on every pull request to `main`, on pushes to `main`, and by hand (Actions → CI → Run workflow, which forces every job):
+
+- **Docs**, always: `python .github/scripts/check_docs.py` (standard library only; run it locally too). Relative Markdown links and `#anchor`s resolve (GitHub heading slugs), story JSON in `classroom/` parses, and each drive's `docs/cut-list.csv` has the same wire IDs as the wire tables in its `docs/wiring.md`.
+- **Web**, when `firmware/web/` or `firmware/data/` changed: `npm run build` in `firmware/web`, then a check that the committed `firmware/data/www` matches the build. Commit the regenerated bundle with any web change.
+- **Firmware**, when anything under `firmware/` changed except its `README.md` and `AGENTS.md`: `idf.py build` in `espressif/idf:v5.4.1` for esp32c6, for the four documented configurations (default MG90S/XIAO, `sdkconfig.n20`, `sdkconfig.n20` + `sdkconfig.supermini`, `sdkconfig.xiao-bare`).
+- **`ci-ok`**, always: fails if any job that ran failed or was cancelled; skipped jobs pass. Make this the one required check, so docs- and CAD-only pull requests aren't left waiting on a skipped build.
+
+Changing only the workflow doesn't trigger the web or firmware jobs; run it by hand to exercise them.
+
 ## Versions
 
 - Tag a drive's releases `vMAJOR.MINOR-<drive>` (e.g. `v1.0-mg90s`), and note in that drive's `cad/README.md` which Fusion document and version the tag matches.
