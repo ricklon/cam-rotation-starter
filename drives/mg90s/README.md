@@ -18,6 +18,7 @@ The original Cam Rotation Starter drive: an MG90S continuous-rotation micro serv
 | Build it | [docs/assembly.md](docs/assembly.md) |
 | Flash the firmware | [firmware/README.md](../../firmware/README.md) |
 | Change the design | [cad/README.md](cad/README.md) |
+| See what's planned for rev B | [docs/change-request-rev-b.md](docs/change-request-rev-b.md) |
 | Look up a screw | [hardware/README.md](../../hardware/README.md) |
 
 ## Quick start
