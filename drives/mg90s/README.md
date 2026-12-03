@@ -27,7 +27,7 @@ The original Cam Rotation Starter drive: an MG90S continuous-rotation micro serv
 2. **Wire** the electronics from the [schematic](docs/images/schematic.svg) and [wire list](docs/wiring.md). Set the PD board to 5 V and check it with a meter before connecting anything.
 3. **Flash** the firmware (from the repository root):
    ```sh
-   cd firmware/web && npm install && npm run build && cd ..
+   cd firmware/web && npm ci && npm run build && cd ..
    idf.py set-target esp32c6 && idf.py build
    idf.py -p /dev/cu.usbmodemXXXX flash
    ```

@@ -26,6 +26,26 @@ There is one folder per drive version under `drives/` (`mg90s`, `n20`). Each has
 - The pod's interior is 23 × 34 × 22 mm; check clearances (Fusion interference or boolean intersection) after moving anything inside it.
 - In Fusion, moving occurrences in a parametric design needs `design.snapshots.add()` afterwards, or a later parameter change resets their positions.
 
+## Checks
+
+CI (`.github/workflows/ci.yml`) runs on every pull request to `main`, on pushes to `main`, and by hand (Actions → CI → Run workflow, which forces every job):
+
+- **Docs**, always: `python .github/scripts/check_docs.py` (standard library only; run it locally too). Relative Markdown links and `#anchor`s resolve (GitHub heading slugs), story JSON in `classroom/` parses, and each drive's `docs/cut-list.csv` has the same wire IDs as the wire tables in its `docs/wiring.md`.
+- **Web**, when `firmware/web/` or `firmware/data/` changed: `npm run check` (TypeScript over `src/main.js`) and `npm run build` in `firmware/web`, then a check that the committed `firmware/data/www` matches the build. Commit the regenerated bundle with any web change.
+- **Firmware**, when anything under `firmware/` changed except its `README.md` and `AGENTS.md`: `idf.py build` in `espressif/idf:v5.4.1` for esp32c6, for the four documented configurations (default MG90S/XIAO, `sdkconfig.n20`, `sdkconfig.n20` + `sdkconfig.supermini`, `sdkconfig.xiao-bare`).
+- **`ci-ok`**, always: fails if any job that ran failed or was cancelled; skipped jobs pass. It is the one required check on `main`, so docs- and CAD-only pull requests aren't left waiting on a skipped build.
+
+Changing only the workflow doesn't trigger the web or firmware jobs; run it by hand to exercise them.
+
+### Getting a change into `main`
+
+`main` is protected: a pull request merges only when `ci-ok` passes. The branch doesn't need to be up to date with `main`, and no review is required. Admins can bypass the rule, but don't, short of an emergency.
+
+1. Branch from the latest `main`, one change per branch: a fix, a doc update, a CAD revision.
+2. Before pushing, run the checks that apply locally: `check_docs.py` always; `npm run build` in `firmware/web` after a web change (commit the regenerated `firmware/data/www`); a firmware build after a firmware change.
+3. Push and open a pull request to `main`, then turn on auto-merge with a merge commit: `gh pr merge --auto --merge`. It merges itself when `ci-ok` is green, and GitHub deletes the branch.
+4. If a check fails, fix it on the same branch and push; auto-merge stays on and waits for the new run.
+
 ## Versions
 
 - Tag a drive's releases `vMAJOR.MINOR-<drive>` (e.g. `v1.0-mg90s`), and note in that drive's `cad/README.md` which Fusion document and version the tag matches.

@@ -1,0 +1,179 @@
+# CI for cam-rotation-starter.
+#
+# Always starts (no workflow-level `paths:`), so the `ci-ok` job always reports.
+# `changes` works out which areas a change touches; the web and firmware jobs
+# run only when theirs did. `ci-ok` is the one job to make a required check:
+# it fails if any job that ran failed or was cancelled, and treats skipped
+# jobs as passing, so docs- or CAD-only pull requests don't wait on a build.
+# Run it by hand (Actions → CI → Run workflow) to force every job.
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read # dorny/paths-filter lists a pull request's files
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  changes:
+    name: Changed areas
+    runs-on: ubuntu-latest
+    outputs:
+      web: ${{ github.event_name == 'workflow_dispatch' || steps.filter.outputs.web == 'true' }}
+      firmware: ${{ github.event_name == 'workflow_dispatch' || steps.filter.outputs.firmware == 'true' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: github.event_name != 'workflow_dispatch'
+      - uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
+        id: filter
+        if: github.event_name != 'workflow_dispatch'
+        with:
+          # A file counts for a filter only if it matches every pattern in it
+          # (needed for the `!` exclusions below).
+          predicate-quantifier: every
+          filters: |
+            web:
+              - 'firmware/{web,data}/**'
+            firmware:
+              - 'firmware/**'
+              - '!firmware/README.md'
+              - '!firmware/AGENTS.md'
+
+  docs:
+    name: Docs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Links, anchors, story JSON, wire IDs
+        run: python .github/scripts/check_docs.py
+
+  web:
+    name: Web app
+    needs: changes
+    if: needs.changes.outputs.web == 'true'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: firmware/web
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: firmware/web/package-lock.json
+      - name: Install
+        run: npm ci --no-audit --no-fund
+      - name: Type-check (tsc --checkJs over src/main.js)
+        run: npm run check
+      - name: Build (vite build, then tools/pack_web.mjs gzips dist into data/www)
+        run: npm run build
+      - name: Committed data/www matches the build
+        working-directory: firmware
+        # Compares file lists and decompressed contents, so the gzip header's
+        # OS byte (which differs between platforms) doesn't matter.
+        run: |
+          status=0
+          git ls-files data/www | sort > /tmp/committed
+          find data/www -type f | sort > /tmp/built
+          if ! diff -u /tmp/committed /tmp/built; then
+            echo "::error::firmware/data/www has different files from the build (- committed, + built)."
+            status=1
+          fi
+          for f in $(comm -12 /tmp/committed /tmp/built); do
+            if ! cmp -s <(git show "HEAD:firmware/$f" | gzip -dc) <(gzip -dc "$f"); then
+              echo "::error file=firmware/$f::differs from the build"
+              status=1
+            fi
+          done
+          if [ $status -ne 0 ]; then
+            echo "Run 'npm run build' in firmware/web and commit firmware/data/www."
+          fi
+          exit $status
+
+  firmware:
+    # A plain name: GitHub appends the matrix value, "Firmware (n20-xiao)",
+    # and shows just "Firmware" when the job is skipped. An expression here
+    # would show unexpanded on a skipped job.
+    name: Firmware
+    needs: changes
+    if: needs.changes.outputs.firmware == 'true'
+    runs-on: ubuntu-latest
+    # The version firmware/README.md says the firmware is tested with.
+    container: espressif/idf:v5.4.1
+    strategy:
+      fail-fast: false
+      matrix:
+        # One axis only, so the appended name stays short; the Build step
+        # maps each to its sdkconfig fragments (see firmware/README.md).
+        config: [mg90s-xiao, n20-xiao, n20-supermini, xiao-bare]
+    env:
+      IDF_TARGET: esp32c6
+      IDF_CCACHE_ENABLE: '1'
+      CCACHE_DIR: ${{ github.workspace }}/.ccache
+    defaults:
+      run:
+        shell: bash
+        working-directory: firmware
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Restore managed components
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: firmware/managed_components
+          key: idf-components-v5.4.1-${{ hashFiles('firmware/main/idf_component.yml') }}
+      - name: Restore ccache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .ccache
+          key: ccache-v5.4.1-${{ matrix.config }}-${{ github.sha }}
+          restore-keys: ccache-v5.4.1-${{ matrix.config }}-
+      - name: Build
+        env:
+          CONFIG: ${{ matrix.config }}
+        run: |
+          case "$CONFIG" in
+            mg90s-xiao)    defaults="sdkconfig.defaults" ;;
+            n20-xiao)      defaults="sdkconfig.defaults;sdkconfig.n20" ;;
+            n20-supermini) defaults="sdkconfig.defaults;sdkconfig.n20;sdkconfig.supermini" ;;
+            xiao-bare)     defaults="sdkconfig.defaults;sdkconfig.xiao-bare" ;;
+            *) echo "::error::Unknown config $CONFIG"; exit 1 ;;
+          esac
+          # The checkout belongs to the runner's user, not the container's root.
+          git config --global --add safe.directory '*'
+          . "$IDF_PATH/export.sh" > /dev/null
+          idf.py -B "build/$CONFIG" \
+            -D SDKCONFIG="build/$CONFIG/sdkconfig" \
+            -D SDKCONFIG_DEFAULTS="$defaults" \
+            build
+      - name: ccache stats
+        if: always()
+        run: ccache -s || true
+
+  ci-ok:
+    name: ci-ok
+    needs: [changes, docs, web, firmware]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: All jobs that ran passed
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+        run: |
+          echo "$RESULTS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
+          if echo "$RESULTS" | jq -e '[.[].result] | any(. == "failure" or . == "cancelled")' > /dev/null; then
+            echo "::error::A required job failed or was cancelled."
+            exit 1
+          fi
