@@ -1,0 +1,538 @@
+{
+ "ops": [
+  {
+   "i": 92,
+   "name": "Extrude1",
+   "type": "ExtrudeFeature",
+   "comp": "Fit_Test_Coupon",
+   "plane": {
+    "origin": [
+     -250.0,
+     -200.0,
+     -10.4
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Coupon outline",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          0.0,
+          12.999999999999998
+         ],
+         [
+          0.0,
+          -32.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          0.0,
+          -32.0
+         ],
+         [
+          80.0,
+          -32.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          80.0,
+          -32.0
+         ],
+         [
+          80.0,
+          12.999999999999998
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          80.0,
+          13.0
+         ],
+         [
+          0.0,
+          12.999999999999998
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 6.000000000000001
+   },
+   "participants": [],
+   "bodies": [
+    "Fit_Test_Coupon"
+   ],
+   "vols": {
+    "Fit_Test_Coupon": 21600.0
+   }
+  },
+  {
+   "i": 94,
+   "name": "Extrude2",
+   "type": "ExtrudeFeature",
+   "comp": "Fit_Test_Coupon",
+   "plane": {
+    "origin": [
+     -250.0,
+     -200.0,
+     -10.4
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "3/4 in bore test",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         14.000000000000002,
+         0.0
+        ],
+        "r": 9.574999999999998
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         40.0,
+         0.0
+        ],
+        "r": 9.675000000000002
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         66.0,
+         0.0
+        ],
+        "r": 9.775
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 6.000000000000001
+   },
+   "participants": [
+    "Fit_Test_Coupon"
+   ],
+   "bodies": [
+    "Fit_Test_Coupon"
+   ],
+   "vols": {
+    "Fit_Test_Coupon": 16306.349619857085
+   }
+  },
+  {
+   "i": 96,
+   "name": "Extrude3",
+   "type": "ExtrudeFeature",
+   "comp": "Fit_Test_Coupon",
+   "plane": {
+    "origin": [
+     -250.0,
+     -200.0,
+     -10.4
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "1/4 in bore test",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         8.0,
+         -22.0
+        ],
+        "r": 3.225
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         18.0,
+         -22.0
+        ],
+        "r": 3.3250000000000024
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         28.000000000000004,
+         -22.0
+        ],
+        "r": 3.424999999999998
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 6.000000000000001
+   },
+   "participants": [
+    "Fit_Test_Coupon"
+   ],
+   "bodies": [
+    "Fit_Test_Coupon"
+   ],
+   "vols": {
+    "Fit_Test_Coupon": 15680.791763683445
+   }
+  },
+  {
+   "i": 98,
+   "name": "Extrude4",
+   "type": "ExtrudeFeature",
+   "comp": "Fit_Test_Coupon",
+   "plane": {
+    "origin": [
+     -250.0,
+     -200.0,
+     -10.4
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Spline pocket test",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         42.0,
+         -22.0
+        ],
+        "r": 2.350000000000003
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         60.0,
+         -22.0
+        ],
+        "r": 2.450000000000001
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         51.00000000000001,
+         -22.0
+        ],
+        "r": 2.400000000000002
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         69.0,
+         -22.0
+        ],
+        "r": 2.5
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 2.8
+   },
+   "participants": [
+    "Fit_Test_Coupon"
+   ],
+   "bodies": [
+    "Fit_Test_Coupon"
+   ],
+   "vols": {
+    "Fit_Test_Coupon": 15473.767090997175
+   }
+  },
+  {
+   "i": 100,
+   "name": "Extrude5",
+   "type": "ExtrudeFeature",
+   "comp": "Fit_Test_Coupon",
+   "plane": {
+    "origin": [
+     -250.0,
+     -200.0,
+     -10.4
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Tight-end notch",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          6.000000000000001,
+          13.0
+         ],
+         [
+          0.0,
+          7.000000000000001
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          0.0,
+          13.0
+         ],
+         [
+          6.000000000000001,
+          13.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          0.0,
+          7.000000000000001
+         ],
+         [
+          0.0,
+          13.0
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 6.000000000000001
+   },
+   "participants": [
+    "Fit_Test_Coupon"
+   ],
+   "bodies": [
+    "Fit_Test_Coupon"
+   ],
+   "vols": {
+    "Fit_Test_Coupon": 15365.767090997173
+   }
+  },
+  {
+   "i": 101,
+   "name": "Chamfer1",
+   "type": "ChamferFeature",
+   "comp": "Fit_Test_Coupon",
+   "sets": [
+    {
+     "type": "EqualDistanceChamferEdgeSet",
+     "edges": [
+      {
+       "p": [
+        -247.77999999999997,
+        -190.78,
+        -10.4
+       ],
+       "body": "Fit_Test_Coupon"
+      },
+      {
+       "p": [
+        -197.38,
+        -187.0,
+        -10.4
+       ],
+       "body": "Fit_Test_Coupon"
+      },
+      {
+       "p": [
+        -170.0,
+        -215.35,
+        -10.4
+       ],
+       "body": "Fit_Test_Coupon"
+      },
+      {
+       "p": [
+        -220.39999999999998,
+        -232.0,
+        -10.4
+       ],
+       "body": "Fit_Test_Coupon"
+      },
+      {
+       "p": [
+        -250.0,
+        -207.42999999999998,
+        -10.4
+       ],
+       "body": "Fit_Test_Coupon"
+      }
+     ],
+     "d": 0.4000000000000001
+    }
+   ],
+   "vols": {
+    "Fit_Test_Coupon": 15346.129941599229
+   }
+  }
+ ],
+ "warns": [],
+ "finals": {
+  "Fit_Test_Coupon": {
+   "vol": 15346.129941599229,
+   "faces": 26,
+   "bbox": [
+    [
+     -250.0,
+     -232.0,
+     -10.4
+    ],
+    [
+     -170.0,
+     -187.0,
+     -4.3999999999999995
+    ]
+   ]
+  }
+ }
+}

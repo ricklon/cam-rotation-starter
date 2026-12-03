@@ -1,0 +1,935 @@
+{
+ "ops": [
+  {
+   "i": 276,
+   "name": "Extrude1",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     4.200000000000001
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Sketch1",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 6.325000000000001
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 24.000000000000004
+   },
+   "participants": [],
+   "bodies": [
+    "Adapter_Clamp_025"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 3016.3530624543087
+   }
+  },
+  {
+   "i": 279,
+   "name": "Extrude2",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     10.200000000000003
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Sketch2",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 3.325
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 18.0
+   },
+   "participants": [
+    "Adapter_Clamp_025"
+   ],
+   "bodies": [
+    "Adapter_Clamp_025"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2391.1721973991494
+   }
+  },
+  {
+   "i": 281,
+   "name": "Extrude3",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     4.200000000000001
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Sketch3",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 2.5
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 2.8
+   },
+   "participants": [
+    "Adapter_Clamp_025"
+   ],
+   "bodies": [
+    "Adapter_Clamp_025"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2336.1943259613304
+   }
+  },
+  {
+   "i": 283,
+   "name": "Extrude4",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     4.200000000000001
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Sketch4",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 1.1
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 6.000000000000001
+   },
+   "participants": [
+    "Adapter_Clamp_025"
+   ],
+   "bodies": [
+    "Adapter_Clamp_025"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2324.030079206631
+   }
+  },
+  {
+   "i": 288,
+   "name": "Extrude6",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     10.200000000000003
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Horn screw counterbore",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 2.25
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": -1.5000000000000002
+   },
+   "participants": [
+    "Adapter_Clamp_025"
+   ],
+   "bodies": [
+    "Adapter_Clamp_025"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2305.8756006597
+   }
+  },
+  {
+   "i": 291,
+   "name": "Chamfer1",
+   "type": "ChamferFeature",
+   "comp": "Adapter_Clamp_025",
+   "sets": [
+    {
+     "type": "EqualDistanceChamferEdgeSet",
+     "edges": [
+      {
+       "p": [
+        4.329760444998957,
+        -4.610726568440428,
+        4.200000000000001
+       ],
+       "body": "Adapter_Clamp_025"
+      },
+      {
+       "p": [
+        1.711367764821722,
+        -1.8224215685535285,
+        4.200000000000001
+       ],
+       "body": "Adapter_Clamp_025"
+      }
+     ],
+     "d": 0.4000000000000001
+    }
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2301.4396718328303
+   }
+  },
+  {
+   "i": 292,
+   "name": "Chamfer2",
+   "type": "ChamferFeature",
+   "comp": "Adapter_Clamp_025",
+   "sets": [
+    {
+     "type": "EqualDistanceChamferEdgeSet",
+     "edges": [
+      {
+       "p": [
+        2.2761191272128904,
+        2.4238206861761933,
+        28.200000000000003
+       ],
+       "body": "Adapter_Clamp_025"
+      }
+     ],
+     "d": 0.6
+    }
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2297.452990755425
+   }
+  },
+  {
+   "i": 299,
+   "name": "Clamp ring (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     10.200000000000003
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Clamp ring",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 10.0
+       }
+      ]
+     },
+     {
+      "outer": false,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 3.325
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "join",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 18.0
+   },
+   "participants": [
+    "Adapter_Clamp_025"
+   ],
+   "bodies": [
+    "Adapter_Clamp_025"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 5694.041651453486
+   }
+  },
+  {
+   "i": 301,
+   "name": "Clamp gap (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     10.200000000000003
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Clamp gap",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          16.0,
+          -0.75
+         ],
+         [
+          16.0,
+          0.75
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          16.0,
+          0.75
+         ],
+         [
+          -16.0,
+          0.75
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -16.0,
+          0.75
+         ],
+         [
+          -16.0,
+          -0.75
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -16.0,
+          -0.75
+         ],
+         [
+          16.0,
+          -0.75
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 19.0
+   },
+   "participants": [
+    "Adapter_Clamp_025"
+   ],
+   "bodies": [
+    "Adapter_Clamp_025"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 5332.563936605384
+   }
+  },
+  {
+   "i": 303,
+   "name": "Cap relief (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     10.200000000000003
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Cap relief",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -16.0,
+          16.0
+         ],
+         [
+          -16.0,
+          0.7499999999999996
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -16.0,
+          0.7499999999999996
+         ],
+         [
+          16.0,
+          0.75
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          16.0,
+          0.75
+         ],
+         [
+          16.0,
+          16.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          16.0,
+          16.0
+         ],
+         [
+          -16.0,
+          16.0
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 0.5
+   },
+   "participants": [
+    "Adapter_Clamp_025"
+   ],
+   "bodies": [
+    "Adapter_Clamp_025",
+    "Clamp_025 cap"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2998.459838326314,
+    "Clamp_025 cap": 2269.267873326846
+   }
+  },
+  {
+   "i": 311,
+   "name": "Clamp clearance (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     4.200000000000001
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "Clamp clearance",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         5.6,
+         -15.250000000000002
+        ],
+        "r": 1.7000000000000004
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         -5.6,
+         -15.250000000000002
+        ],
+        "r": 1.7000000000000004
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 20.0
+   },
+   "participants": [
+    "Clamp_025 cap"
+   ],
+   "bodies": [
+    "Clamp_025 cap"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2998.459838326314,
+    "Clamp_025 cap": 2133.1147149510875
+   }
+  },
+  {
+   "i": 315,
+   "name": "Clamp pilots (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     4.200000000000001
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "Clamp pilots",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         5.6,
+         -15.250000000000002
+        ],
+        "r": 1.25
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         -5.6,
+         -15.250000000000002
+        ],
+        "r": 1.25
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": -7.5
+   },
+   "participants": [
+    "Adapter_Clamp_025"
+   ],
+   "bodies": [
+    "Adapter_Clamp_025"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2932.2318593104314,
+    "Clamp_025 cap": 2133.1147149510875
+   }
+  },
+  {
+   "i": 470,
+   "name": "Clamp counterbores (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     4.0,
+     4.200000000000001
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "Clamp counterbores",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         5.6,
+         -15.250000000000002
+        ],
+        "r": 2.8999999999999995
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         -5.6,
+         -15.250000000000002
+        ],
+        "r": 2.9
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 20.0
+   },
+   "participants": [
+    "Clamp_025 cap"
+   ],
+   "bodies": [
+    "Clamp_025 cap"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2932.2318593104314,
+    "Clamp_025 cap": 1993.6192309776302
+   }
+  },
+  {
+   "i": 471,
+   "name": "Clamp countersinks (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Adapter_Clamp_025",
+   "plane": {
+    "origin": [
+     0.0,
+     4.0,
+     4.200000000000001
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "Clamp counterbores",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         5.6,
+         -15.250000000000002
+        ],
+        "r": 2.8999999999999995
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         -5.6,
+         -15.250000000000002
+        ],
+        "r": 2.9
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": -1.1999999999999997
+   },
+   "taper": -45.0,
+   "participants": [
+    "Clamp_025 cap"
+   ],
+   "bodies": [
+    "Clamp_025 cap"
+   ],
+   "vols": {
+    "Adapter_Clamp_025": 2932.2318593104314,
+    "Clamp_025 cap": 1974.618878608714
+   }
+  }
+ ],
+ "warns": [],
+ "finals": {
+  "Adapter_Clamp_025": {
+   "vol": 2932.2318593104314,
+   "faces": 20,
+   "bbox": [
+    [
+     -9.971835337589566,
+     -10.0,
+     4.200000000000001
+    ],
+    [
+     9.971835337589566,
+     6.325000000000001,
+     28.200000000000003
+    ]
+   ]
+  },
+  "Clamp_025 cap": {
+   "vol": 1974.618878608714,
+   "faces": 12,
+   "bbox": [
+    [
+     -9.971835337589566,
+     0.75,
+     10.700000000000003
+    ],
+    [
+     9.971835337589566,
+     10.0,
+     28.200000000000003
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "Adapter_075": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Adapter_075.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.4200000000000001,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Adapter_075"
+  ]
+ },
+ "Adapter_025": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Adapter_025.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.4200000000000001,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Adapter_025"
+  ]
+ },
+ "Servo_Mount": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Servo_Mount.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Servo_Mount"
+  ]
+ },
+ "Bushing_025": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Bushing_025.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   -1.2246467991473532e-16,
+   4.310756732998683e-16,
+   0.0,
+   1.2246467991473532e-16,
+   -1.0,
+   7.029999999999999,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Bushing_025"
+  ]
+ },
+ "Fit_Test_Coupon": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Fit_Test_Coupon.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   -25.0,
+   0.0,
+   1.0,
+   0.0,
+   -20.0,
+   0.0,
+   0.0,
+   1.0,
+   -1.04,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Fit_Test_Coupon"
+  ]
+ },
+ "Bushing_075": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Bushing_075.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   -1.2246467991473532e-16,
+   4.310756732998683e-16,
+   0.0,
+   1.2246467991473532e-16,
+   -1.0,
+   7.029999999999999,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Bushing_075"
+  ]
+ },
+ "Control_Pod": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Control_Pod.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Control_Pod"
+  ]
+ },
+ "Adapter_0625": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Adapter_0625.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.4200000000000001,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Adapter_0625"
+  ]
+ },
+ "Bushing_0625": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Bushing_0625.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   -1.2246467991473532e-16,
+   4.310756732998683e-16,
+   0.0,
+   1.2246467991473532e-16,
+   -1.0,
+   7.029999999999999,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Bushing_0625"
+  ]
+ },
+ "Adapter_Clamp_0625": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Adapter_Clamp_0625.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.4200000000000001,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Adapter_Clamp_0625",
+   "Clamp_0625 cap"
+  ]
+ },
+ "Adapter_Clamp_025": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Adapter_Clamp_025.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.4200000000000001,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Adapter_Clamp_025",
+   "Clamp_025 cap"
+  ]
+ },
+ "Adapter_075_Sleeved": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Adapter_075_Sleeved.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.4200000000000001,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Adapter_075_Sleeved"
+  ]
+ },
+ "Shim_075": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Shim_075.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0200000000000002,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Shim_075"
+  ]
+ },
+ "Panel_Fit_Coupon": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Panel_Fit_Coupon.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Panel_Fit_Coupon"
+  ]
+ },
+ "Dowel_Fit_Gauge": {
+  "path": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52\\fusion_ref\\Dowel_Fit_Gauge.step",
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   -30.0,
+   0.0,
+   0.0,
+   1.0,
+   -10.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "bodies": [
+   "Dowel_Gauge_075",
+   "Dowel_Gauge_0625",
+   "Dowel_Gauge_025"
+  ]
+ }
+}
