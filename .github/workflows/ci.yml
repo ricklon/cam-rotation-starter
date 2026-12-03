@@ -73,18 +73,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          # No package-lock.json is committed yet; fall back to package.json.
-          cache-dependency-path: |
-            firmware/web/package-lock.json
-            firmware/web/package.json
+          cache-dependency-path: firmware/web/package-lock.json
       - name: Install
-        run: |
-          if [ -f package-lock.json ]; then
-            npm ci --no-audit --no-fund
-          else
-            echo "::warning file=firmware/web/package.json::No package-lock.json committed; using npm install, so versions may drift."
-            npm install --no-audit --no-fund
-          fi
+        run: npm ci --no-audit --no-fund
       - name: Build (vite build, then tools/pack_web.mjs gzips dist into data/www)
         run: npm run build
       - name: Committed data/www matches the build
