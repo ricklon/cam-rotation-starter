@@ -36,7 +36,7 @@ If it's shorter than about 4 mm under the head, it will only catch 1–2 threads
 
 - **J4 motor connector (N20 drive, rev C):** JST-PH 2.0 mm, 2 pins, side entry: an S2B-PH-K-S header on the perfboard and a PHR-2 housing on the motor wires.
 
-- **J3 panel connector (N20 drive):** JST-PH 2.0 mm, 6 pins: a B6B-PH-K-S header held in the pod, and a PHR-6 housing on the mount harness. Pin 1 is nearest the pod's floor; the pinout is in [the N20 wiring page](../drives/n20/docs/wiring.md#j3-the-control-panel-connector).
+- **J3 panel connector (N20 drive):** JST-PH 2.0 mm, 6 pins: a B6B-PH-K-S header held in the pod, and a PHR-6 housing on the mount harness. No longer used: J3 and its holder were removed in Fusion version 30, and the button is wired straight to the perfboard (see [the N20 wiring page](../drives/n20/docs/wiring.md#the-button-s1)).
 
 ## Not fasteners, but in the build
 
