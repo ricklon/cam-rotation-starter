@@ -12,6 +12,8 @@ Repros 01–04 rebuild the mount up to the failing feature (250–310 commands, 
 
 Checked on solidcraft-cli 0.26.1, Windows 11, 2026-10-29.
 
+**Rechecked on solidcraft-cli 0.54.1, 2026-12-03: every repro passes.** 01–04 give Fusion's volumes, 05 gives 867.01 mm³, and 07 builds without the panics. 06 still differs, by 2.1 mm³ in place of 16 (2246.97 against Fusion's 2244.85). The [MG90S port](../../../../mg90s/cad/solidcraft/README.md) needed none of the workarounds below.
+
 | File | What happens | Expected |
 |---|---|---|
 | `01_pd_relief_cut_no_result.json` | A 29.3 × 9.3 mm pocket, 1.9 mm deep, cut from the wall's outer face (plane y = −20.675, cut toward −y) into a pad joined on that face, which already has a seat cut 1.9–3.5 mm down. Fails: `boolean Cut: the operation failed: no result`. A plain `solid.box` cut of the same region fails the same way; a box cut elsewhere on the body works. | Fusion: 47450.92 mm³ after the cut. |

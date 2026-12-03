@@ -1,0 +1,2462 @@
+{
+ "ops": [
+  {
+   "i": 37,
+   "name": "Extrude1",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     -10.4
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Base",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -17.200000000000003,
+          20.674999999999997
+         ],
+         [
+          -17.200000000000003,
+          -20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -17.200000000000003,
+          -20.674999999999997
+         ],
+         [
+          27.799999999999997,
+          -20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          27.799999999999997,
+          -20.674999999999997
+         ],
+         [
+          27.800000000000004,
+          20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          27.800000000000004,
+          20.674999999999997
+         ],
+         [
+          -17.199999999999996,
+          20.674999999999997
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "outer": false,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          17.200000000000003,
+          6.600000000000001
+         ],
+         [
+          -6.600000000000001,
+          6.600000000000001
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          17.200000000000003,
+          -6.600000000000001
+         ],
+         [
+          17.200000000000003,
+          6.600000000000001
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -6.600000000000001,
+          -6.600000000000001
+         ],
+         [
+          17.200000000000003,
+          -6.600000000000001
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -6.600000000000001,
+          6.600000000000001
+         ],
+         [
+          -6.600000000000001,
+          -6.600000000000001
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "outer": false,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         -8.700000000000001,
+         0.0
+        ],
+        "r": 0.8999999999999997
+       }
+      ]
+     },
+     {
+      "outer": false,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         19.3,
+         0.0
+        ],
+        "r": 0.8999999999999986
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 4.0
+   },
+   "participants": [],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 6166.002479604737
+   }
+  },
+  {
+   "i": 39,
+   "name": "Extrude2",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     -10.4
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Walls",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -17.200000000000003,
+          20.674999999999997
+         ],
+         [
+          -17.200000000000003,
+          14.675
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -17.200000000000003,
+          14.675
+         ],
+         [
+          22.0,
+          14.675
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          22.0,
+          14.675
+         ],
+         [
+          22.0,
+          20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          22.0,
+          20.674999999999997
+         ],
+         [
+          -17.200000000000003,
+          20.674999999999997
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          22.0,
+          -20.674999999999997
+         ],
+         [
+          -17.200000000000003,
+          -20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          22.0,
+          -14.675
+         ],
+         [
+          22.0,
+          -20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -17.200000000000003,
+          -14.675
+         ],
+         [
+          22.0,
+          -14.675
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -17.200000000000003,
+          -20.674999999999997
+         ],
+         [
+          -17.200000000000003,
+          -14.675
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "join",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 48.6
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 27145.842479604722
+   }
+  },
+  {
+   "i": 70,
+   "name": "Extrude14",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     -20.674999999999997,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "XIAO pocket",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          23.000000000000004,
+          -11.3
+         ],
+         [
+          0.7000000000000028,
+          -11.3
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          23.000000000000004,
+          6.800000000000002
+         ],
+         [
+          23.000000000000004,
+          -11.3
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          0.7000000000000008,
+          6.800000000000002
+         ],
+         [
+          23.000000000000004,
+          6.800000000000002
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          0.7000000000000008,
+          -11.3
+         ],
+         [
+          0.7000000000000008,
+          6.800000000000002
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 1.3
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 26644.133479604723
+   }
+  },
+  {
+   "i": 72,
+   "name": "Extrude15",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     -20.674999999999997,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "XIAO tie entries",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          9.500000000000002,
+          9.800000000000002
+         ],
+         [
+          9.500000000000002,
+          7.800000000000002
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          9.500000000000002,
+          7.800000000000002
+         ],
+         [
+          13.5,
+          7.800000000000002
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          13.5,
+          7.800000000000002
+         ],
+         [
+          13.5,
+          9.800000000000002
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          13.5,
+          9.800000000000002
+         ],
+         [
+          9.500000000000002,
+          9.800000000000002
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          13.5,
+          -14.3
+         ],
+         [
+          9.500000000000002,
+          -14.3
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          13.5,
+          -12.300000000000002
+         ],
+         [
+          13.5,
+          -14.3
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          9.500000000000002,
+          -12.300000000000002
+         ],
+         [
+          13.5,
+          -12.300000000000002
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          9.500000000000002,
+          -14.3
+         ],
+         [
+          9.500000000000002,
+          -12.300000000000002
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 4.1000000000000005
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 26578.533479604725
+   }
+  },
+  {
+   "i": 74,
+   "name": "Extrude16",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     -20.674999999999997,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "XIAO tie tunnel",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          13.5,
+          -14.3
+         ],
+         [
+          9.500000000000002,
+          -14.299999999999999
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          13.5,
+          9.800000000000002
+         ],
+         [
+          13.5,
+          -14.299999999999999
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          9.500000000000002,
+          9.800000000000002
+         ],
+         [
+          13.5,
+          9.800000000000002
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          9.500000000000002,
+          -14.299999999999999
+         ],
+         [
+          9.500000000000002,
+          9.800000000000002
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 2.0
+   },
+   "start_offset": 2.1,
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 26417.733479604725
+   }
+  },
+  {
+   "i": 76,
+   "name": "Extrude17",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     -20.674999999999997,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "PD pocket",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          23.000000000000004,
+          -26.1
+         ],
+         [
+          -6.300000000000003,
+          -26.1
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          23.000000000000007,
+          -14.800000000000004
+         ],
+         [
+          23.000000000000004,
+          -26.1
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -6.300000000000001,
+          -14.800000000000004
+         ],
+         [
+          23.000000000000007,
+          -14.800000000000004
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -6.300000000000001,
+          -26.1
+         ],
+         [
+          -6.300000000000001,
+          -14.800000000000004
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 1.6000000000000003
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 25906.06947960472
+   }
+  },
+  {
+   "i": 78,
+   "name": "Extrude18",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     -20.674999999999997,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "PD tie entries",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          2.0,
+          -11.800000000000004
+         ],
+         [
+          2.0,
+          -13.800000000000004
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          2.0,
+          -13.800000000000004
+         ],
+         [
+          6.000000000000001,
+          -13.800000000000004
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          6.000000000000001,
+          -13.800000000000004
+         ],
+         [
+          6.000000000000001,
+          -11.800000000000004
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          6.000000000000001,
+          -11.800000000000004
+         ],
+         [
+          2.0,
+          -11.800000000000004
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          6.000000000000001,
+          -29.100000000000005
+         ],
+         [
+          2.0,
+          -29.100000000000005
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          6.000000000000001,
+          -27.100000000000005
+         ],
+         [
+          6.000000000000001,
+          -29.100000000000005
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          2.0,
+          -27.100000000000005
+         ],
+         [
+          6.000000000000001,
+          -27.100000000000005
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          2.0,
+          -29.100000000000005
+         ],
+         [
+          2.0,
+          -27.100000000000005
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 4.4
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 25835.669479604723
+   }
+  },
+  {
+   "i": 80,
+   "name": "Extrude19",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     -20.674999999999997,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "PD tie tunnel",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          6.000000000000001,
+          -29.100000000000005
+         ],
+         [
+          2.0,
+          -29.100000000000005
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          6.000000000000001,
+          -11.800000000000004
+         ],
+         [
+          6.000000000000001,
+          -29.100000000000005
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          2.0,
+          -11.800000000000004
+         ],
+         [
+          6.000000000000001,
+          -11.800000000000004
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          2.0,
+          -29.100000000000005
+         ],
+         [
+          2.0,
+          -11.800000000000004
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 2.0
+   },
+   "start_offset": 2.4000000000000004,
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 25729.26947960472
+   }
+  },
+  {
+   "i": 82,
+   "name": "Extrude20",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     -20.674999999999997,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "Servo cable groove",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -9.750000000000002,
+          -25.950000000000006
+         ],
+         [
+          -14.250000000000004,
+          -25.950000000000006
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -9.750000000000002,
+          11.400000000000002
+         ],
+         [
+          -9.750000000000002,
+          -25.950000000000006
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -14.250000000000004,
+          11.400000000000002
+         ],
+         [
+          -9.750000000000002,
+          11.400000000000002
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -14.250000000000004,
+          -25.950000000000006
+         ],
+         [
+          -14.250000000000004,
+          11.400000000000002
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 2.0
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 25402.119479604717
+   }
+  },
+  {
+   "i": 84,
+   "name": "Fillet1",
+   "type": "FilletFeature",
+   "comp": "Servo_Mount",
+   "sets": [
+    {
+     "type": "ConstantRadiusFilletEdgeSet",
+     "edges": [
+      {
+       "p": [
+        -2.6960000000000006,
+        -14.675,
+        -6.4
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        7.496,
+        14.675,
+        -6.4
+       ],
+       "body": "Servo_Mount"
+      }
+     ],
+     "r": 2.0
+    }
+   ],
+   "vols": {
+    "Servo_Mount": 25469.41861556328
+   }
+  },
+  {
+   "i": 85,
+   "name": "Chamfer1",
+   "type": "ChamferFeature",
+   "comp": "Servo_Mount",
+   "sets": [
+    {
+     "type": "EqualDistanceChamferEdgeSet",
+     "edges": [
+      {
+       "p": [
+        -14.250000000000004,
+        -19.415,
+        -10.4
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        -16.1085,
+        -20.674999999999997,
+        -10.4
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        -17.200000000000003,
+        5.3755,
+        -10.4
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        11.150000000000002,
+        20.674999999999997,
+        -10.4
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        27.799999999999997,
+        -5.3755,
+        -10.4
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        4.143499999999998,
+        -20.674999999999997,
+        -10.4
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        -9.75,
+        -19.935000000000002,
+        -10.4
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        -11.415000000000003,
+        -18.675,
+        -10.4
+       ],
+       "body": "Servo_Mount"
+      }
+     ],
+     "d": 0.4000000000000001
+    }
+   ],
+   "vols": {
+    "Servo_Mount": 25455.367948896605
+   }
+  },
+  {
+   "i": 103,
+   "name": "Wall mount flange (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     38.2
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Wall mount flange",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -54.5,
+          20.674999999999997
+         ],
+         [
+          -54.5,
+          -20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -54.5,
+          -20.674999999999997
+         ],
+         [
+          54.5,
+          -20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          54.5,
+          -20.674999999999997
+         ],
+         [
+          54.5,
+          20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          54.5,
+          20.674999999999997
+         ],
+         [
+          -54.5,
+          20.674999999999997
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "outer": false,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         42.0,
+         0.0
+        ],
+        "r": 3.4999999999999964
+       }
+      ]
+     },
+     {
+      "outer": false,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         -42.0,
+         0.0
+        ],
+        "r": 3.500000000000001
+       }
+      ]
+     },
+     {
+      "outer": false,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 14.600000000000001
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "join",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": -6.000000000000001
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 45196.082488583925
+   }
+  },
+  {
+   "i": 104,
+   "name": "Flange corner rounds",
+   "type": "FilletFeature",
+   "comp": "Servo_Mount",
+   "sets": [
+    {
+     "type": "ConstantRadiusFilletEdgeSet",
+     "edges": [
+      {
+       "p": [
+        54.5,
+        -20.674999999999997,
+        35.980000000000004
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        54.5,
+        20.674999999999997,
+        35.980000000000004
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        -54.5,
+        20.674999999999997,
+        35.980000000000004
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        -54.5,
+        -20.674999999999997,
+        35.980000000000004
+       ],
+       "body": "Servo_Mount"
+      }
+     ],
+     "r": 4.0
+    }
+   ],
+   "vols": {
+    "Servo_Mount": 45113.675383328526
+   }
+  },
+  {
+   "i": 107,
+   "name": "Bushing flange recess (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     32.2
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Bushing flange recess",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 17.200000000000003
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 1.5000000000000002
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 44724.05506243031
+   }
+  },
+  {
+   "i": 114,
+   "name": "Flange bed chamfer (wall face)",
+   "type": "ChamferFeature",
+   "comp": "Servo_Mount",
+   "sets": [
+    {
+     "type": "EqualDistanceChamferEdgeSet",
+     "edges": [
+      {
+       "p": [
+        -52.69609127199253,
+        -20.018229445473082,
+        38.2
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        -54.5,
+        4.3355000000000015,
+        38.2
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        -53.84322944547308,
+        18.87109127199253,
+        38.2
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        13.129999999999997,
+        20.674999999999997,
+        38.2
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        52.69609127199253,
+        20.018229445473082,
+        38.2
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        54.5,
+        -4.3355000000000015,
+        38.2
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        53.84322944547308,
+        -18.87109127199253,
+        38.2
+       ],
+       "body": "Servo_Mount"
+      },
+      {
+       "p": [
+        -13.129999999999997,
+        -20.674999999999997,
+        38.2
+       ],
+       "body": "Servo_Mount"
+      }
+     ],
+     "d": 0.4000000000000001
+    }
+   ],
+   "vols": {
+    "Servo_Mount": 44700.61546377529
+   }
+  },
+  {
+   "i": 136,
+   "name": "Control pod pilots (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     20.674999999999997,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "Control pod pilots",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         -14.1,
+         -8.0
+        ],
+        "r": 1.3000000000000012
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         19.1,
+         2.0
+        ],
+        "r": 1.299999999999999
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         -14.1,
+         -28.0
+        ],
+        "r": 1.3000000000000012
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         19.1,
+         -28.0
+        ],
+        "r": 1.299999999999999
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": -5.6
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 44581.68733228096
+   }
+  },
+  {
+   "i": 163,
+   "name": "Widened cable groove (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     -20.674999999999997,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "Widened cable groove",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -9.5,
+          -25.949999999999996
+         ],
+         [
+          -16.5,
+          -25.949999999999996
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -9.5,
+          10.4
+         ],
+         [
+          -9.5,
+          -25.949999999999996
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -16.5,
+          10.4
+         ],
+         [
+          -9.5,
+          10.4
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -16.5,
+          -25.949999999999996
+         ],
+         [
+          -16.5,
+          10.4
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 3.0000000000000004
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 44146.344832280956
+   }
+  },
+  {
+   "i": 165,
+   "name": "Base wire channel (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     -10.4
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Base wire channel",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -14.0,
+          20.674999999999997
+         ],
+         [
+          -14.0,
+          -20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -14.0,
+          -20.674999999999997
+         ],
+         [
+          -10.0,
+          -20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -10.0,
+          -20.674999999999997
+         ],
+         [
+          -10.0,
+          20.674999999999997
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -10.0,
+          20.674999999999997
+         ],
+         [
+          -14.0,
+          20.674999999999997
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 2.5
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 43763.16483228096
+   }
+  },
+  {
+   "i": 167,
+   "name": "Control wire tunnel (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     20.674999999999997,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "Control wire tunnel",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -10.0,
+          1.0
+         ],
+         [
+          -14.0,
+          0.9999999999999998
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -10.0,
+          10.4
+         ],
+         [
+          -10.0,
+          0.9999999999999998
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -14.0,
+          10.4
+         ],
+         [
+          -10.0,
+          10.4
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -14.0,
+          0.9999999999999998
+         ],
+         [
+          -14.0,
+          10.4
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": -2.5
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 43694.16483228095
+   }
+  },
+  {
+   "i": 425,
+   "name": "C1 seat (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     0.3
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "C1 seat",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         -4.5,
+         -19.78
+        ],
+        "r": 4.0
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 11.7
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 43317.04409972794
+   }
+  },
+  {
+   "i": 428,
+   "name": "C1 lead relief (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     -3.6000000000000005
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "C1 lead relief",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -2.0,
+          -21.200000000000003
+         ],
+         [
+          -7.0,
+          -21.200000000000003
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -2.0,
+          -19.0
+         ],
+         [
+          -2.0,
+          -21.200000000000003
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -7.0,
+          -19.0
+         ],
+         [
+          -2.0,
+          -19.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -7.0,
+          -21.200000000000003
+         ],
+         [
+          -7.0,
+          -19.0
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 4.1
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 43284.38159972792
+   }
+  },
+  {
+   "i": 431,
+   "name": "D1 seat (inside) (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     -7.800000000000001,
+     0.0,
+     0.0
+    ],
+    "x_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "D1 seat (inside)",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         4.9,
+         -14.7
+        ],
+        "r": 1.4499999999999997
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 5.6
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 43262.11965930102
+   }
+  },
+  {
+   "i": 434,
+   "name": "D1 lead channel (inside) (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     -9.6,
+     0.0,
+     0.0
+    ],
+    "x_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "D1 lead channel (inside)",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         4.9,
+         -14.7
+        ],
+        "r": 0.5499999999999999
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 10.4
+   },
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 43259.26314866112
+   }
+  },
+  {
+   "i": 436,
+   "name": "D1 lead holes (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Servo_Mount",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "D1 lead holes",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         -9.0,
+         4.9
+        ],
+        "r": 0.5000000000000004
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         4.9
+        ],
+        "r": 0.5
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": -8.0
+   },
+   "start_offset": -14.000000000000002,
+   "participants": [
+    "Servo_Mount"
+   ],
+   "bodies": [
+    "Servo_Mount"
+   ],
+   "vols": {
+    "Servo_Mount": 43250.62246843608
+   }
+  },
+  {
+   "i": 486,
+   "name": "Flange recess flats (keep the side walls, |y| 14.68)",
+   "type": "BaseFeature",
+   "comp": "Servo_Mount",
+   "base_bodies": [
+    {
+     "body": "Body2",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52/Servo_Mount_base_486_Body2.smt"
+    },
+    {
+     "body": "Body3",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52/Servo_Mount_base_486_Body3.smt"
+    }
+   ],
+   "vols": {
+    "Servo_Mount": 43250.62246843608,
+    "Body2": 154.17600000000053,
+    "Body3": 154.17600000000053
+   }
+  },
+  {
+   "i": 487,
+   "name": "Flange recess flats (keep the side walls, |y| 14.68) (combine)",
+   "type": "CombineFeature",
+   "comp": "Servo_Mount",
+   "target": "Servo_Mount",
+   "tools": [
+    "Body2",
+    "Body3"
+   ],
+   "operation": "join",
+   "keep": false,
+   "vols": {
+    "Servo_Mount": 43342.38338587326
+   }
+  },
+  {
+   "i": 488,
+   "name": "Old flange recess filled (bushing now goes in from the wall side)",
+   "type": "BaseFeature",
+   "comp": "Servo_Mount",
+   "base_bodies": [
+    {
+     "body": "Body4",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52/Servo_Mount_base_488_Body4.smt"
+    }
+   ],
+   "vols": {
+    "Servo_Mount": 43342.38338587326,
+    "Body4": 510.48316494115744
+   }
+  },
+  {
+   "i": 489,
+   "name": "Old flange recess filled (bushing now goes in from the wall side) (combine)",
+   "type": "CombineFeature",
+   "comp": "Servo_Mount",
+   "target": "Servo_Mount",
+   "tools": [
+    "Body4"
+   ],
+   "operation": "join",
+   "keep": false,
+   "vols": {
+    "Servo_Mount": 43640.2427893343
+   }
+  },
+  {
+   "i": 490,
+   "name": "Flange recess in the wall face (double-D, |y| 14.68)",
+   "type": "BaseFeature",
+   "comp": "Servo_Mount",
+   "base_bodies": [
+    {
+     "body": "Body5",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52/Servo_Mount_base_490_Body5.smt"
+    }
+   ],
+   "vols": {
+    "Servo_Mount": 43640.2427893343,
+    "Body5": 2257.4105467676395
+   }
+  },
+  {
+   "i": 491,
+   "name": "Flange recess in the wall face (double-D, |y| 14.68) (combine)",
+   "type": "CombineFeature",
+   "comp": "Servo_Mount",
+   "target": "Servo_Mount",
+   "tools": [
+    "Body5"
+   ],
+   "operation": "cut",
+   "keep": false,
+   "vols": {
+    "Servo_Mount": 43322.52609230921
+   }
+  }
+ ],
+ "warns": [],
+ "finals": {
+  "Servo_Mount": {
+   "vol": 43322.52609230921,
+   "faces": 112,
+   "bbox": [
+    [
+     -54.5,
+     -20.674999999999997,
+     -10.4
+    ],
+    [
+     54.5,
+     20.674999999999997,
+     38.2
+    ]
+   ]
+  }
+ }
+}

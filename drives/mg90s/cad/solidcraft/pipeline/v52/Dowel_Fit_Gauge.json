@@ -1,0 +1,286 @@
+{
+ "ops": [
+  {
+   "i": 384,
+   "name": "Extrude1",
+   "type": "ExtrudeFeature",
+   "comp": "Dowel_Fit_Gauge",
+   "plane": {
+    "origin": [
+     0.0,
+     -300.0,
+     -100.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Gauge 3/4",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          0.0,
+          28.75
+         ],
+         [
+          0.0,
+          0.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          151.5,
+          0.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          151.5,
+          0.0
+         ],
+         [
+          151.5,
+          28.75
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          151.5,
+          28.75
+         ],
+         [
+          0.0,
+          28.75
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 4.0
+   },
+   "participants": [],
+   "bodies": [
+    "Dowel_Gauge_075"
+   ],
+   "vols": {
+    "Dowel_Gauge_075": 17422.500000000004
+   }
+  },
+  {
+   "i": 386,
+   "name": "Holes 3/4 (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Dowel_Fit_Gauge",
+   "plane": {
+    "origin": [
+     0.0,
+     -300.0,
+     -100.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Holes 3/4",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         23.625,
+         16.375
+        ],
+        "r": 9.575
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         93.375,
+         16.375
+        ],
+        "r": 9.725000000000001
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         70.125,
+         16.375
+        ],
+        "r": 9.675000000000002
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         116.625,
+         16.375
+        ],
+        "r": 9.77500000000001
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         46.875,
+         16.375
+        ],
+        "r": 9.625000000000004
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         139.875,
+         16.375
+        ],
+        "r": 9.875000000000007
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 5.0
+   },
+   "participants": [
+    "Dowel_Gauge_075"
+   ],
+   "bodies": [
+    "Dowel_Gauge_075"
+   ],
+   "vols": {
+    "Dowel_Gauge_075": 10315.353479599844
+   }
+  }
+ ],
+ "warns": [
+  "Traceback (most recent call last):\n  File \"<string>\", line 189, in run\nException: profile type SketchText\n"
+ ],
+ "finals": {
+  "Dowel_Gauge_075": {
+   "vol": 10296.280262448596,
+   "faces": 484,
+   "bbox": [
+    [
+     0.0,
+     -300.0,
+     -100.0
+    ],
+    [
+     151.5,
+     -271.25,
+     -96.0
+    ]
+   ]
+  },
+  "Dowel_Gauge_0625": {
+   "vol": 8556.746529992952,
+   "faces": 496,
+   "bbox": [
+    [
+     0.0,
+     -260.0,
+     -100.0
+    ],
+    [
+     132.45,
+     -234.42499999999998,
+     -96.0
+    ]
+   ]
+  },
+  "Dowel_Gauge_025": {
+   "vol": 3964.8516353454283,
+   "faces": 463,
+   "bbox": [
+    [
+     0.0,
+     -230.0,
+     -100.0
+    ],
+    [
+     75.30000000000001,
+     -213.95,
+     -96.0
+    ]
+   ]
+  }
+ }
+}

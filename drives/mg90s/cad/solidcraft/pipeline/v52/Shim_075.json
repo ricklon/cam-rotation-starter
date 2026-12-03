@@ -1,0 +1,302 @@
+{
+ "ops": [
+  {
+   "i": 351,
+   "name": "Extrude1",
+   "type": "ExtrudeFeature",
+   "comp": "Shim_075",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     10.200000000000003
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Shim",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 10.75
+       }
+      ]
+     },
+     {
+      "outer": false,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 9.325
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 17.5
+   },
+   "participants": [],
+   "bodies": [
+    "Shim_075"
+   ],
+   "vols": {
+    "Shim_075": 1572.7450959878934
+   }
+  },
+  {
+   "i": 353,
+   "name": "Slit (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Shim_075",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     10.200000000000003
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Slit",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          5.0,
+          0.75
+         ],
+         [
+          5.0,
+          -0.75
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          5.0,
+          -0.75
+         ],
+         [
+          15.0,
+          -0.75
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          15.0,
+          -0.75
+         ],
+         [
+          15.0,
+          0.75
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          15.0,
+          0.75
+         ],
+         [
+          5.0,
+          0.75
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 18.0
+   },
+   "participants": [
+    "Shim_075"
+   ],
+   "bodies": [
+    "Shim_075"
+   ],
+   "vols": {
+    "Shim_075": 1535.3037736654596
+   }
+  },
+  {
+   "i": 355,
+   "name": "Hole +Y (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Shim_075",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     10.200000000000003
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "Hole +Y",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         -5.0
+        ],
+        "r": 1.55
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 15.0
+   },
+   "participants": [
+    "Shim_075"
+   ],
+   "bodies": [
+    "Shim_075"
+   ],
+   "vols": {
+    "Shim_075": 1524.4813617444543
+   }
+  },
+  {
+   "i": 357,
+   "name": "Hole -Y (1)",
+   "type": "ExtrudeFeature",
+   "comp": "Shim_075",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     10.200000000000003
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "sketch": "Hole -Y",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         -13.0
+        ],
+        "r": 1.55
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": -15.0
+   },
+   "participants": [
+    "Shim_075"
+   ],
+   "bodies": [
+    "Shim_075"
+   ],
+   "vols": {
+    "Shim_075": 1513.6401000653402
+   }
+  }
+ ],
+ "warns": [],
+ "finals": {
+  "Shim_075": {
+   "vol": 1513.6401000653402,
+   "faces": 8,
+   "bbox": [
+    [
+     -10.75,
+     -10.75,
+     10.200000000000003
+    ],
+    [
+     10.723805294763606,
+     10.75,
+     27.700000000000003
+    ]
+   ]
+  }
+ }
+}

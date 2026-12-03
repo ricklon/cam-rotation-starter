@@ -1,0 +1,38 @@
+{
+ "ops": [
+  {
+   "i": 381,
+   "name": "Base Feature1",
+   "type": "BaseFeature",
+   "comp": "Panel_Fit_Coupon",
+   "base_bodies": [
+    {
+     "body": "Panel_Fit_Coupon",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/mg90s/cad/solidcraft/pipeline/v52/Panel_Fit_Coupon_base_381_Panel_Fit_Coupon.smt"
+    }
+   ],
+   "vols": {
+    "Panel_Fit_Coupon": 3099.036016402941
+   }
+  }
+ ],
+ "warns": [],
+ "finals": {
+  "Panel_Fit_Coupon": {
+   "vol": 3099.036016402941,
+   "faces": 24,
+   "bbox": [
+    [
+     -11.0,
+     24.0,
+     -6.000000000000001
+    ],
+    [
+     16.0,
+     44.699999999999996,
+     32.0
+    ]
+   ]
+  }
+ }
+}
