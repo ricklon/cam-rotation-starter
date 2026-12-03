@@ -34,7 +34,7 @@ If it's shorter than about 4 mm under the head, it will only catch 1–2 threads
 
 - **RV1 speed knob (N20 drive, rev C):** RK097N 10 kΩ linear pot with a 6 mm knurled shaft, nut, washer and knob cap (TWTADE 10-pack, Amazon B07XQ1Q9RN). Soldered to the perfboard; its bushing goes through a 7 mm hole in the electronics cover, and its nut clamps the 2 mm cover top. Snip off its mounting tabs if it has them.
 
-- **J4 motor connector (N20 drive, rev C):** JST-PH 2.0 mm, 2 pins, side entry: an S2B-PH-K-S header on the perfboard and a PHR-2 housing on the motor wires.
+- **J4 motor connector (N20 drive, rev C):** JST-PH 2.0 mm, 2 pins, side entry: an S2B-PH-K-S header on the perfboard and a PHR-2 housing on the motor wires. No longer used with the encoder motor (2026-11-08): J4 is now the 6-pin socket on the motor's encoder board, which takes the motor's own 6-wire cable, and the cable's far end is soldered into the perfboard (see [J4: the motor cable](../drives/n20/docs/wiring.md#j4-the-motor-cable)).
 
 - **J3 panel connector (N20 drive):** JST-PH 2.0 mm, 6 pins: a B6B-PH-K-S header held in the pod, and a PHR-6 housing on the mount harness. No longer used: J3 and its holder were removed in Fusion version 30, and the button is wired straight to the perfboard (see [the N20 wiring page](../drives/n20/docs/wiring.md#the-button-s1)).
 
