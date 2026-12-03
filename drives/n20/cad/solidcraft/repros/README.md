@@ -12,7 +12,7 @@ Repros 01–04 rebuild the mount up to the failing feature (250–310 commands, 
 
 Checked on solidcraft-cli 0.26.1, Windows 11, 2026-10-29.
 
-**Rechecked on solidcraft-cli 0.54.1, 2026-12-03: every repro passes.** 01–04 give Fusion's volumes, 05 gives 867.01 mm³, and 07 builds without the panics. 06 still differs, by 2.1 mm³ in place of 16 (2246.97 against Fusion's 2244.85). The [MG90S port](../../../../mg90s/cad/solidcraft/README.md) needed none of the workarounds below.
+**Rechecked on solidcraft-cli 0.54.1, 2026-12-03: every repro passes.** 01–04 give Fusion's volumes, 05 gives 867.01 mm³, and 07 builds without the panics. 06 still differs, by 2.1 mm³ in place of 16 (2246.97 against Fusion's 2244.85). Neither the [MG90S port](../../../../mg90s/cad/solidcraft/README.md) nor the N20's own rebuild on 0.54.1 ([pipeline](../pipeline/README.md#on-solidcraft-0541)) needed any of the workarounds below; the N20 mount now builds natively.
 
 | File | What happens | Expected |
 |---|---|---|

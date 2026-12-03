@@ -17,7 +17,8 @@ const r = x => Math.round(x * 1e6) / 1e6;
 const P = p => p.map(r);
 const cmds = [];
 let curOp = null;
-const RAW = new Set((process.argv.find(a => a.startsWith('--raw=')) || '--raw=').slice(6).split(',').filter(Boolean));
+const RAW = new Set((process.argv.find(a => a.startsWith('--raw=')) || '--raw=').slice(6).split(',').filter(Boolean)
+  .flatMap(w => w === 'all' ? ['ring', 'csk', 'cap', 'dflat', 'flange', 'pdrelief', 'd1tool', 'socket'] : [w]));  // all: SolidCraft 0.54 needs none
 const C = (command, params) => cmds.push({ command, params, op: curOp });
 
 // polygonize a loop for the interior-point search
@@ -204,8 +205,11 @@ for (const o of j.ops) {
     // A cut that splits a body: SolidCraft 0.54 names the new piece "<body> (1)", Fusion gives it its own name.
     if (!o.foreign) {
       const made = Object.keys(o.vols || {}).filter(b => !KNOWN.has(b));
-      if (o.operation === 'cut' && made.length === 1 && o.participants.length) {
-        C('body.rename', { body: `${o.participants.find(b => KNOWN.has(b))} (1)`, name: made[0] });
+      // (Only when the cut's own target is known: with the cap workaround on, the cap is made in its own branch,
+      // and the first cut on it would otherwise look like a split.)
+      const src = o.participants.find(b => KNOWN.has(b));
+      if (o.operation === 'cut' && made.length === 1 && src && !o.participants.includes(made[0])) {
+        C('body.rename', { body: `${src} (1)`, name: made[0] });
       }
       for (const b of Object.keys(o.vols || {})) KNOWN.add(b);
     }
