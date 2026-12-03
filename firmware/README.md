@@ -97,7 +97,7 @@ You need [ESP-IDF v5.3 or newer](https://docs.espressif.com/projects/esp-idf/en/
 ```sh
 # 1. Web app → data/www (gzipped)
 cd web
-npm install
+npm ci            # installs the versions in package-lock.json
 npm run build
 cd ..
 
