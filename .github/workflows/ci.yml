@@ -102,7 +102,10 @@ jobs:
           exit $status
 
   firmware:
-    name: Firmware (${{ matrix.name }})
+    # A plain name: GitHub appends the matrix value, "Firmware (n20-xiao)",
+    # and shows just "Firmware" when the job is skipped. An expression here
+    # would show unexpanded on a skipped job.
+    name: Firmware
     needs: changes
     if: needs.changes.outputs.firmware == 'true'
     runs-on: ubuntu-latest
@@ -111,15 +114,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - name: mg90s-xiao
-            defaults: sdkconfig.defaults
-          - name: n20-xiao
-            defaults: sdkconfig.defaults;sdkconfig.n20
-          - name: n20-supermini
-            defaults: sdkconfig.defaults;sdkconfig.n20;sdkconfig.supermini
-          - name: xiao-bare
-            defaults: sdkconfig.defaults;sdkconfig.xiao-bare
+        # One axis only, so the appended name stays short; the Build step
+        # maps each to its sdkconfig fragments (see firmware/README.md).
+        config: [mg90s-xiao, n20-xiao, n20-supermini, xiao-bare]
     env:
       IDF_TARGET: esp32c6
       IDF_CCACHE_ENABLE: '1'
@@ -139,16 +136,25 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .ccache
-          key: ccache-v5.4.1-${{ matrix.name }}-${{ github.sha }}
-          restore-keys: ccache-v5.4.1-${{ matrix.name }}-
+          key: ccache-v5.4.1-${{ matrix.config }}-${{ github.sha }}
+          restore-keys: ccache-v5.4.1-${{ matrix.config }}-
       - name: Build
+        env:
+          CONFIG: ${{ matrix.config }}
         run: |
+          case "$CONFIG" in
+            mg90s-xiao)    defaults="sdkconfig.defaults" ;;
+            n20-xiao)      defaults="sdkconfig.defaults;sdkconfig.n20" ;;
+            n20-supermini) defaults="sdkconfig.defaults;sdkconfig.n20;sdkconfig.supermini" ;;
+            xiao-bare)     defaults="sdkconfig.defaults;sdkconfig.xiao-bare" ;;
+            *) echo "::error::Unknown config $CONFIG"; exit 1 ;;
+          esac
           # The checkout belongs to the runner's user, not the container's root.
           git config --global --add safe.directory '*'
           . "$IDF_PATH/export.sh" > /dev/null
-          idf.py -B "build/${{ matrix.name }}" \
-            -D SDKCONFIG="build/${{ matrix.name }}/sdkconfig" \
-            -D SDKCONFIG_DEFAULTS="${{ matrix.defaults }}" \
+          idf.py -B "build/$CONFIG" \
+            -D SDKCONFIG="build/$CONFIG/sdkconfig" \
+            -D SDKCONFIG_DEFAULTS="$defaults" \
             build
       - name: ccache stats
         if: always()
