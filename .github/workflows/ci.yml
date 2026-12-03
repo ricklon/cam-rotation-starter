@@ -44,7 +44,7 @@ jobs:
             web:
               - 'firmware/{web,data}/**'
             firmware:
-              - '{firmware/**,.github/workflows/ci.yml}'
+              - 'firmware/**'
               - '!firmware/README.md'
               - '!firmware/AGENTS.md'
 
