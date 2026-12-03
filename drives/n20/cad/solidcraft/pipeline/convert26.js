@@ -1,4 +1,7 @@
-// node convert.js n20_features.json out.json : neutral feature JSON (from extract.py) -> SolidCraft command script
+// node convert26.js v22 out.json [--only=A,B] [--check] [--raw=...] : feature JSON (from extract20.py) -> SolidCraft
+// command script. Since 2026-12-03 (from the MG90S port) it also handles arcs, circles and nested outlines in slabs,
+// keeps track of bodies (cross-component cuts with --only, split-off pieces renamed to Fusion's names), and prefixes
+// slab pieces with their component. The named workarounds were for SolidCraft 0.20 and 0.26; 0.54 needs none of them.
 const fs = require('fs');
 const path = require('path');
 const IN = process.argv[2];
@@ -14,7 +17,8 @@ const r = x => Math.round(x * 1e6) / 1e6;
 const P = p => p.map(r);
 const cmds = [];
 let curOp = null;
-const RAW = new Set((process.argv.find(a => a.startsWith('--raw=')) || '--raw=').slice(6).split(',').filter(Boolean));
+const RAW = new Set((process.argv.find(a => a.startsWith('--raw=')) || '--raw=').slice(6).split(',').filter(Boolean)
+  .flatMap(w => w === 'all' ? ['ring', 'csk', 'cap', 'dflat', 'flange', 'pdrelief', 'd1tool', 'socket'] : [w]));  // all: SolidCraft 0.54 needs none
 const C = (command, params) => cmds.push({ command, params, op: curOp });
 
 // polygonize a loop for the interior-point search
@@ -147,9 +151,17 @@ if (!RAW.has('socket')) {
 }
 
 const ONLY =(process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
-if (ONLY) j.ops = j.ops.filter(o => ONLY.split(',').includes(o.comp));
+// With --only, also keep features of other components that cut a body being built (in Fusion the 3/4 adapter's
+// Extrude6 also cuts Adapter_025); they are marked foreign: no measure after them, and their own bodies stay out.
+if (ONLY) {
+  const want = ONLY.split(',');
+  j.ops = j.ops.filter(o => want.includes(o.comp) || ((o.participants || []).some(b => want.includes(b)) && (o.foreign = true)));
+}
 let nsk = 0;
 const PIECES = {};
+// Bodies built so far. A Fusion feature can also cut bodies of other components (the 3/4 adapter's Extrude6 cuts
+// Adapter_025 too); with --only those don't exist here, so targets are limited to known bodies.
+const KNOWN = new Set();
 const CHECK = process.argv.includes('--check');
 const checks = [];
 for (const o of j.ops) {
@@ -185,10 +197,22 @@ for (const o of j.ops) {
         else { ex.operation = 'join'; ex.targets = [body]; }
       } else {
         ex.operation = o.operation;
-        ex.targets = o.participants;
+        ex.targets = o.participants.filter(b => KNOWN.has(b));
       }
       C('solid.extrude', ex);
     });
+    if (o.operation === 'new') KNOWN.add(body);
+    // A cut that splits a body: SolidCraft 0.54 names the new piece "<body> (1)", Fusion gives it its own name.
+    if (!o.foreign) {
+      const made = Object.keys(o.vols || {}).filter(b => !KNOWN.has(b));
+      // (Only when the cut's own target is known: with the cap workaround on, the cap is made in its own branch,
+      // and the first cut on it would otherwise look like a split.)
+      const src = o.participants.find(b => KNOWN.has(b));
+      if (o.operation === 'cut' && made.length === 1 && src && !o.participants.includes(made[0])) {
+        C('body.rename', { body: `${src} (1)`, name: made[0] });
+      }
+      for (const b of Object.keys(o.vols || {})) KNOWN.add(b);
+    }
     if (o.then_cut) C('solid.combine', { target: o.then_cut.target, tools: [o.then_cut.tool], operation: 'cut' });
     if (o.then_join) {
       const b = o.then_join.cut_box;
@@ -221,32 +245,52 @@ for (const o of j.ops) {
         const sk = o.comp + '/' + bb.body + '#' + (k + 1), org = [0, 0, 0]; org[ax] = s.h0;
         const to2 = p => [r(p[(ax + 1) % 3]), r(p[(ax + 2) % 3])];
         C('sketch.create', { plane: { origin: org, x_dir: u, y_dir: v }, name: sk });
-        for (const [a, b] of s.segs) C('sketch.line', { points: [to2(a), to2(b)] });
+        // slabs.py (MG90S) writes {line}, {arc} and {circle} entries; the N20's wrote bare [p, q] pairs
+        const cv = s.segs.map(g => Array.isArray(g) ? { t: 'line', p: [to2(g[0]), to2(g[1])] }
+          : g.line ? { t: 'line', p: g.line.map(to2) }
+          : g.arc ? { t: 'arc', s: to2(g.arc[0]), m: to2(g.arc[1]), e: to2(g.arc[2]) }
+          : { t: 'circle', c: to2(g.circle[0]), r: g.circle[1] });
+        for (const c of cv) {
+          if (c.t === 'line') C('sketch.line', { points: c.p });
+          else if (c.t === 'arc') C('sketch.arc.three_point', { start: c.s, end: c.e, through: c.m });
+          else C('sketch.circle.center', { center: c.c, radius: r(c.r) });
+        }
         C('sketch.finish', {});
         // a slab's section may be several separate outlines (none inside another); SolidCraft keeps separate
         // pieces as separate bodies, so each outline is its own body and the combine that uses this one takes them all
-        const segs = s.segs.map(([a, b]) => [to2(a), to2(b)]), key = p => p.join(','), left = new Set(segs.keys()), loops = [];
+        const ends = c => c.t === 'line' ? c.p : c.t === 'arc' ? [c.s, c.e] : [];
+        const segs = cv, key = p => p.join(','), left = new Set(segs.keys()), loops = [];
         while (left.size) {
           const first = left.values().next().value, loop = [segs[first]]; left.delete(first);
           for (let grew = true; grew;) {
             grew = false;
             for (const i of left) {
-              const ends = loop.flat().map(key);
-              if (ends.includes(key(segs[i][0])) || ends.includes(key(segs[i][1]))) { loop.push(segs[i]); left.delete(i); grew = true; }
+              const have = loop.flatMap(ends).map(key);
+              if (ends(segs[i]).some(p => have.includes(key(p)))) { loop.push(segs[i]); left.delete(i); grew = true; }
             }
           }
           loops.push(loop);
         }
+        // Nesting: an outline inside another is a hole in it (the MG90S's recess fill is a plate with a round hole).
+        // Each outline at even depth is extruded with the outlines one level inside it as its holes.
+        const lpoly = lp => lp.flatMap(poly);
+        const inPoly = (p, segs) => { let c = false; for (const [a, b] of segs) if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < a[0] + (p[1] - a[1]) * (b[0] - a[0]) / (b[1] - a[1])) c = !c; return c; };
+        const probe = lp => lpoly(lp)[0][0];
+        const inside = loops.map((lp, i) => loops.map((o, j) => i !== j && inPoly(probe(lp), lpoly(o))));
+        const depth = inside.map(row => row.filter(Boolean).length);
         loops.forEach((lp, l) => {
-          const name = `${bb.body} ${k + 1}.${l + 1}`;
-          (PIECES[bb.body] = PIECES[bb.body] || []).push(name);
-          const pt = interior([{ curves: lp.map(p => ({ t: 'line', p })) }]);
+          if (depth[l] % 2) return;
+          const holes = loops.filter((o, j) => inside[j][l] && depth[j] === depth[l] + 1);
+          // Fusion numbers base bodies per component (Body2, Body3...), so the bushings' and the mount's collide in one design
+          const name = `${o.comp} ${bb.body} ${k + 1}.${l + 1}`, pk = `${o.comp}/${bb.body}`;
+          (PIECES[pk] = PIECES[pk] || []).push(name);
+          const pt = interior([lp, ...holes].map(c => ({ curves: c })));
           C('solid.extrude', { sketch: sk, profiles: [{ point: P(pt) }], distance: r(s.h1 - s.h0), name: `${sk}.${l + 1}`, operation: 'new', body_name: name });
         });
       });
     }
   } else if (o.type === 'CombineFeature') {
-    C('solid.combine', { target: o.target, tools: o.tools.flatMap(t => PIECES[t] || [t]), operation: o.operation, keep_tools: o.keep });
+    C('solid.combine', { target: o.target, tools: o.tools.flatMap(t => PIECES[`${o.comp}/${t}`] || [t]), operation: o.operation, keep_tools: o.keep });
   } else if (!RAW.has('flange') && o.name === 'Flange bed chamfer (wall face)') {
     // SolidCraft 0.20 refuses any chamfer on these edges ("would grow the part"), though a fillet there works.
     // Same 45 deg bevel as a cut: the flange outline (corner radius 4 = ear_corner_r) shrunk by d over d,
@@ -282,7 +326,7 @@ if (CHECK) {
     if (o.skip) continue;
     while (k < cmds.length && cmds[k].op !== o.i) k++;
     while (k < cmds.length && cmds[k].op === o.i) out.push(cmds[k++]);
-    const names = o.type === 'BaseFeature' ? [] : Object.keys(o.vols || {});
+    const names = o.type === 'BaseFeature' || o.foreign ? [] : Object.keys(o.vols || {});
     if (names.length) { out.push({ command: 'inspect.measure', params: { bodies: names } }); checks.push({ step: out.length, i: o.i, name: o.comp + ' ' + o.name, vols: o.vols }); }
   }
   cmds.length = 0; cmds.push(...out);

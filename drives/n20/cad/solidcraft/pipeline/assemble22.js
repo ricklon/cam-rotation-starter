@@ -36,6 +36,8 @@ for (const [comp, p] of Object.entries(ref)) {
 C('component.activate', { component: 'root' });
 for (const b of pairs) C('inspect.compare', { a: `Fusion ${b}`, b, tolerance: 0.01, color: { only_in_a: '#e03030', only_in_b: '#20a040' } });
 C('browser.visibility', { visible: false, items: pairs.map(b => `Fusion ${b}`) });
-C('file.save', { path: fwd(process.argv[3]), cache: true });
+// No body cache: with the native mount it is 50 MB of the file; SolidCraft rebuilds the bodies on opening instead.
+// Pass --cache to keep it (faster to open, about 14 MB).
+C('file.save', { path: fwd(process.argv[3]), cache: process.argv.includes('--cache') });
 fs.writeFileSync(process.argv[2], JSON.stringify({ commands: cmds }, null, 1));
 console.log('commands', cmds.length, 'pairs', pairs.length);
