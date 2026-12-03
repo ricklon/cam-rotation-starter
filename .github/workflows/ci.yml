@@ -42,9 +42,9 @@ jobs:
           predicate-quantifier: every
           filters: |
             web:
-              - 'firmware/{web,data}/**'
+              - '{firmware/web/**,firmware/data/**,.github/workflows/ci.yml}'
             firmware:
-              - 'firmware/**'
+              - '{firmware/**,.github/workflows/ci.yml}'
               - '!firmware/README.md'
               - '!firmware/AGENTS.md'
 
