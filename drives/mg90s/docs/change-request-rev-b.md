@@ -1,6 +1,6 @@
 # Change request: MG90S rev B
 
-**Status: proposed (2026-12-03). Nothing here is in the Fusion document yet.** Tag `v1.0-mg90s` (Fusion *Cam Rotation Starter* version 48, now version 51) is unchanged.
+**Status: proposed (2026-12-03). Item 6 decided 2026-12-03: yes, the perfboard. The mount and pod for it are in SolidCraft, not Fusion: see [`cad/solidcraft/rev-b`](../cad/solidcraft/rev-b/README.md). Nothing here is in the Fusion document.** Tag `v1.0-mg90s` (Fusion *Cam Rotation Starter* version 48, now version 51) is unchanged.
 
 The N20 drive has been through two change requests and a rev C since the MG90S was tagged. Some of what it learned applies to the MG90S as is; some is a choice to make. This note lists both, so the MG90S can be updated deliberately rather than drifting apart from the N20. Per `AGENTS.md`, each change goes into the MG90S's own Fusion document; nothing is shared by editing the N20's.
 
@@ -25,6 +25,8 @@ After part 1: re-run `wires.py` for any moved wire and update [`cut-list.csv`](c
 Each of these changes how the drive is built, not just how it fits. Decide them before starting the Fusion work, because 6 changes where most of part 1 lands.
 
 ### 6. Perfboard and ESP32-C6 Super Mini
+
+**Decided 2026-12-03: yes.** The mount for it is built: the N20's perfboard seat on the −Y face, and none of the XIAO, PD, C1 or D1 cuts ([`cad/solidcraft/rev-b`](../cad/solidcraft/rev-b/README.md)). Items 1–3 are moot. The board layout and the electronics cover are still to do.
 
 The N20's rev C put the PD board, the Super Mini, the diode, the capacitors and the knob on a 1/4-size ElectroCookie perfboard, under a printed cover that forms the mount's outer wall. Links on the board's underside replace most of the loose wires.
 
