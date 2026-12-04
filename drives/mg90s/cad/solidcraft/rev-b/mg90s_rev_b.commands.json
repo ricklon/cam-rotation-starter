@@ -609,6 +609,270 @@
    }
   },
   {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_t",
+    "expression": "1.6 mm",
+    "comment": "perfboard thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_pitch",
+    "expression": "2.54 mm",
+    "comment": "perfboard hole pitch"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_half_u",
+    "expression": "19.05 mm",
+    "comment": "board centre to its J edge (the edge toward the base)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_top",
+    "expression": "pb_y - pb_t",
+    "comment": "board component side (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "c1_u",
+    "expression": "-13.5 mm",
+    "comment": "C1 can centre across the columns (over A-C, rows 4-7)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "c1_v",
+    "expression": "-9.6 mm",
+    "comment": "C1 can centre along the rows"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "c3_u",
+    "expression": "14.4 mm",
+    "comment": "C3 can centre across the columns (leads in I7/I8 bent about 3 mm toward the J edge; assumed)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "c3_v",
+    "expression": "-4 mm",
+    "comment": "C3 can centre along the rows (between rows 7 and 8; assumed)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cap_dia",
+    "expression": "8 mm",
+    "comment": "C1 and C3 can diameter (measured)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rv1_v",
+    "expression": "2*pb_pitch",
+    "comment": "RV1 centre along the rows (J11, its wiper)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rv1_axis_h",
+    "expression": "5 mm",
+    "comment": "RV1 shaft centre above the board top (measured)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rv1_bush_past",
+    "expression": "5 mm",
+    "comment": "RV1 threaded bushing past the board J edge (measured)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rv1_bush_len",
+    "expression": "5 mm",
+    "comment": "RV1 M7 bushing length from its body face (assumed)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rv1_body_w",
+    "expression": "10 mm",
+    "comment": "RV1 body width along the board edge (assumed)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rv1_body_d",
+    "expression": "6.5 mm",
+    "comment": "RV1 body depth from its face back over the board (assumed)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rv1_face",
+    "expression": "pb_half_u + rv1_bush_past - rv1_bush_len",
+    "comment": "RV1 body face, across the columns (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_h",
+    "expression": "9 mm",
+    "comment": "board top to the underside of the cover top: the post height"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_t",
+    "expression": "2 mm",
+    "comment": "cover top thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_len",
+    "expression": "55.2 mm",
+    "comment": "cover length along X, over its end walls"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_side",
+    "expression": "1.6 mm",
+    "comment": "end wall thickness (+X and -X)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_reach_a",
+    "expression": "20.7 mm",
+    "comment": "cover top past the board centre toward the A edge, where it is open"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_drop",
+    "expression": "1.5 mm",
+    "comment": "walls reach this far below the board top, toward the mount"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_post_d",
+    "expression": "5 mm",
+    "comment": "post diameter"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_screw_d",
+    "expression": "2.4 mm",
+    "comment": "M2 clearance through the posts and the top"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_j_gap",
+    "expression": "0.3 mm",
+    "comment": "board J edge to the J wall (RV1 face must not pass the J edge: rv1_face <= pb_half_u)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_j_in",
+    "expression": "pb_half_u + cov_j_gap",
+    "comment": "J wall inside face, across the columns (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_j_wall",
+    "expression": "2 mm",
+    "comment": "J wall thickness, where RV1 clamps"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_usb_u",
+    "expression": "8.2 mm",
+    "comment": "the -X end is open from here to the A edge, over both USB-C ports"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_usb_trim",
+    "expression": "0.2 mm",
+    "comment": "over the ports the top stops this far inside the -X end wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_part_clear",
+    "expression": "0.5 mm",
+    "comment": "clearance round the parts that pass through the top"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rv1_hole",
+    "expression": "7.2 mm",
+    "comment": "knob hole in the J wall, for the M7 bushing"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_nut_recess_d",
+    "expression": "11.5 mm",
+    "comment": "recess round the knob hole outside, for the nut and washer"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cov_nut_recess",
+    "expression": "0.8 mm",
+    "comment": "recess depth: the wall is cov_j_wall minus this at the nut"
+   }
+  },
+  {
    "command": "component.create",
    "params": {
     "name": "Servo_Mount"
@@ -1380,6 +1644,299 @@
      "((notch_x0) + (notch_x1))/2",
      "((half_w - 1 mm) + (half_w + notch_depth))/2",
      "((notch_z0) + (notch_z1))/2"
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Electronics_Cover"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Cover top",
+    "operation": "new",
+    "length": "(pb_cx + cov_len/2) - (pb_cx - cov_len/2)",
+    "width": "(pb_top - cov_h) - (pb_top - cov_h - cov_t)",
+    "height": "(pb_cz + cov_reach_a) - (pb_cz - cov_j_in)",
+    "center": [
+     "((pb_cx - cov_len/2) + (pb_cx + cov_len/2))/2",
+     "((pb_top - cov_h - cov_t) + (pb_top - cov_h))/2",
+     "((pb_cz - cov_j_in) + (pb_cz + cov_reach_a))/2"
+    ],
+    "body_name": "Electronics_Cover"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "J wall",
+    "operation": "join",
+    "length": "(pb_cx + cov_len/2) - (pb_cx - cov_len/2)",
+    "width": "(pb_top + cov_drop) - (pb_top - cov_h - cov_t)",
+    "height": "(pb_cz - cov_j_in) - (pb_cz - cov_j_in - cov_j_wall)",
+    "center": [
+     "((pb_cx - cov_len/2) + (pb_cx + cov_len/2))/2",
+     "((pb_top - cov_h - cov_t) + (pb_top + cov_drop))/2",
+     "((pb_cz - cov_j_in - cov_j_wall) + (pb_cz - cov_j_in))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "-X end wall",
+    "operation": "join",
+    "length": "(pb_cx - cov_len/2 + cov_side) - (pb_cx - cov_len/2)",
+    "width": "(pb_top + cov_drop) - (pb_top - cov_h)",
+    "height": "(pb_cz + cov_reach_a) - (pb_cz - cov_j_in)",
+    "center": [
+     "((pb_cx - cov_len/2) + (pb_cx - cov_len/2 + cov_side))/2",
+     "((pb_top - cov_h) + (pb_top + cov_drop))/2",
+     "((pb_cz - cov_j_in) + (pb_cz + cov_reach_a))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "+X end wall",
+    "operation": "join",
+    "length": "(pb_cx + cov_len/2) - (pb_cx + cov_len/2 - cov_side)",
+    "width": "(pb_top + cov_drop) - (pb_top - cov_h)",
+    "height": "(pb_cz + cov_reach_a) - (pb_cz - cov_j_in)",
+    "center": [
+     "((pb_cx + cov_len/2 - cov_side) + (pb_cx + cov_len/2))/2",
+     "((pb_top - cov_h) + (pb_top + cov_drop))/2",
+     "((pb_cz - cov_j_in) + (pb_cz + cov_reach_a))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Post +X lower",
+    "operation": "join",
+    "diameter": "cov_post_d",
+    "height": "cov_h",
+    "base": [
+     "pb_xr",
+     "pb_top",
+     "pb_zl"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Post +X upper",
+    "operation": "join",
+    "diameter": "cov_post_d",
+    "height": "cov_h",
+    "base": [
+     "pb_xr",
+     "pb_top",
+     "pb_zu"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Post -X lower",
+    "operation": "join",
+    "diameter": "cov_post_d",
+    "height": "cov_h",
+    "base": [
+     "pb_xl",
+     "pb_top",
+     "pb_zl"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Screw hole +X lower",
+    "operation": "cut",
+    "diameter": "cov_screw_d",
+    "height": "cov_h + cov_t + 2 mm",
+    "base": [
+     "pb_xr",
+     "pb_top + 1 mm",
+     "pb_zl"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Screw hole +X upper",
+    "operation": "cut",
+    "diameter": "cov_screw_d",
+    "height": "cov_h + cov_t + 2 mm",
+    "base": [
+     "pb_xr",
+     "pb_top + 1 mm",
+     "pb_zu"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Screw hole -X lower",
+    "operation": "cut",
+    "diameter": "cov_screw_d",
+    "height": "cov_h + cov_t + 2 mm",
+    "base": [
+     "pb_xl",
+     "pb_top + 1 mm",
+     "pb_zl"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "USB-C end",
+    "operation": "cut",
+    "length": "(pb_cx - cov_len/2 + cov_side + cov_usb_trim) - (pb_cx - cov_len/2 - 1 mm)",
+    "width": "(pb_top + cov_drop + 1 mm) - (pb_top - cov_h - cov_t - 1 mm)",
+    "height": "(pb_cz + cov_reach_a + 1 mm) - (pb_cz - cov_usb_u)",
+    "center": [
+     "((pb_cx - cov_len/2 - 1 mm) + (pb_cx - cov_len/2 + cov_side + cov_usb_trim))/2",
+     "((pb_top - cov_h - cov_t - 1 mm) + (pb_top + cov_drop + 1 mm))/2",
+     "((pb_cz - cov_usb_u) + (pb_cz + cov_reach_a + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "C1 hole",
+    "operation": "cut",
+    "diameter": "cap_dia + 2*cov_part_clear",
+    "height": "cov_t + 2 mm",
+    "base": [
+     "pb_cx - (c1_v)",
+     "pb_top - cov_h + 1 mm",
+     "pb_cz - (c1_u)"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "C3 hole",
+    "operation": "cut",
+    "diameter": "cap_dia + 2*cov_part_clear",
+    "height": "cov_t + 2 mm",
+    "base": [
+     "pb_cx - (c3_v)",
+     "pb_top - cov_h + 1 mm",
+     "pb_cz - (c3_u)"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "RV1 notch",
+    "operation": "cut",
+    "length": "(pb_cx - rv1_v + rv1_body_w/2 + cov_part_clear) - (pb_cx - rv1_v - rv1_body_w/2 - cov_part_clear)",
+    "width": "(pb_top - cov_h + 1 mm) - (pb_top - cov_h - cov_t - 1 mm)",
+    "height": "(pb_cz - (rv1_face - rv1_body_d - cov_part_clear)) - (pb_cz - cov_j_in - 0.01 mm)",
+    "center": [
+     "((pb_cx - rv1_v - rv1_body_w/2 - cov_part_clear) + (pb_cx - rv1_v + rv1_body_w/2 + cov_part_clear))/2",
+     "((pb_top - cov_h - cov_t - 1 mm) + (pb_top - cov_h + 1 mm))/2",
+     "((pb_cz - cov_j_in - 0.01 mm) + (pb_cz - (rv1_face - rv1_body_d - cov_part_clear)))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Knob hole",
+    "operation": "cut",
+    "diameter": "rv1_hole",
+    "height": "cov_j_wall + 2 mm",
+    "base": [
+     "pb_cx - rv1_v",
+     "pb_top - rv1_axis_h",
+     "pb_cz - cov_j_in + 1 mm"
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Nut recess",
+    "operation": "cut",
+    "diameter": "cov_nut_recess_d",
+    "height": "cov_nut_recess + 1 mm",
+    "base": [
+     "pb_cx - rv1_v",
+     "pb_top - rv1_axis_h",
+     "pb_cz - cov_j_in - cov_j_wall + cov_nut_recess"
+    ],
+    "axis": [
+     0,
+     0,
+     -1
     ]
    }
   },

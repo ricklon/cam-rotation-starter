@@ -26,7 +26,7 @@ Each of these changes how the drive is built, not just how it fits. Decide them 
 
 ### 6. Perfboard and ESP32-C6 Super Mini
 
-**Decided 2026-12-03: yes.** The mount for it is built: the N20's perfboard seat on the −Y face, and none of the XIAO, PD, C1 or D1 cuts ([`cad/solidcraft/rev-b`](../cad/solidcraft/rev-b/README.md)). Items 1–3 are moot. The board layout is in [perfboard.md](perfboard.md): every part the N20 also has sits in the N20's holes, so the N20's electronics cover should fit (not yet test-fitted).
+**Decided 2026-12-03: yes.** The mount for it is built: the N20's perfboard seat on the −Y face, and none of the XIAO, PD, C1 or D1 cuts ([`cad/solidcraft/rev-b`](../cad/solidcraft/rev-b/README.md)). Items 1–3 are moot. The board layout is in [perfboard.md](perfboard.md): every part the N20 also has sits in the N20's holes, so its electronics cover is the N20's without the motor-cable notch, rebuilt in SolidCraft (not yet test-fitted).
 
 The N20's rev C put the PD board, the Super Mini, the diode, the capacitors and the knob on a 1/4-size ElectroCookie perfboard, under a printed cover that forms the mount's outer wall. Links on the board's underside replace most of the loose wires.
 
