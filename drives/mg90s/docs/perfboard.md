@@ -12,9 +12,9 @@ The perfboard carries:
 - the speed knob RV1, an RK097N pot, which moves here from the pod
 - R1, the 330 Ω resistor in the servo signal, lying flat
 
-Two things come to it from the mount: the servo's three leads (W24–W26) and the button's two (W6, W11). The **direction switch is gone**, as on the N20 (decided 2026-12-04, [item 7](change-request-rev-b.md#7-the-direction-switch)): the drive runs forward from the panel, and the web app can still reverse. The **pod now holds only the button** ([item 8](change-request-rev-b.md#8-the-speed-knob-on-the-board)).
+Two things come to it from the mount: the servo's three leads (W24–W26) and the button's two (W6, W11). **Wire and link IDs on this page follow the N20's**, so a link has the same ID, holes and length on both drives. They don't match rev A's: there, W1, W2, W4 and W5 are the servo's leads and the XIAO's ground. The **direction switch is gone**, as on the N20 (decided 2026-12-04, [item 7](change-request-rev-b.md#7-the-direction-switch)): the drive runs forward from the panel, and the web app can still reverse. The **pod now holds only the button** ([item 8](change-request-rev-b.md#8-the-speed-knob-on-the-board)).
 
-**Built to share the N20's parts.** The board, its orientation and its hole names are the N20's, and every part the two drives share sits in the same holes: U1, U2, D1, C1, C3, RV1 and the eight links that stay. So the N20's [`N20_Electronics_Cover`](../../n20/cad/stl/README.md) should fit as it is: the same posts, the same open −X end over both USB-C ports, the same holes for C1 and C3, and the same notch and hole for RV1. Its notch for the motor cable goes unused. The mount's seat is identical to the N20's (see the [rev B README](../cad/solidcraft/rev-b/README.md#how-it-was-checked)). **None of this has been test-fitted yet.** The N20's [perfboard page](../../n20/docs/perfboard.md) and its [step-by-step wiring guide](../../n20/docs/wiring-steps.md) cover the shared steps in more detail, with pictures.
+**Built to share the N20's parts.** The board, its orientation and its hole names are the N20's, and every part the two drives share sits in the same holes: U1, U2, D1, C1, C3, RV1 and the eight links that stay. So the N20's [`N20_Electronics_Cover`](../../n20/cad/stl/README.md) should fit as it is: the same posts, the same open −X end over both USB-C ports, the same holes for C1 and C3, and the same notch and hole for RV1. Its notch for the motor cable goes unused. The mount's seat is identical to the N20's (see the [rev B README](../cad/solidcraft/rev-b/README.md#how-it-was-checked)), and the N20's cover (Fusion *Cam Rotation N20* version 41), placed as it sits on the N20, doesn't touch the rev B mount or pod. **None of this has been test-fitted on a real board yet.** The N20's [perfboard page](../../n20/docs/perfboard.md) and its [step-by-step wiring guide](../../n20/docs/wiring-steps.md) cover the shared steps in more detail, with pictures.
 
 ![Hole map of the MG90S perfboard, component side, row 1 at the top and column A at the left. The Super Mini U2 straddles the centre channel in rows 8 to 17 with header pins at D12 GPIO18, D13 GPIO19, D14 GPIO20, D15 3V3, D16 GND, D17 5V and H11 to H15 GPIO4, GPIO3, GPIO2, GPIO1 and GPIO0; its USB-C port is past row 17. The PD board U1 lies over columns A to C, rows 9 to 17, with W1 and W2 from its pads to A7 and A8. D1 stands at A3 with its cathode lead in A2. C1 stands over columns A to C, rows 4 to 7, leads to C7 and B4. C3 stands over I7 and I8. RV1 stands on J10 to J12 with its shaft off the right-hand edge. R1 lies flat across the channel from E5 to H5. Dashed lines show the eight underside links in their colours: W16, W18, W4, W17, W5, W21, W22 and W23. Rings mark the wires that come in from the underside: the servo's orange W24 at I5, red W25 at E3 and brown W26 at E4, and the button's W6 at I14 and W11 at J8.](images/perfboard.svg)
 
@@ -47,7 +47,7 @@ The same board as the N20's, drawn the same way. Here is the short version; the 
 | Ref | Part | Where |
 |---|---|---|
 | U1 | USB-C PD trigger board, set to 5 V, screw terminal removed | Over columns A–C, rows 9–17, USB-C past row 17, on two 3 mm double-sided foam pads. No pins: W1 and W2 run from its + and − pads down to A7 and A8. **Go by the + and − printed on your board**, and check + reads +5 V against − before soldering. |
-| U2 | ESP32-C6 Super Mini, component side up, USB-C past row 17 | Straddles the channel, rows 8–17. Pins **D12–D17** (GPIO18, GPIO19, GPIO20, 3V3, GND, 5V) and **H11–H15** (GPIO4, GPIO3, GPIO2, GPIO1, GPIO0), as on the N20. Leave H10 (GPIO5) out: strip 10 right carries 3V3. GPIO19, GPIO20, GPIO2 and GPIO0 are pinned only to hold the module: nothing else is in their strips. |
+| U2 | ESP32-C6 Super Mini, component side up, USB-C past row 17 | Straddles the channel, rows 8–17. **Fit header pins only at D12–D17** (GPIO18, GPIO19, GPIO20, 3V3, GND, 5V) **and H11–H15** (GPIO4, GPIO3, GPIO2, GPIO1, GPIO0), as on the N20, and pull the others out of the strips with pliers. The others would join strips that carry something else: D8 and H8 the two GND strips, H10 (GPIO5) the 3V3 strip, D9–D11 and H9 strips under U1. GPIO19, GPIO20, GPIO2 and GPIO0 are pinned only to hold the module: nothing else is in their strips. |
 | D1 | 1N5817 Schottky, standing | Anode lead in A3, banded end up; the cathode lead bends over and down into A2. |
 | C1 | 470 µF electrolytic, 8 × 13 mm, ≥ 10 V, standing | Over columns A–C, rows 4–7, 1.5 mm off the board. **+ (long leg) in C7, − (stripe) in B4**, leads sleeved: they cross the pads of rows 5 and 6. Its top comes through the cover's 9 mm hole. |
 | C3 | 470 µF electrolytic, 8 × 13 mm, ≥ 6.3 V (10 V preferred), standing | Over I7/I8, its centre about 3 mm toward the J edge. **+ in I7, − (stripe) in I8.** Its top comes through the cover's other 9 mm hole. Not to be confused with hole C3. |
@@ -82,7 +82,7 @@ Strips 13 and 14 left and 13 and 15 right hold only a header pin. Strips 1 and 6
 
 ## Links (underside)
 
-Eight links of 30 AWG stranded wire on the underside, each from hole to hole. They are eight of the N20's twelve, in the same holes and lanes, so they have the same cut lengths. The N20's W12, W13, W30 and W31 went to the DRV8833 and the encoder, and aren't needed here.
+Eight links of 30 AWG stranded wire on the underside, each from hole to hole. They are eight of the N20's twelve, in the same holes and lanes, so they have the same cut lengths. The hole map shows which holes each joins, not its route: lay them along the N20's lanes (its [hole map](../../n20/docs/perfboard.md) shows them). The N20's W12, W13, W30 and W31 went to the DRV8833 and the encoder, and aren't needed here.
 
 | Link | Colour | From | To | Job | Cut |
 |---|---|---|---|---|---|
@@ -111,7 +111,7 @@ The servo's leads and the button's leads come up the servo-lead groove on the mo
 
 The routed lengths are **estimates**, not routes measured in a model: straight runs between points on the rev B mount, from where the servo's cable leaves its case, or from the button, as the rev A cut list measured them. The cut lengths follow the usual rule (× 1.15 + 10 mm, rounded up to 5 mm). Cut the servo's leads long and trim them to fit.
 
-The button's own leads are 150 mm, so they won't reach. As on the N20, cut them to about 30 mm and splice 30 AWG on inside the pod (white to one lead, black to the other: they're interchangeable), with the two joints staggered and each under heat-shrink. The pod no longer unplugs: to take it off, unsolder W6 and W11 at the board.
+Use the button's own leads (150 mm) if they reach; by these estimates W11 won't, and W6 may not. Otherwise, as on the N20, cut them to about 30 mm and splice 30 AWG on inside the pod (white to one lead, black to the other: they're interchangeable), with the two joints staggered and each under heat-shrink. The pod no longer unplugs: to take it off, unsolder W6 and W11 at the board.
 
 **The servo's cable has no strain relief yet** ([item 4](change-request-rev-b.md#part-1-fixes-to-carry-over)). Its leads are soldered to the board, and the cable lies loose in the groove between the servo and the board. Don't let the board hang on it while the cover is off.
 
@@ -154,6 +154,6 @@ Before power, check every row for continuity, and that +5V, the Super Mini's 5 V
 
 ## Still to do
 
-- **Test-fit the N20's cover** on a rev B mount and board. If it doesn't fit, the MG90S needs its own cover (in SolidCraft, from the N20's).
+- **Test-fit the N20's cover** on a rev B mount and board. It clears the mount in CAD; if the real one doesn't fit, the MG90S needs its own cover (in SolidCraft, from the N20's).
 - **Inrush.** C1 and C3 together are 940 µF, charged through the PD board when the cable goes in. The N20's [notes on that](../../n20/docs/wiring.md#why-its-wired-this-way) apply here too: test with the charger you'll use, and drop C3 (or C1) to 220 µF if it cycles.
 - **Switch the wiring page over:** once rev B is built, the [wiring page](wiring.md), [`cut-list.csv`](cut-list.csv), the [schematic](images/schematic.svg), the [assembly guide](assembly.md) and the parts list move to rev B, and the print files are exported from SolidCraft.

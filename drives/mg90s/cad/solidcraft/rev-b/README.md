@@ -69,6 +69,6 @@ The fillets and chamfers pick their edges by points written as numbers in `servo
 ## Not done yet
 
 - **The perfboard layout is done** ([perfboard.md](../../../docs/perfboard.md), 2026-12-04), but the wiring page, cut list and schematic still describe the loose-wired drive until rev B is built.
-- **An electronics cover.** The layout puts every shared part in the N20's holes, so the N20's cover should fit as it is (its motor-cable notch unused). Test-fit it before making an MG90S cover.
+- **An electronics cover.** The layout puts every shared part in the N20's holes, so the N20's cover should fit as it is (its motor-cable notch unused). Placed as on the N20 (its Fusion version 41 STEP), it doesn't touch the rev B mount or pod (`inspect.interference`). Test-fit a real one before making an MG90S cover.
 - **Print files.** [`../../stl`](../../stl/README.md) still holds Fusion version 52's parts. Export the two bodies as STL and orient them with [`orient_stl.py`](../../fusion/orient_stl.py) once the cover is settled. Print the mount wall face down, as before: the gussets are there for that orientation.
 - **The adapters, bushings, clamps, shims and coupons** are unchanged by rev B. Their v52 port and the Fusion STLs still apply.
