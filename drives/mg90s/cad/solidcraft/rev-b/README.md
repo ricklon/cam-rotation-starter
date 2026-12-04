@@ -1,19 +1,19 @@
 # MG90S rev B in SolidCraft
 
-The MG90S drive's mount and control pod, rebuilt natively in SolidCraft from user parameters for rev B. Rev B puts the electronics on the N20's perfboard (see [change request item 6](../../../docs/change-request-rev-b.md#6-perfboard-and-esp32-c6-super-mini)). The mount loses every cut the loose-wired boards needed and gains the N20's perfboard seat. Built with solidcraft-cli 0.54.1 on 2026-12-03.
+The MG90S drive's mount, control pod and electronics cover, built natively in SolidCraft from user parameters for rev B. Rev B puts the electronics on the N20's perfboard (see [change request item 6](../../../docs/change-request-rev-b.md#6-perfboard-and-esp32-c6-super-mini)). The mount loses every cut the loose-wired boards needed and gains the N20's perfboard seat. Built with solidcraft-cli 0.54.1 on 2026-12-03.
 
-This is where rev B's mount and pod are edited. The [v52 port](../README.md) beside it stays as the record of Fusion version 52, the last MG90S design in Fusion.
+This is where rev B's mount, pod and cover are edited. The [v52 port](../README.md) beside it stays as the record of Fusion version 52, the last MG90S design in Fusion.
 
 | File | What |
 |---|---|
-| `MG90S rev B.solidcraft` | The design: `Servo_Mount` and `Control_Pod`, each in its own component, driven by one set of 76 user parameters. It's saved without a body cache, so SolidCraft rebuilds the bodies on opening. |
-| `servo_mount.js`, `control_pod.js` | Each part's parameters (with comments) and features |
+| `MG90S rev B.solidcraft` | The design: `Servo_Mount`, `Control_Pod` and `Electronics_Cover`, each in its own component, driven by one set of 109 user parameters. It's saved without a body cache, so SolidCraft rebuilds the bodies on opening. |
+| `servo_mount.js`, `control_pod.js`, `electronics_cover.js` | Each part's parameters (with comments) and features |
 | `build.js`, `lib.js` | Write `mg90s_rev_b.commands.json`, the command script that builds the design |
 | `perfboard.js` | The [perfboard layout](../../../docs/perfboard.md) as data: checks its nets and draws `docs/images/perfboard.svg` |
 
 ## Changing it
 
-Open `MG90S rev B.solidcraft` and change a user parameter. Every size and position is an expression of the parameters, and the two parts share the ones they have in common (`half_w`, `end_x0`, `wall_x1`, and the pod screw positions `pod_x0`, `pod_x1`, `pod_z0`, `pod_z1`, `pod_z_top`), so the mount and the pod move together.
+Open `MG90S rev B.solidcraft` and change a user parameter. Every size and position is an expression of the parameters, and the mount and pod share the ones they have in common (`half_w`, `end_x0`, `wall_x1`, and the pod screw positions `pod_x0`, `pod_x1`, `pod_z0`, `pod_z1`, `pod_z_top`), so the mount and the pod move together. The cover shares the board seat's (`pb_cx`, `pb_cz`, `pb_gap`, the corner holes) and follows it.
 
 To add or remove a feature, or to change a parameter's default, edit the part's `.js` file and rebuild:
 
@@ -52,6 +52,17 @@ The fillets and chamfers pick their edges by points written as numbers in `servo
   - The direction switch and speed pot holes in the front panel (2026-12-04): the switch is dropped and the knob moves onto the perfboard ([change request items 7 and 8](../../../docs/change-request-rev-b.md#7-the-direction-switch)).
 - **Kept:** the 12 mm button in the bottom wall.
 
+## The electronics cover
+
+The cover over the perfboard, 16 features. It becomes the mount's outer −Y wall. It's the N20 rev C cover (`N20_Electronics_Cover`, Fusion *Cam Rotation N20* version 41) without the 7 mm notch for the N20's motor cable: the servo's wires come up behind the board instead.
+
+- **Top:** 2 mm thick, 9 mm above the board's component side (`cov_h`), with 9 mm holes for C1 and C3 and a notch for RV1's body.
+- **Walls:** the +X and −X end walls and the J-edge wall reach 1.5 mm past the board's top. The side toward the box wall is open, and so is the −X end over both USB-C ports.
+- **Posts:** three 5 mm posts, with M2 clearance holes, over the mount's +X lower, +X upper and −X lower pilots. The −X upper corner (A17) is under U1 and has no post or screw.
+- **Knob wall:** the J-edge wall stands 0.3 mm past the board edge and is 2 mm thick. It has RV1's Ø7.2 mm hole at the shaft height (5 mm), with an Ø11.5 × 0.8 mm recess outside for the nut.
+
+Fusion's history built the cover the wrong way round, mirrored it, trimmed it and added the knob wall back. Here it's 4 boxes, 3 posts and the cuts, each sized from the board seat and the parts' parameters (`c1_*`, `c3_*`, `rv1_*`, `cov_*`). RV1's body size and C3's position are still assumed, as on the N20.
+
 ## How it was checked
 
 - **Against Fusion version 52** (`inspect.compare`, 0.01 mm, Fusion's STEP in [`../pipeline/v52/fusion_ref`](../pipeline/v52/fusion_ref)):
@@ -62,13 +73,18 @@ The fillets and chamfers pick their edges by points written as numbers in `servo
   - Mount alone: `mount_h`, `pb_cx`, `pb_gap`, `recess_depth`, `bore_d`.
   - Pod alone: `pod_depth`, `btn12_x` (before the switch and pot holes were dropped).
   - Combined design: `half_w`, `pod_x0`.
-- **Interference:** none between the mount and the pod.
-- **Volumes:** `Servo_Mount` 47,424.98 mm³ (Fusion version 52: 43,322.54), `Control_Pod` 8,094.51 mm³ (Fusion version 52, with the switch and pot holes: 7,962.16). The committed file was reopened and rebuilt to these numbers with no feature errors.
+- **The cover against the N20's:** built with the N20's motor notch (an option in `electronics_cover.js`, not in the design), it matches Fusion's `N20_Electronics_Cover` STEP (version 41, placed as on the N20) exactly: 6,208.90 mm³ each, with a largest deviation of 0.002 mm. Without the notch it's 6,397.90 mm³. The notch also cut 1 mm into the top, so the difference is 189 mm³.
+  - **Posts and holes:** the posts are on the mount's pilots by construction (`pb_xl`, `pb_xr`, `pb_zl`, `pb_zu`).
+  - **C1 and C3 holes:** these sit where the N20's do, and C1, C3 and RV1 are in the N20's holes on the [board](../../../docs/perfboard.md).
+- **Interference:** none between any two of the mount, the pod and the cover. The cover's walls stop 0.1 mm short of the board's back, as on the N20.
+- **The knob and the plugs:** rough envelopes don't touch the mount, the pod or the cover. They were RV1's nut and knob cap (Ø15.6 × 17 mm) and the two USB-C plugs (12.5 × 6.5 mm, 40 mm long). Each plug starts at its port's mouth: U1's 1.4 mm outside the board's −X edge, the Super Mini's 3 mm inside it. Over the ports the cover's top stops 0.4 mm past the board edge, 1 mm short of U1's port.
+- **The cover's parameters:** `pb_cx`, `pb_gap`, `half_w` and `cov_h` were changed and set back in one run. The cover followed the board seat, still 0.1 mm off it, and nothing interfered. The volumes came back exactly.
+- **Volumes:** `Servo_Mount` 47,424.98 mm³ (Fusion version 52: 43,322.54), `Control_Pod` 8,094.51 mm³ (Fusion version 52, with the switch and pot holes: 7,962.16), `Electronics_Cover` 6,397.90 mm³. The committed file was reopened and rebuilt to these numbers with no feature errors.
 - **Clearances:** unchanged from Fusion version 52. The side walls are still 14.675 mm from the servo axis inside, and the pod's interior is still 23 × 34 × 22 mm.
 
 ## Not done yet
 
 - **The perfboard layout is done** ([perfboard.md](../../../docs/perfboard.md), 2026-12-04), but the wiring page, cut list and schematic still describe the loose-wired drive until rev B is built.
-- **An electronics cover.** The layout puts every shared part in the N20's holes, so the N20's cover should fit as it is (its motor-cable notch unused). Placed as on the N20 (its Fusion version 41 STEP), it doesn't touch the rev B mount or pod (`inspect.interference`). Test-fit a real one before making an MG90S cover.
-- **Print files.** [`../../stl`](../../stl/README.md) still holds Fusion version 52's parts. Export the two bodies as STL and orient them with [`orient_stl.py`](../../fusion/orient_stl.py) once the cover is settled. Print the mount wall face down, as before: the gussets are there for that orientation.
+- **A test fit.** The cover clears the mount and the pod in CAD, but nothing has been built on a real rev B mount and board.
+- **Print files.** [`../../stl`](../../stl/README.md) still holds Fusion version 52's parts. Export the three bodies as STL and orient them with [`orient_stl.py`](../../fusion/orient_stl.py). Print the cover top down. Print the mount wall face down, as before: the gussets are there for that orientation.
 - **The adapters, bushings, clamps, shims and coupons** are unchanged by rev B. Their v52 port and the Fusion STLs still apply.

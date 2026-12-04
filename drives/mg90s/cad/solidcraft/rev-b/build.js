@@ -1,9 +1,10 @@
-// Both rev B parts in one SolidCraft design, each in its own component, sharing one set of user
-// parameters: change half_w, end_x0, wall_x1 or a pod screw position and the mount and the pod follow.
+// The rev B parts in one SolidCraft design, each in its own component, sharing one set of user
+// parameters: change half_w, end_x0, wall_x1 or a pod screw position and the mount and the pod follow;
+// change the board seat (pb_*) and the cover follows it.
 //   node build.js   -> mg90s_rev_b.commands.json
 // A parameter both parts declare must have the same expression in both, or this stops.
 const { script } = require('./lib');
-const parts = [require('./servo_mount'), require('./control_pod')];
+const parts = [require('./servo_mount'), require('./control_pod'), require('./electronics_cover')];
 
 const P = [], seen = new Map();
 for (const part of parts)
