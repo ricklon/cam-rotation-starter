@@ -1,6 +1,6 @@
 #!/bin/bash
 # build.sh <outdir> [part...] : convert, build and volume-check each part on its own, then the whole set as one
-# design with the stand-ins, saved as ../MG90S SolidCraft v52.solidcraft. Needs solidcraft-cli on PATH or SC set.
+# design with the stand-ins, saved as v52/MG90S SolidCraft v52.solidcraft (an archive: the parts are edited in ../rev-b). Needs solidcraft-cli on PATH or SC set.
 set -e
 cd "$(dirname "$0")"
 P=$(pwd); OUT=$(realpath -m "$1"); shift
@@ -19,5 +19,5 @@ for c in $PARTS; do
 done
 mkdir -p "$OUT/full"; cd "$OUT/full"
 node "$P/convert26.js" "$P/v52" script.json --only=$(echo $PARTS | tr ' ' ,) $RAW > /dev/null
-node "$P/assemble.js" script.json design.json "$P/../MG90S SolidCraft v52.solidcraft"
+node "$P/assemble.js" script.json design.json "$P/v52/MG90S SolidCraft v52.solidcraft"
 "$SC" run design.json > run.log 2>&1 && echo "saved MG90S SolidCraft v52.solidcraft" || grep -i error run.log | head -3

@@ -2,7 +2,7 @@
 
 The MG90S drive's printed parts, rebuilt natively in SolidCraft from the history of the Fusion design *Cam Rotation Starter*, version 52. Built with solidcraft-cli 0.54.1 on 2026-12-03.
 
-`MG90S SolidCraft v52.solidcraft` holds the 13 parts SolidCraft builds, in Fusion's positions, plus Fusion's STEP of the two it can't build yet. The bought parts (servo, XIAO, PD board, screws) are not in it.
+[`pipeline/v52/MG90S SolidCraft v52.solidcraft`](pipeline/v52), archived there on 2026-12-04, holds the 13 parts SolidCraft builds, in Fusion's positions, plus Fusion's STEP of the two it can't build yet. The bought parts (servo, XIAO, PD board, screws) are not in it.
 
 **This is the record of Fusion version 52, not the design.** Every printed part is now built from user parameters in [`rev-b/`](rev-b/README.md), and that's where they are changed: rev B's mount, pod and cover, and the parts rev A and rev B share. This port still has rev A's mount and pod, with the loose-wired electronics' pockets and seats. It was a trial, as the [N20 drive's](../../../n20/cad/solidcraft/pipeline/README.md) was. The [STLs](../stl/README.md) of rev A and of the shared parts still come from Fusion.
 
