@@ -563,54 +563,6 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "pod_sw_x",
-    "expression": "-4 mm",
-    "comment": "direction switch, X"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "pod_sw_z",
-    "expression": "5 mm",
-    "comment": "direction switch, Z"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "pod_sw_hole",
-    "expression": "6.2 mm",
-    "comment": "direction switch hole (MTS-103, 6 mm bushing)"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "pod_pot_x",
-    "expression": "2.5 mm",
-    "comment": "speed pot, X"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "pod_pot_z",
-    "expression": "21 mm",
-    "comment": "speed pot, Z"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "pod_pot_hole",
-    "expression": "7.2 mm",
-    "comment": "speed pot hole (M7 bushing)"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
     "name": "notch_x0",
     "expression": "-14 mm",
     "comment": "wire notch, -X (over the mount pod wire groove)"
@@ -1393,44 +1345,6 @@
      "pod_x1",
      "half_w - 1 mm",
      "pod_z_top"
-    ],
-    "axis": [
-     0,
-     1,
-     0
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "name": "Switch hole",
-    "operation": "cut",
-    "diameter": "pod_sw_hole",
-    "height": "panel_t + 2 mm",
-    "base": [
-     "pod_sw_x",
-     "pod_front - panel_t - 1 mm",
-     "pod_sw_z"
-    ],
-    "axis": [
-     0,
-     1,
-     0
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "name": "Pot hole",
-    "operation": "cut",
-    "diameter": "pod_pot_hole",
-    "height": "panel_t + 2 mm",
-    "base": [
-     "pod_pot_x",
-     "pod_front - panel_t - 1 mm",
-     "pod_pot_z"
     ],
     "axis": [
      0,

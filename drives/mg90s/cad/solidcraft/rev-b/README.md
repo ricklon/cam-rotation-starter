@@ -6,9 +6,10 @@ This is where rev B's mount and pod are edited. The [v52 port](../README.md) bes
 
 | File | What |
 |---|---|
-| `MG90S rev B.solidcraft` | The design: `Servo_Mount` and `Control_Pod`, each in its own component, driven by one set of 82 user parameters. It's saved without a body cache, so SolidCraft rebuilds the bodies on opening. |
+| `MG90S rev B.solidcraft` | The design: `Servo_Mount` and `Control_Pod`, each in its own component, driven by one set of 76 user parameters. It's saved without a body cache, so SolidCraft rebuilds the bodies on opening. |
 | `servo_mount.js`, `control_pod.js` | Each part's parameters (with comments) and features |
 | `build.js`, `lib.js` | Write `mg90s_rev_b.commands.json`, the command script that builds the design |
+| `perfboard.js` | The [perfboard layout](../../../docs/perfboard.md) as data: checks its nets and draws `docs/images/perfboard.svg` |
 
 ## Changing it
 
@@ -43,30 +44,31 @@ The fillets and chamfers pick their edges by points written as numbers in `servo
   - A rail at the +X end, where the side wall stops.
   - Four M2 pilots, 9 mm deep.
 
-**`Control_Pod`**, 11 features:
+**`Control_Pod`**, 9 features:
 
 - **Removed:**
   - The plugged old front-panel button hole. The plug stood 0.025 mm proud of the panel, and a 0.025 mm sliver of the hole was left behind it.
   - One of the two overlapping wire notches. The remaining notch is one rectangle covering both.
-- **Kept:** the controls: the 12 mm button in the bottom wall, and the direction switch and speed pot in the front panel.
+  - The direction switch and speed pot holes in the front panel (2026-12-04): the switch is dropped and the knob moves onto the perfboard ([change request items 7 and 8](../../../docs/change-request-rev-b.md#7-the-direction-switch)).
+- **Kept:** the 12 mm button in the bottom wall.
 
 ## How it was checked
 
 - **Against Fusion version 52** (`inspect.compare`, 0.01 mm, Fusion's STEP in [`../pipeline/v52/fusion_ref`](../pipeline/v52/fusion_ref)):
   - **Mount:** it differs only on the −Y side. That's the perfboard seat, the filled-in pockets and the 1 mm the servo-lead groove gave up, plus the two −X board pilots, which run into the side wall. The servo opening, walls, flange, bore, recess, pod pilots and pod wire route are identical.
-  - **Pod:** it differs only where listed above (1.1 mm³ of plug and 1.0 mm³ of sliver, and 9.4 mm³ more notch).
+  - **Pod:** it differs only where listed above (1.1 mm³ of plug and 1.0 mm³ of sliver, and 9.4 mm³ more notch). That was before the switch and pot holes were dropped; filling them added 141.8 mm³, which is their volume.
 - **Against the N20's mount** (Fusion *Cam Rotation N20* version 41): the perfboard rail, supports, gussets and pilots are identical, so the N20's board and cover screws fit. (The N20 keeps the 7 mm groove.)
 - **Parameters:** these were changed and set back, each in one run. Every feature rebuilt with no error or warning, and the volumes came back exactly.
   - Mount alone: `mount_h`, `pb_cx`, `pb_gap`, `recess_depth`, `bore_d`.
-  - Pod alone: `pod_depth`, `btn12_x`.
+  - Pod alone: `pod_depth`, `btn12_x` (before the switch and pot holes were dropped).
   - Combined design: `half_w`, `pod_x0`.
 - **Interference:** none between the mount and the pod.
-- **Volumes:** `Servo_Mount` 47,424.98 mm³ (Fusion version 52: 43,322.54), `Control_Pod` 7,952.70 mm³ (7,962.16). The committed file was reopened and rebuilt to these numbers with no feature errors.
+- **Volumes:** `Servo_Mount` 47,424.98 mm³ (Fusion version 52: 43,322.54), `Control_Pod` 8,094.51 mm³ (Fusion version 52, with the switch and pot holes: 7,962.16). The committed file was reopened and rebuilt to these numbers with no feature errors.
 - **Clearances:** unchanged from Fusion version 52. The side walls are still 14.675 mm from the servo axis inside, and the pod's interior is still 23 × 34 × 22 mm.
 
 ## Not done yet
 
-- **The perfboard layout for the MG90S circuit** (PD board, ESP32-C6, D1, C1, the servo's three wires, and the wires to the pod's button, switch and pot). The N20's [hole map](../../../../n20/docs/perfboard.md) is the starting point. The wiring docs, cut list and schematic still describe the loose-wired drive.
-- **An electronics cover.** The N20's cover fits the same seat, but its openings are for the N20's board (knob, C3, motor cable). The MG90S needs its own once the layout is settled.
-- **Print files.** [`../../stl`](../../stl/README.md) still holds Fusion version 52's parts. Export the two bodies as STL and orient them with [`orient_stl.py`](../../fusion/orient_stl.py) once the cover is done. Print the mount wall face down, as before: the gussets are there for that orientation.
+- **The perfboard layout is done** ([perfboard.md](../../../docs/perfboard.md), 2026-12-04), but the wiring page, cut list and schematic still describe the loose-wired drive until rev B is built.
+- **An electronics cover.** The layout puts every shared part in the N20's holes, so the N20's cover should fit as it is (its motor-cable notch unused). Placed as on the N20 (its Fusion version 41 STEP), it doesn't touch the rev B mount or pod (`inspect.interference`). Test-fit a real one before making an MG90S cover.
+- **Print files.** [`../../stl`](../../stl/README.md) still holds Fusion version 52's parts. Export the two bodies as STL and orient them with [`orient_stl.py`](../../fusion/orient_stl.py) once the cover is settled. Print the mount wall face down, as before: the gussets are there for that orientation.
 - **The adapters, bushings, clamps, shims and coupons** are unchanged by rev B. Their v52 port and the Fusion STLs still apply.
