@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 800" role="img" aria-label="Perfboard hole map for the MG90S drive, component side, row 1 at the top, column A at the left. The ESP32-C6 Super Mini U2 straddles the centre channel in rows 8 to 17, USB-C past row 17, with header pins at D12 GPIO18, D13 GPIO19, D14 GPIO20, D15 3V3, D16 GND, D17 5V, H11 GPIO4, H12 GPIO3, H13 GPIO2, H14 GPIO1, H15 GPIO0. The PD trigger board U1 lies over columns A to C, rows 9 to 17, its USB-C port also past row 17, with W1 from its plus pad to A7 and W2 from its minus pad to A8. D1 stands at A3 with its cathode lead in A2. C1 stands over columns A to C, rows 4 to 7, with its leads to C7 (plus) and B4 (minus). C3 stands over I7 (plus) and I8 (minus). The speed pot RV1 stands on its pins at J10, J11 and J12, its shaft pointing off the right-hand edge. R1, 330 ohms, lies flat across the channel from E5 to H5. Underside links: W16 B7 to C3, W18 B8 to C4, W4 C8 to C16, W17 B2 to C17, W5 C12 to C5, W21 A15 to I10, W22 C2 to H7, W23 A16 to H8. Wires in from the underside: W24 (servo orange) into I5, W25 (servo red) into E3, W26 (servo brown) into E4, W6 (S1 lead A) into I14, W11 (S1 lead B) into J8.">
+<style>
+.t{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;fill:#1c2729}
+.tb{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;font-weight:600;fill:#1c2729}
+.ts{font-family:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;font-size:13px;fill:#5d6b6e}
+.h{font-family:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;font-size:18px;font-weight:600;fill:#1c2729}
+.lbl{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;fill:#dfe8f5}
+</style>
+<rect width="1180" height="800" fill="#ffffff"/>
+<text class="h" x="24" y="36">MG90S drive perfboard (ElectroCookie 1/4 size): component side, rev B</text>
+<rect x="330" y="70" width="495.3" height="660.4" rx="26" fill="#1d4f8f"/>
+<rect x="384.34" y="124.34" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="124.34" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="157.36" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="157.36" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="190.38" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="190.38" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="223.4" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="223.4" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="256.42" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="256.42" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="289.44" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="289.44" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="322.46" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="322.46" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="355.48" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="355.48" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="388.5" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="388.5" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="421.52" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="421.52" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="454.54" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="454.54" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="487.56" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="487.56" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="520.58" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="520.58" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="553.6" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="553.6" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="586.62" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="586.62" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="619.64" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="619.64" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="384.34" y="652.66" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<rect x="615.48" y="652.66" width="155.48" height="23.4" rx="11.7" fill="#2f66a8"/>
+<circle cx="577.65" cy="136.04" r="20.8" fill="#ffffff" stroke="#9fb3c8"/>
+<circle cx="577.65" cy="664.36" r="20.8" fill="#ffffff" stroke="#9fb3c8"/>
+<circle cx="370.95" cy="110.95" r="14.3" fill="#ffffff" stroke="#9fb3c8"/>
+<circle cx="784.35" cy="110.95" r="14.3" fill="#ffffff" stroke="#9fb3c8"/>
+<circle cx="370.95" cy="689.45" r="14.3" fill="#ffffff" stroke="#9fb3c8"/>
+<circle cx="784.35" cy="689.45" r="14.3" fill="#ffffff" stroke="#9fb3c8"/>
+<text class="lbl" x="396.04" y="94.7" text-anchor="middle">A</text>
+<text class="lbl" x="429.06" y="94.7" text-anchor="middle">B</text>
+<text class="lbl" x="462.08" y="94.7" text-anchor="middle">C</text>
+<text class="lbl" x="495.1" y="94.7" text-anchor="middle">D</text>
+<text class="lbl" x="528.12" y="94.7" text-anchor="middle">E</text>
+<text class="lbl" x="627.18" y="94.7" text-anchor="middle">F</text>
+<text class="lbl" x="660.2" y="94.7" text-anchor="middle">G</text>
+<text class="lbl" x="693.22" y="94.7" text-anchor="middle">H</text>
+<text class="lbl" x="726.24" y="94.7" text-anchor="middle">I</text>
+<text class="lbl" x="759.26" y="94.7" text-anchor="middle">J</text>
+<text class="lbl" x="346" y="140.04" text-anchor="middle">1</text>
+<text class="lbl" x="346" y="173.06" text-anchor="middle">2</text>
+<text class="lbl" x="346" y="206.08" text-anchor="middle">3</text>
+<text class="lbl" x="346" y="239.1" text-anchor="middle">4</text>
+<text class="lbl" x="346" y="272.12" text-anchor="middle">5</text>
+<text class="lbl" x="346" y="305.14" text-anchor="middle">6</text>
+<text class="lbl" x="346" y="338.16" text-anchor="middle">7</text>
+<text class="lbl" x="346" y="371.18" text-anchor="middle">8</text>
+<text class="lbl" x="346" y="404.2" text-anchor="middle">9</text>
+<text class="lbl" x="346" y="437.22" text-anchor="middle">10</text>
+<text class="lbl" x="346" y="470.24" text-anchor="middle">11</text>
+<text class="lbl" x="346" y="503.26" text-anchor="middle">12</text>
+<text class="lbl" x="346" y="536.28" text-anchor="middle">13</text>
+<text class="lbl" x="346" y="569.3" text-anchor="middle">14</text>
+<text class="lbl" x="346" y="602.32" text-anchor="middle">15</text>
+<text class="lbl" x="346" y="635.34" text-anchor="middle">16</text>
+<text class="lbl" x="346" y="668.36" text-anchor="middle">17</text>
+<circle cx="396.04" cy="202.08" r="5" fill="#dfe8f5"/>
+<circle cx="396.04" cy="169.06" r="5" fill="#dfe8f5"/>
+<circle cx="462.08" cy="334.16" r="5" fill="#dfe8f5"/>
+<circle cx="429.06" cy="235.1" r="5" fill="#dfe8f5"/>
+<circle cx="726.24" cy="334.16" r="5" fill="#dfe8f5"/>
+<circle cx="726.24" cy="367.18" r="5" fill="#dfe8f5"/>
+<circle cx="759.26" cy="433.22" r="5" fill="#dfe8f5"/>
+<circle cx="759.26" cy="466.24" r="5" fill="#dfe8f5"/>
+<circle cx="759.26" cy="499.26" r="5" fill="#dfe8f5"/>
+<circle cx="528.12" cy="268.12" r="5" fill="#dfe8f5"/>
+<circle cx="693.22" cy="268.12" r="5" fill="#dfe8f5"/>
+<circle cx="396.04" cy="334.16" r="5" fill="#dfe8f5"/>
+<circle cx="396.04" cy="367.18" r="5" fill="#dfe8f5"/>
+<circle cx="726.24" cy="268.12" r="5" fill="#dfe8f5"/>
+<circle cx="528.12" cy="202.08" r="5" fill="#dfe8f5"/>
+<circle cx="528.12" cy="235.1" r="5" fill="#dfe8f5"/>
+<circle cx="726.24" cy="565.3" r="5" fill="#dfe8f5"/>
+<circle cx="759.26" cy="367.18" r="5" fill="#dfe8f5"/>
+<circle cx="429.06" cy="334.16" r="5" fill="#dfe8f5"/>
+<circle cx="462.08" cy="202.08" r="5" fill="#dfe8f5"/>
+<circle cx="429.06" cy="367.18" r="5" fill="#dfe8f5"/>
+<circle cx="462.08" cy="235.1" r="5" fill="#dfe8f5"/>
+<circle cx="462.08" cy="367.18" r="5" fill="#dfe8f5"/>
+<circle cx="462.08" cy="631.34" r="5" fill="#dfe8f5"/>
+<circle cx="429.06" cy="169.06" r="5" fill="#dfe8f5"/>
+<circle cx="462.08" cy="664.36" r="5" fill="#dfe8f5"/>
+<circle cx="462.08" cy="499.26" r="5" fill="#dfe8f5"/>
+<circle cx="462.08" cy="268.12" r="5" fill="#dfe8f5"/>
+<circle cx="396.04" cy="598.32" r="5" fill="#dfe8f5"/>
+<circle cx="726.24" cy="433.22" r="5" fill="#dfe8f5"/>
+<circle cx="462.08" cy="169.06" r="5" fill="#dfe8f5"/>
+<circle cx="693.22" cy="334.16" r="5" fill="#dfe8f5"/>
+<circle cx="396.04" cy="631.34" r="5" fill="#dfe8f5"/>
+<circle cx="693.22" cy="367.18" r="5" fill="#dfe8f5"/>
+<rect x="381.04" y="386.2" width="96.04" height="312.16" rx="6" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-width="2" stroke-dasharray="7 5"/>
+<text class="lbl" x="429.06" y="538.28" text-anchor="middle" style="font-size:14px;font-weight:600">U1</text>
+<text class="lbl" x="429.06" y="556.28" text-anchor="middle">PD board</text>
+<rect x="475.1" y="349.18" width="238.12" height="341.18" rx="6" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-width="2" stroke-dasharray="7 5"/>
+<text class="lbl" x="594.16" y="515.77" text-anchor="middle" style="font-size:14px;font-weight:600">U2</text>
+<text class="lbl" x="594.16" y="533.77" text-anchor="middle">Super Mini</text>
+<text class="ts" x="462.08" y="716.36" text-anchor="middle" style="fill:#dfe8f5">both USB-C ports this end</text>
+<rect x="488.1" y="492.26" width="14" height="14" fill="#111"/>
+<text class="lbl" x="507.1" y="503.26" text-anchor="start" style="font-size:11px">GPIO18</text>
+<rect x="488.1" y="525.28" width="14" height="14" fill="#111"/>
+<text class="lbl" x="507.1" y="536.28" text-anchor="start" style="font-size:11px">GPIO19</text>
+<rect x="488.1" y="558.3" width="14" height="14" fill="#111"/>
+<text class="lbl" x="507.1" y="569.3" text-anchor="start" style="font-size:11px">GPIO20</text>
+<rect x="488.1" y="591.32" width="14" height="14" fill="#111"/>
+<text class="lbl" x="507.1" y="602.32" text-anchor="start" style="font-size:11px">3V3</text>
+<rect x="488.1" y="624.34" width="14" height="14" fill="#111"/>
+<text class="lbl" x="507.1" y="635.34" text-anchor="start" style="font-size:11px">GND</text>
+<rect x="488.1" y="657.36" width="14" height="14" fill="#111"/>
+<text class="lbl" x="507.1" y="668.36" text-anchor="start" style="font-size:11px">5V</text>
+<rect x="686.22" y="459.24" width="14" height="14" fill="#111"/>
+<text class="lbl" x="681.22" y="470.24" text-anchor="end" style="font-size:11px">GPIO4</text>
+<rect x="686.22" y="492.26" width="14" height="14" fill="#111"/>
+<text class="lbl" x="681.22" y="503.26" text-anchor="end" style="font-size:11px">GPIO3</text>
+<rect x="686.22" y="525.28" width="14" height="14" fill="#111"/>
+<text class="lbl" x="681.22" y="536.28" text-anchor="end" style="font-size:11px">GPIO2</text>
+<rect x="686.22" y="558.3" width="14" height="14" fill="#111"/>
+<text class="lbl" x="681.22" y="569.3" text-anchor="end" style="font-size:11px">GPIO1</text>
+<rect x="686.22" y="591.32" width="14" height="14" fill="#111"/>
+<text class="lbl" x="681.22" y="602.32" text-anchor="end" style="font-size:11px">GPIO0</text>
+<polyline points="429.06,334.16 438.97,334.16 438.97,202.08 462.08,202.08" fill="none" stroke="#c23b2a" stroke-width="3.5" stroke-dasharray="8 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="t" x="441.97" y="272.12" style="font-size:10px;fill:#ffffff">W16</text>
+<polyline points="429.06,367.18 448.87,367.18 448.87,235.1 462.08,235.1" fill="none" stroke="#2f3a3d" stroke-width="3.5" stroke-dasharray="8 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="t" x="451.87" y="305.14" style="font-size:10px;fill:#ffffff">W18</text>
+<polyline points="462.08,367.18 475.29,367.18 475.29,631.34 462.08,631.34" fill="none" stroke="#2f3a3d" stroke-width="3.5" stroke-dasharray="8 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="t" x="478.29" y="503.26" style="font-size:10px;fill:#ffffff">W4</text>
+<polyline points="429.06,169.06 412.55,169.06 412.55,664.36 462.08,664.36" fill="none" stroke="#c23b2a" stroke-width="3.5" stroke-dasharray="8 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="t" x="415.55" y="420.71" style="font-size:10px;fill:#ffffff">W17</text>
+<polyline points="462.08,499.26 486.84,499.26 486.84,268.12 462.08,268.12" fill="none" stroke="#2e8b45" stroke-width="3.5" stroke-dasharray="8 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="t" x="489.84" y="387.69" style="font-size:10px;fill:#ffffff">W5</text>
+<polyline points="396.04,598.32 419.15,598.32 419.15,433.22 726.24,433.22" fill="none" stroke="#e0b81a" stroke-width="3.5" stroke-dasharray="8 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="t" x="422.15" y="519.77" style="font-size:10px;fill:#ffffff">W21</text>
+<polyline points="462.08,169.06 478.59,169.06 478.59,334.16 693.22,334.16" fill="none" stroke="#c23b2a" stroke-width="3.5" stroke-dasharray="8 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="t" x="481.59" y="255.61" style="font-size:10px;fill:#ffffff">W22</text>
+<polyline points="396.04,631.34 404.29,631.34 404.29,367.18 693.22,367.18" fill="none" stroke="#2f3a3d" stroke-width="3.5" stroke-dasharray="8 4" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="t" x="407.29" y="503.26" style="font-size:10px;fill:#ffffff">W23</text>
+<line x1="396.04" y1="202.08" x2="396.04" y2="169.06" stroke="#c9cfd4" stroke-width="2.5"/>
+<circle cx="396.04" cy="202.08" r="11" fill="#2b2b2b" stroke="#c9cfd4" stroke-width="2"/>
+<text class="lbl" x="412.04" y="194.08" style="font-weight:600">D1</text>
+<line x1="429.06" y1="284.63" x2="462.08" y2="334.16" stroke="#c9cfd4" stroke-width="2.5"/>
+<line x1="429.06" y1="284.63" x2="429.06" y2="235.1" stroke="#c9cfd4" stroke-width="2.5"/>
+<circle cx="429.06" cy="284.63" r="52" fill="#2a3a5a" fill-opacity="0.55" stroke="#ffffff" stroke-width="2"/>
+<text class="lbl" x="429.06" y="289.63" text-anchor="middle" style="font-weight:600">C1</text>
+<line x1="765.24" y1="350.67" x2="726.24" y2="334.16" stroke="#c9cfd4" stroke-width="2.5"/>
+<line x1="765.24" y1="350.67" x2="726.24" y2="367.18" stroke="#c9cfd4" stroke-width="2.5"/>
+<circle cx="765.24" cy="350.67" r="52" fill="#2a3a5a" fill-opacity="0.55" stroke="#ffffff" stroke-width="2"/>
+<text class="lbl" x="765.24" y="355.67" text-anchor="middle" style="font-weight:600">C3</text>
+<rect x="751.26" y="419.22" width="22" height="94.04" rx="3" fill="#3d3d3d" stroke="#c9cfd4" stroke-width="2"/>
+<rect x="773.26" y="457.24" width="82.04" height="18" fill="#b8bec4" stroke="#6b7378"/>
+<text class="lbl" x="745.26" y="415.22" style="font-weight:600">RV1</text>
+<line x1="528.12" y1="268.12" x2="693.22" y2="268.12" stroke="#c9cfd4" stroke-width="2.5"/>
+<rect x="570.67" y="258.12" width="80" height="20" rx="9" fill="#d9c49a" stroke="#6b5a34" stroke-width="1.5"/>
+<text class="t" x="610.67" y="273.12" text-anchor="middle" style="font-size:11px">R1 330Ω</text>
+<circle cx="396.04" cy="202.08" r="4" fill="#c9cfd4"/>
+<circle cx="396.04" cy="169.06" r="4" fill="#c9cfd4"/>
+<circle cx="462.08" cy="334.16" r="4" fill="#c9cfd4"/>
+<circle cx="429.06" cy="235.1" r="4" fill="#c9cfd4"/>
+<circle cx="726.24" cy="334.16" r="4" fill="#c9cfd4"/>
+<circle cx="726.24" cy="367.18" r="4" fill="#c9cfd4"/>
+<circle cx="759.26" cy="433.22" r="4" fill="#c9cfd4"/>
+<circle cx="759.26" cy="466.24" r="4" fill="#c9cfd4"/>
+<circle cx="759.26" cy="499.26" r="4" fill="#c9cfd4"/>
+<circle cx="528.12" cy="268.12" r="4" fill="#c9cfd4"/>
+<circle cx="693.22" cy="268.12" r="4" fill="#c9cfd4"/>
+<circle cx="396.04" cy="334.16" r="9" fill="none" stroke="#c23b2a" stroke-width="3"/>
+<text class="t" x="407.04" y="325.16" style="font-size:11px;font-weight:600;fill:#ffffff">W1</text>
+<text class="tb" x="868" y="120" style="fill:#c23b2a">W1 U1 + → A7</text>
+<text class="ts" x="868" y="137">from U1's pad, on top</text>
+<circle cx="396.04" cy="367.18" r="9" fill="none" stroke="#2f3a3d" stroke-width="3"/>
+<text class="t" x="407.04" y="358.18" style="font-size:11px;font-weight:600;fill:#ffffff">W2</text>
+<text class="tb" x="868" y="164" style="fill:#2f3a3d">W2 U1 - → A8</text>
+<text class="ts" x="868" y="181">from U1's pad, on top</text>
+<circle cx="726.24" cy="268.12" r="9" fill="none" stroke="#e07a1c" stroke-width="3"/>
+<text class="t" x="737.24" y="259.12" style="font-size:11px;font-weight:600;fill:#ffffff">W24</text>
+<text class="tb" x="868" y="208" style="fill:#e07a1c">W24 servo orange → I5</text>
+<text class="ts" x="868" y="225">in from the underside</text>
+<circle cx="528.12" cy="202.08" r="9" fill="none" stroke="#c23b2a" stroke-width="3"/>
+<text class="t" x="539.12" y="193.08" style="font-size:11px;font-weight:600;fill:#ffffff">W25</text>
+<text class="tb" x="868" y="252" style="fill:#c23b2a">W25 servo red → E3</text>
+<text class="ts" x="868" y="269">in from the underside</text>
+<circle cx="528.12" cy="235.1" r="9" fill="none" stroke="#7a4a2a" stroke-width="3"/>
+<text class="t" x="539.12" y="226.1" style="font-size:11px;font-weight:600;fill:#ffffff">W26</text>
+<text class="tb" x="868" y="296" style="fill:#7a4a2a">W26 servo brown → E4</text>
+<text class="ts" x="868" y="313">in from the underside</text>
+<circle cx="726.24" cy="565.3" r="9" fill="none" stroke="#9aa4a8" stroke-width="3"/>
+<text class="t" x="737.24" y="556.3" style="font-size:11px;font-weight:600;fill:#ffffff">W6</text>
+<text class="tb" x="868" y="340" style="fill:#5d6b6e">W6 S1 lead A → I14</text>
+<text class="ts" x="868" y="357">in from the underside</text>
+<circle cx="759.26" cy="367.18" r="9" fill="none" stroke="#2f3a3d" stroke-width="3"/>
+<text class="t" x="770.26" y="358.18" style="font-size:11px;font-weight:600;fill:#ffffff">W11</text>
+<text class="tb" x="868" y="384" style="fill:#2f3a3d">W11 S1 lead B → J8</text>
+<text class="ts" x="868" y="401">in from the underside</text>
+<text class="h" x="24" y="430" style="font-size:15px">Key</text>
+<g transform="translate(24,460)"><rect x="0" y="-9" width="14" height="14" fill="#111"/><text class="ts" x="36" y="3">header pin (fit only these)</text></g>
+<g transform="translate(24,486)"><line x1="0" y1="-2" x2="26" y2="-2" stroke="#d07a1c" stroke-width="3.5" stroke-dasharray="8 4"/><text class="ts" x="36" y="3">link on the underside, in its colour</text></g>
+<g transform="translate(24,512)"><circle cx="7" cy="-2" r="8" fill="none" stroke="#c23b2a" stroke-width="3"/><text class="ts" x="36" y="3">off-board wire</text></g>
+<g transform="translate(24,538)"><rect x="0" y="-8" width="26" height="12" rx="6" fill="#2f66a8"/><text class="ts" x="36" y="3">strip of five joined holes</text></g>
+<text class="ts" x="24" y="580">Row 17 points to -X on the drive,</text>
+<text class="ts" x="24" y="598">column A toward the box wall.</text>
+<text class="ts" x="24" y="622">Mounts on three M2 corner holes</text>
+<text class="ts" x="24" y="640">(not A17, under U1).</text>
+<rect x="900" y="700" width="256" height="76" fill="#fff" stroke="#d5dddc" stroke-width="1.5"/>
+<text class="ts" x="912" y="722">Cam Rotation MG90S · perfboard</text>
+<text class="ts" x="912" y="744">ElectroCookie 38.1 × 50.8 mm</text>
+<text class="tb" x="912" y="766">REV B · 2026-12-04</text>
+</svg>

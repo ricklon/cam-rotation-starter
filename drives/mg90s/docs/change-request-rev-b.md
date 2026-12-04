@@ -1,6 +1,6 @@
 # Change request: MG90S rev B
 
-**Status: proposed (2026-12-03). Item 6 decided 2026-12-03: yes, the perfboard. The mount and pod for it are in SolidCraft, not Fusion: see [`cad/solidcraft/rev-b`](../cad/solidcraft/rev-b/README.md). Nothing here is in the Fusion document.** Tag `v1.0-mg90s` (Fusion *Cam Rotation Starter* version 48, now version 51) is unchanged.
+**Status: proposed (2026-12-03). Item 6 decided 2026-12-03: yes, the perfboard. Items 7 and 8 decided 2026-12-04: no switch, and the knob on the board; the layout is in [perfboard.md](perfboard.md). The mount and pod for it are in SolidCraft, not Fusion: see [`cad/solidcraft/rev-b`](../cad/solidcraft/rev-b/README.md). Nothing here is in the Fusion document.** Tag `v1.0-mg90s` (Fusion *Cam Rotation Starter* version 48, now version 51) is unchanged.
 
 The N20 drive has been through two change requests and a rev C since the MG90S was tagged. Some of what it learned applies to the MG90S as is; some is a choice to make. This note lists both, so the MG90S can be updated deliberately rather than drifting apart from the N20. Per `AGENTS.md`, each change goes into the MG90S's own Fusion document; nothing is shared by editing the N20's.
 
@@ -26,7 +26,7 @@ Each of these changes how the drive is built, not just how it fits. Decide them 
 
 ### 6. Perfboard and ESP32-C6 Super Mini
 
-**Decided 2026-12-03: yes.** The mount for it is built: the N20's perfboard seat on the −Y face, and none of the XIAO, PD, C1 or D1 cuts ([`cad/solidcraft/rev-b`](../cad/solidcraft/rev-b/README.md)). Items 1–3 are moot. The board layout and the electronics cover are still to do.
+**Decided 2026-12-03: yes.** The mount for it is built: the N20's perfboard seat on the −Y face, and none of the XIAO, PD, C1 or D1 cuts ([`cad/solidcraft/rev-b`](../cad/solidcraft/rev-b/README.md)). Items 1–3 are moot. The board layout is in [perfboard.md](perfboard.md): every part the N20 also has sits in the N20's holes, so the N20's electronics cover should fit (not yet test-fitted).
 
 The N20's rev C put the PD board, the Super Mini, the diode, the capacitors and the knob on a 1/4-size ElectroCookie perfboard, under a printed cover that forms the mount's outer wall. Links on the board's underside replace most of the loose wires.
 
@@ -36,11 +36,15 @@ The N20's rev C put the PD board, the Super Mini, the diode, the capacitors and 
 
 ### 7. The direction switch
 
+**Decided 2026-12-04: dropped**, as on the N20. The rev B pod has no switch hole, and the firmware's Super Mini pin map already has no switch.
+
 The N20 dropped SW1 (it never arrived, and the drive runs forward). The firmware supports boards without a switch (`BOARD_HAS_DIR_SWITCH 0`), and the web app can still reverse.
 
 - Keep it if students use reverse from the panel. Drop it to save three wires (W9, W10, and SW1's ground) and a hole, and to simplify the pod.
 
 ### 8. The speed knob on the board
+
+**Decided 2026-12-04: yes**, an RK097N on the perfboard in the N20's holes (J10–J12), its shaft through the cover. The pod holds only the button.
 
 With 6, the knob could move onto the perfboard as on the N20 (an RK097N through the cover). The pod would then hold only the button. Without 6, the pod's 9 mm pot stays.
 

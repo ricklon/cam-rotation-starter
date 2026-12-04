@@ -1,5 +1,7 @@
 # Wiring
 
+**This page is rev A**, the loose-wired XIAO drive tagged `v1.0-mg90s`, which the print files in [`cad/stl`](../cad/stl/README.md) still match. Rev B puts the electronics on the N20's perfboard and drops the direction switch: see [perfboard.md](perfboard.md).
+
 A USB-C PD trigger board set to 5 V powers the MG90S servo directly and feeds the XIAO ESP32-C6 through a diode. The XIAO drives the servo's signal wire from D0. A push button, a speed knob and a forward / stop / reverse switch give hands-on control without a phone. All grounds are tied together.
 
 ## Schematic
