@@ -1,5 +1,259 @@
-{"commands":[
- {"command":"file.export_stl","params":{"path":"../../stl/raw/Servo_Mount_RevB.stl","bodies":["Servo_Mount"],"chord":0.05}},
- {"command":"file.export_stl","params":{"path":"../../stl/raw/Control_Pod_RevB.stl","bodies":["Control_Pod"],"chord":0.05}},
- {"command":"file.export_stl","params":{"path":"../../stl/raw/Electronics_Cover_RevB.stl","bodies":["Electronics_Cover"],"chord":0.05}}
-]}
+{
+ "commands": [
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Servo_Mount_RevB.stl",
+    "bodies": [
+     "Servo_Mount"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Control_Pod_RevB.stl",
+    "bodies": [
+     "Control_Pod"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Electronics_Cover_RevB.stl",
+    "bodies": [
+     "Electronics_Cover"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Adapter_075.stl",
+    "bodies": [
+     "Adapter_075"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Adapter_0625.stl",
+    "bodies": [
+     "Adapter_0625"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Adapter_025.stl",
+    "bodies": [
+     "Adapter_025"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Adapter_075_Sleeved.stl",
+    "bodies": [
+     "Adapter_075_Sleeved"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Adapter_Clamp_0625.stl",
+    "bodies": [
+     "Adapter_Clamp_0625"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Adapter_Clamp_025.stl",
+    "bodies": [
+     "Adapter_Clamp_025"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Bushing_075.stl",
+    "bodies": [
+     "Bushing_075"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Bushing_0625.stl",
+    "bodies": [
+     "Bushing_0625"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Bushing_025.stl",
+    "bodies": [
+     "Bushing_025"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Fit_Test_Coupon.stl",
+    "bodies": [
+     "Fit_Test_Coupon"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Dowel_Gauge_075.stl",
+    "bodies": [
+     "Dowel_Gauge_075"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Dowel_Gauge_0625.stl",
+    "bodies": [
+     "Dowel_Gauge_0625"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Dowel_Gauge_025.stl",
+    "bodies": [
+     "Dowel_Gauge_025"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Clamp_0625_cap.stl",
+    "bodies": [
+     "Clamp_0625 cap"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Clamp_025_cap.stl",
+    "bodies": [
+     "Clamp_025 cap"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "parameters.change",
+   "params": {
+    "name": "shim_dowel",
+    "expression": "19 mm"
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Shim_075_for_19p0mm.stl",
+    "bodies": [
+     "Shim_075"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "parameters.change",
+   "params": {
+    "name": "shim_dowel",
+    "expression": "18.5 mm"
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Shim_075_for_18p5mm.stl",
+    "bodies": [
+     "Shim_075"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "parameters.change",
+   "params": {
+    "name": "shim_dowel",
+    "expression": "18 mm"
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Shim_075_for_18p0mm.stl",
+    "bodies": [
+     "Shim_075"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "parameters.change",
+   "params": {
+    "name": "shim_dowel",
+    "expression": "17.5 mm"
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
+    "path": "../../stl/raw/Shim_075_for_17p5mm.stl",
+    "bodies": [
+     "Shim_075"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "parameters.change",
+   "params": {
+    "name": "shim_dowel",
+    "expression": "18.5 mm"
+   }
+  }
+ ]
+}
