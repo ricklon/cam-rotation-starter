@@ -1,8 +1,8 @@
-// node assemble22.js out.json design.solidcraft : after the native build (v22_full.solidcraft), add the bought
+// node assemble22.js out.json design.solidcraft : after the native build (build.sh writes it to <scratch>/full/native.json), add the bought
 // parts as STEP imports in a "Purchased" component, Fusion's print parts in a hidden "Fusion reference" component,
 // and compare each native body with Fusion's (red: only Fusion has material, green: only SolidCraft).
 const fs = require('fs');
-const V = 'v22';
+const V = 'v41';
 const ref = JSON.parse(fs.readFileSync(`${V}/fusion_ref/placements.json`));
 // parts SolidCraft can't build yet: Fusion's STEP stands in, visible, in its own component
 const STAND_IN = (process.argv.find(a => a.startsWith('--stand-in=')) || '--stand-in=').slice(11).split(',').filter(Boolean);

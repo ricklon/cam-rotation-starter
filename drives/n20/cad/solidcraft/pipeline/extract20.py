@@ -2,7 +2,7 @@
 # using each component's final occurrence placement). Run in Fusion via fusion.js.
 import adsk.core, adsk.fusion, json, math, traceback
 
-OUT = r'C:\Users\rickr\AppData\Local\Temp\claude\D--OneDrive-Documents-GitHub-cam-rotation-starter\1521e62a-56d0-44ea-9b68-dde3664e7231\scratchpad\sc\v22\__COMP__.json'
+OUT = r'D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/__COMP__.json'
 COMPS = ['__COMP__']
 
 def mm(v): return v * 10.0
@@ -116,7 +116,7 @@ def run(_context: str):
             occT[o.component.name] = o.transform2.copy()
     comp = [c for c in des.allComponents if c.name == COMPS[0]][0]
     idx = []
-    for coll in ('extrudeFeatures', 'chamferFeatures', 'filletFeatures', 'combineFeatures', 'baseFeatures', 'moveFeatures', 'mirrorFeatures', 'revolveFeatures', 'holeFeatures', 'splitBodyFeatures'):
+    for coll in ('extrudeFeatures', 'chamferFeatures', 'filletFeatures', 'combineFeatures', 'baseFeatures', 'moveFeatures', 'mirrorFeatures', 'revolveFeatures', 'holeFeatures', 'splitBodyFeatures', 'removeFeatures'):
         try:
             fc = getattr(comp.features, coll)
             for k in range(fc.count):
@@ -244,6 +244,36 @@ def run(_context: str):
                     tb.exportToFile([cp], fn)
                     files.append({'body': b.name, 'file': fn})
                 op['base_bodies'] = files
+                tl.moveToEnd()
+            elif t == 'MirrorFeature':
+                it.rollTo(True)
+                pl = e.mirrorPlane
+                if pl.assemblyContext:
+                    pl = pl.nativeObject
+                g = pl.geometry.copy()
+                g.transformBy(m)
+                op['plane'] = {'origin': [mm(v) for v in g.origin.asArray()], 'normal': list(g.normal.asArray())}
+                op['bodies'] = [b.name for b in e.inputEntities if b.objectType.endswith('BRepBody')]
+                if len(op['bodies']) != e.inputEntities.count:
+                    warns.append('%d mirror of features or faces unhandled' % i)
+                op['combine'] = e.isCombine
+                tl.moveToEnd()
+            elif t == 'MoveFeature':
+                # Free moves only: e.transform is in component space; world = M T M^-1 (translation in mm)
+                it.rollTo(True)
+                if not e.definition.objectType.endswith('FreeMoveDefinition'):
+                    warns.append('%d move %s unhandled' % (i, e.definition.objectType))
+                mi = m.copy(); mi.invert()
+                w = mi.copy(); w.transformBy(e.transform); w.transformBy(m)  # transformBy left-multiplies: M T M^-1
+                a = list(w.asArray())
+                for k in (3, 7, 11):
+                    a[k] = mm(a[k])
+                op['matrix'] = a
+                op['bodies'] = [b.name for b in e.inputEntities]
+                tl.moveToEnd()
+            elif t == 'RemoveFeature':
+                it.rollTo(True)
+                op['bodies'] = [e.itemToRemove.name]
                 tl.moveToEnd()
             else:
                 warns.append('%d %s %s unhandled' % (i, t, it.name))

@@ -1,0 +1,137 @@
+{
+ "ops": [
+  {
+   "i": 569,
+   "name": "Socket piece: box (1)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Socket_Coupon",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Socket piece: box",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -11.0,
+          13.5
+         ],
+         [
+          -11.0,
+          -13.5
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -11.0,
+          -13.5
+         ],
+         [
+          9.500000000000002,
+          -13.5
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          9.500000000000002,
+          -13.5
+         ],
+         [
+          9.5,
+          13.5
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          9.5,
+          13.5
+         ],
+         [
+          -11.0,
+          13.5
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 12.400000000000002
+   },
+   "start_offset": -10.4,
+   "participants": [],
+   "bodies": [
+    "Socket piece"
+   ],
+   "vols": {
+    "Socket piece": 6863.400000000002
+   }
+  },
+  {
+   "i": 570,
+   "name": "Socket piece = box \u2229 mount",
+   "type": "CombineFeature",
+   "comp": "N20_Socket_Coupon",
+   "target": "Socket piece",
+   "tools": [
+    "Servo_Mount"
+   ],
+   "operation": "intersect",
+   "keep": true,
+   "vols": {
+    "Socket piece": 3995.9009221814877
+   }
+  }
+ ],
+ "warns": [],
+ "finals": {
+  "Socket piece": {
+   "vol": 3995.9009221814877,
+   "faces": 22,
+   "bbox": [
+    [
+     -11.0,
+     -13.5,
+     -10.4
+    ],
+    [
+     9.500000000000002,
+     13.5,
+     1.9999999999999996
+    ]
+   ]
+  }
+ }
+}

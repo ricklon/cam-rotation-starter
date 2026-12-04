@@ -1,0 +1,466 @@
+{
+ "ops": [
+  {
+   "i": 539,
+   "name": "Wall piece: box (1)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Mount_Fit_Coupon",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Wall piece: box",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -10.0,
+          -13.0
+         ],
+         [
+          -10.0,
+          -25.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -10.0,
+          -25.0
+         ],
+         [
+          22.0,
+          -25.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          22.0,
+          -25.0
+         ],
+         [
+          22.0,
+          -13.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          22.0,
+          -13.0
+         ],
+         [
+          -10.0,
+          -13.0
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 36.4
+   },
+   "start_offset": -6.400000000000001,
+   "participants": [],
+   "bodies": [
+    "Wall piece"
+   ],
+   "vols": {
+    "Wall piece": 13977.6
+   }
+  },
+  {
+   "i": 540,
+   "name": "Wall piece = box \u2229 mount",
+   "type": "CombineFeature",
+   "comp": "N20_Mount_Fit_Coupon",
+   "target": "Wall piece",
+   "tools": [
+    "Servo_Mount"
+   ],
+   "operation": "intersect",
+   "keep": true,
+   "vols": {
+    "Wall piece": 5971.720000000001
+   }
+  },
+  {
+   "i": 542,
+   "name": "Base piece: box (1)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Mount_Fit_Coupon",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Base piece: box",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -10.0,
+          14.500000000000002
+         ],
+         [
+          -10.0,
+          -22.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -10.0,
+          -22.0
+         ],
+         [
+          27.5,
+          -22.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          27.5,
+          -22.0
+         ],
+         [
+          27.5,
+          14.500000000000002
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          27.5,
+          14.500000000000002
+         ],
+         [
+          -10.0,
+          14.500000000000002
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 5.6
+   },
+   "start_offset": -12.000000000000002,
+   "participants": [],
+   "bodies": [
+    "Base piece"
+   ],
+   "vols": {
+    "Wall piece": 5971.720000000001,
+    "Base piece": 7664.999999999999
+   }
+  },
+  {
+   "i": 543,
+   "name": "Base piece = box \u2229 mount",
+   "type": "CombineFeature",
+   "comp": "N20_Mount_Fit_Coupon",
+   "target": "Base piece",
+   "tools": [
+    "Servo_Mount"
+   ],
+   "operation": "intersect",
+   "keep": true,
+   "vols": {
+    "Wall piece": 5971.720000000001,
+    "Base piece": 3688.2294567030876
+   }
+  },
+  {
+   "i": 544,
+   "name": "Base piece: inside face to the bed plane",
+   "type": "MoveFeature",
+   "comp": "N20_Mount_Fit_Coupon",
+   "matrix": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    40.0,
+    0.0,
+    0.0,
+    1.0,
+    36.4,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "bodies": [
+    "Base piece"
+   ],
+   "vols": {
+    "Wall piece": 5971.720000000001,
+    "Base piece": 3688.229456703088
+   }
+  },
+  {
+   "i": 546,
+   "name": "Pod piece: box (1)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Mount_Fit_Coupon",
+   "plane": {
+    "origin": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "sketch": "Pod piece: box",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          -12.000000000000002,
+          45.5
+         ],
+         [
+          -12.000000000000002,
+          20.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -12.000000000000002,
+          20.0
+         ],
+         [
+          -1.9999999999999996,
+          20.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -1.9999999999999996,
+          20.0
+         ],
+         [
+          -2.0,
+          45.5
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          -2.0,
+          45.5
+         ],
+         [
+          -12.000000000000002,
+          45.5
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 19.5
+   },
+   "start_offset": 13.0,
+   "participants": [],
+   "bodies": [
+    "Pod piece"
+   ],
+   "vols": {
+    "Wall piece": 5971.720000000001,
+    "Base piece": 3688.229456703088,
+    "Pod piece": 4972.5
+   }
+  },
+  {
+   "i": 547,
+   "name": "Pod piece = box \u2229 pod",
+   "type": "CombineFeature",
+   "comp": "N20_Mount_Fit_Coupon",
+   "target": "Pod piece",
+   "tools": [
+    "Control_Pod"
+   ],
+   "operation": "intersect",
+   "keep": true,
+   "vols": {
+    "Wall piece": 5971.720000000001,
+    "Base piece": 3688.229456703088,
+    "Pod piece": 1533.5000000000014
+   }
+  },
+  {
+   "i": 548,
+   "name": "Pod piece: front panel to the bed plane",
+   "type": "MoveFeature",
+   "comp": "N20_Mount_Fit_Coupon",
+   "matrix": [
+    1.0,
+    0.0,
+    0.0,
+    40.0,
+    0.0,
+    -2.220446049250313e-16,
+    -1.0000000000000002,
+    20.0,
+    0.0,
+    1.0000000000000002,
+    -2.220446049250313e-16,
+    -14.675000000000004,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "bodies": [
+    "Pod piece"
+   ],
+   "vols": {
+    "Wall piece": 5971.720000000001,
+    "Base piece": 3688.229456703088,
+    "Pod piece": 1533.5000000000018
+   }
+  }
+ ],
+ "warns": [],
+ "finals": {
+  "Wall piece": {
+   "vol": 5971.720000000001,
+   "faces": 55,
+   "bbox": [
+    [
+     -10.0,
+     -24.175000000000004,
+     -6.400000000000001
+    ],
+    [
+     22.0,
+     -13.0,
+     30.0
+    ]
+   ]
+  },
+  "Base piece": {
+   "vol": 3688.229456703088,
+   "faces": 67,
+   "bbox": [
+    [
+     -10.0,
+     19.325000000000003,
+     26.0
+    ],
+    [
+     27.5,
+     54.5,
+     30.0
+    ]
+   ]
+  },
+  "Pod piece": {
+   "vol": 1533.5000000000018,
+   "faces": 11,
+   "bbox": [
+    [
+     28.0,
+     -12.000000000000007,
+     5.999999999999989
+    ],
+    [
+     38.0,
+     6.999999999999995,
+     30.0
+    ]
+   ]
+  }
+ }
+}

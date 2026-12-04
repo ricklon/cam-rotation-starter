@@ -162,6 +162,7 @@ const PIECES = {};
 // Bodies built so far. A Fusion feature can also cut bodies of other components (the 3/4 adapter's Extrude6 cuts
 // Adapter_025 too); with --only those don't exist here, so targets are limited to known bodies.
 const KNOWN = new Set();
+const MIRRORED = {};  // mirrored body -> its renamed original, until a RemoveFeature takes the original
 const CHECK = process.argv.includes('--check');
 const checks = [];
 for (const o of j.ops) {
@@ -169,7 +170,8 @@ for (const o of j.ops) {
   curOp = o.i;
   if (o.skip) continue;
   if (o.type === 'ExtrudeFeature' && (RAW.has('cap') || o.name !== 'Cap relief (1)')) {
-    const body = o.bodies[0];
+    // A body a later RemoveFeature deletes is missing from bodies (read at the end of the timeline): take the new name in vols
+    const body = o.bodies[0] || Object.keys(o.vols || {}).find(b => !KNOWN.has(b));
     o.profiles.forEach((loops, k) => {
       const sk = `${o.comp}/${o.name}` + (o.profiles.length > 1 ? `#${k + 1}` : '');
       nsk++;
@@ -289,6 +291,22 @@ for (const o of j.ops) {
         });
       });
     }
+  } else if (o.type === 'MirrorFeature') {
+    // SolidCraft names a mirrored copy '<body> (2)' and won't give a body the name of one a later Remove feature
+    // uses. Fusion's copy takes the body's own name once the original is removed: so the original is renamed first.
+    if (o.combine) C('solid.mirror', { bodies: o.bodies, plane: { origin: P(o.plane.origin), normal: o.plane.normal }, combine: true });
+    else for (const b of o.bodies) {
+      const was = b + ' (unmirrored)';
+      C('body.rename', { body: b, name: was });
+      C('solid.mirror', { bodies: [was], plane: { origin: P(o.plane.origin), normal: o.plane.normal } });
+      C('body.rename', { body: was + ' (2)', name: b });
+      MIRRORED[b] = was; KNOWN.add(was);
+    }
+  } else if (o.type === 'RemoveFeature') {
+    C('solid.remove', { bodies: o.bodies.map(b => MIRRORED[b] || b) });
+    for (const b of o.bodies) delete MIRRORED[b];
+  } else if (o.type === 'MoveFeature') {
+    C('solid.move', { bodies: o.bodies, matrix: o.matrix.map(r) });
   } else if (o.type === 'CombineFeature') {
     C('solid.combine', { target: o.target, tools: o.tools.flatMap(t => PIECES[`${o.comp}/${t}`] || [t]), operation: o.operation, keep_tools: o.keep });
   } else if (!RAW.has('flange') && o.name === 'Flange bed chamfer (wall face)') {
@@ -305,7 +323,7 @@ for (const o of j.ops) {
     C('solid.box', { length: r(x1 - x0 + 10), width: r(y1 - y0 + 10), height: r(d), corner: [r(x0 - 5), r(y0 - 5), r(z - d)], body_name: 'bevel ring' });
     C('solid.combine', { target: 'bevel ring', tools: ['bevel keep'], operation: 'cut' });
     C('solid.combine', { target: body, tools: ['bevel ring'], operation: 'cut' });
-  } else {
+  } else if (o.sets) {
     for (const s of o.sets) {
       const edges = s.edges.map(e => P(e.p));
       const body = s.edges[0].body;
