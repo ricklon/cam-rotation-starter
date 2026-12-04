@@ -1,10 +1,11 @@
-# STEP exports from Cam Rotation N20: each print part (for the comparison) into v22/fusion_ref, and every other
-# visible top-level occurrence (bought parts, wiring, hardware) into v22/purchased, with placements.json in each.
+# STEP exports from Cam Rotation N20: each print part (for the comparison) into v41/fusion_ref, and every other
+# visible top-level occurrence (bought parts, wiring, hardware) into v41/purchased, with placements.json in each.
 import adsk.core, adsk.fusion, json, os
 
-BASE = r'C:\Users\rickr\AppData\Local\Temp\claude\D--OneDrive-Documents-GitHub-cam-rotation-starter\1521e62a-56d0-44ea-9b68-dde3664e7231\scratchpad\sc\v22'
+BASE = r'D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41'
 PRINT = ['Servo_Mount', 'N20_Cartridge', 'N20_Latch_Key', 'Adapter_075', 'Adapter_0625', 'Adapter_025',
-         'Adapter_075_Sleeved', 'Adapter_Clamp_0625', 'Adapter_Clamp_025', 'Control_Pod']
+         'Adapter_075_Sleeved', 'Adapter_Clamp_0625', 'Adapter_Clamp_025', 'Control_Pod', 'N20_Electronics_Cover',
+         'Bushing_075', 'Bushing_0625', 'Bushing_025', 'N20_Socket_Coupon', 'PETG_Fit_Coupon', 'N20_Mount_Fit_Coupon']
 
 def export(em, occ, path):
     c = occ.component

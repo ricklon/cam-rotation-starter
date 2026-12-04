@@ -1,0 +1,254 @@
+{
+ "ops": [
+  {
+   "i": 46,
+   "name": "Extrude1",
+   "type": "ExtrudeFeature",
+   "comp": "Bushing_025",
+   "plane": {
+    "origin": [
+     0.0,
+     1.8369701987210282e-16,
+     36.599999999999994
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     -1.0,
+     1.2246467991473532e-16
+    ]
+   },
+   "sketch": "Bushing body",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 14.500000000000002
+       }
+      ]
+     },
+     {
+      "outer": false,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 3.4250000000000003
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 4.500000000000001
+   },
+   "participants": [],
+   "bodies": [
+    "Bushing_025"
+   ],
+   "vols": {
+    "Bushing_025": 2806.5015454286895
+   }
+  },
+  {
+   "i": 49,
+   "name": "Extrude2",
+   "type": "ExtrudeFeature",
+   "comp": "Bushing_025",
+   "plane": {
+    "origin": [
+     0.0,
+     3.6739403974420564e-16,
+     38.099999999999994
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     -1.0,
+     1.2246467991473532e-16
+    ]
+   },
+   "sketch": "Bushing flange",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 17.0
+       }
+      ]
+     },
+     {
+      "outer": false,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 3.4250000000000003
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "join",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 1.5000000000000002
+   },
+   "participants": [
+    "Bushing_025"
+   ],
+   "bodies": [
+    "Bushing_025"
+   ],
+   "vols": {
+    "Bushing_025": 4113.102692776896
+   }
+  },
+  {
+   "i": 112,
+   "name": "Bed chamfer (flange down)",
+   "type": "ChamferFeature",
+   "comp": "Bushing_025",
+   "sets": [
+    {
+     "type": "EqualDistanceChamferEdgeSet",
+     "edges": [
+      {
+       "p": [
+        11.637300800787711,
+        12.392466666163994,
+        38.099999999999994
+       ],
+       "body": "Bushing_025"
+      }
+     ],
+     "d": 0.4000000000000001
+    }
+   ],
+   "vols": {
+    "Bushing_025": 4104.624581402409
+   }
+  },
+  {
+   "i": 113,
+   "name": "Bore lead-in",
+   "type": "ChamferFeature",
+   "comp": "Bushing_025",
+   "sets": [
+    {
+     "type": "EqualDistanceChamferEdgeSet",
+     "edges": [
+      {
+       "p": [
+        2.3445738378057595,
+        -2.4967175489183338,
+        38.099999999999994
+       ],
+       "body": "Bushing_025"
+      },
+      {
+       "p": [
+        2.3445738378057595,
+        -2.4967175489183346,
+        32.099999999999994
+       ],
+       "body": "Bushing_025"
+      }
+     ],
+     "d": 0.6
+    }
+   ],
+   "vols": {
+    "Bushing_025": 4096.425024576535
+   }
+  },
+  {
+   "i": 666,
+   "name": "Flange flats (double-D, |y| 14.4, between the mount side walls)",
+   "type": "BaseFeature",
+   "comp": "Bushing_025",
+   "base_bodies": [
+    {
+     "body": "Body4",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/Bushing_025_base_666_Body4.smt"
+    },
+    {
+     "body": "Body5",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/Bushing_025_base_666_Body5.smt"
+    }
+   ],
+   "vols": {
+    "Bushing_025": 4096.425024576535,
+    "Body4": 285.12000000000074,
+    "Body5": 285.12000000000074
+   }
+  },
+  {
+   "i": 667,
+   "name": "Flange flats (double-D, |y| 14.4, between the mount side walls) (combine)",
+   "type": "CombineFeature",
+   "comp": "Bushing_025",
+   "target": "Bushing_025",
+   "tools": [
+    "Body4",
+    "Body5"
+   ],
+   "operation": "cut",
+   "keep": false,
+   "vols": {
+    "Bushing_025": 4003.8731435220284
+   }
+  }
+ ],
+ "warns": [],
+ "finals": {
+  "Bushing_025": {
+   "vol": 4003.8731435220284,
+   "faces": 16,
+   "bbox": [
+    [
+     -17.0,
+     -14.500000000000002,
+     32.099999999999994
+    ],
+    [
+     17.0,
+     14.500000000000002,
+     38.099999999999994
+    ]
+   ]
+  }
+ }
+}

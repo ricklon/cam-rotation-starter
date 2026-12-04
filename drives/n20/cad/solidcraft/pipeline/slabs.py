@@ -3,7 +3,7 @@
 # Straight edges come out as {'line': [p, q]}, arcs as {'arc': [start, mid, end]}, full circles as
 # {'circle': [centre, radius]}. (Before 2026-12-03 it wrote bare [p, q] pairs, as in v22/slabs.json; convert26.js reads both.)
 import adsk.core, adsk.fusion, os, json
-D = r'C:\Users\rickr\AppData\Local\Temp\claude\D--OneDrive-Documents-GitHub-cam-rotation-starter\1521e62a-56d0-44ea-9b68-dde3664e7231\scratchpad\sc\v22'
+D = r'D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41'
 AX = {'X': (1, 0, 0), 'Y': (0, 1, 0), 'Z': (0, 0, 1)}
 
 def P(p): return [round(p.x * 10, 5), round(p.y * 10, 5), round(p.z * 10, 5)]

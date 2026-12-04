@@ -1,0 +1,40 @@
+{
+ "ops": [
+  {
+   "i": 533,
+   "name": "PETG fit coupon",
+   "type": "BaseFeature",
+   "comp": "PETG_Fit_Coupon",
+   "base_bodies": [
+    {
+     "body": "PETG_Fit_Coupon",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/PETG_Fit_Coupon_base_533_PETG_Fit_Coupon.smt"
+    }
+   ],
+   "vols": {
+    "PETG_Fit_Coupon": 19480.41125823294
+   }
+  }
+ ],
+ "warns": [
+  "Traceback (most recent call last):\n  File \"<string>\", line 189, in run\nException: profile type SketchText\n"
+ ],
+ "finals": {
+  "PETG_Fit_Coupon": {
+   "vol": 19446.586767990466,
+   "faces": 1607,
+   "bbox": [
+    [
+     150.0,
+     -22.0,
+     -10.4
+    ],
+    [
+     250.0,
+     22.0,
+     -3.9000000000000004
+    ]
+   ]
+  }
+ }
+}

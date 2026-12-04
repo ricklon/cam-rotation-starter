@@ -1,0 +1,1066 @@
+{
+ "ops": [
+  {
+   "i": 618,
+   "name": "Cover plate (1)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Electronics_Cover",
+   "plane": {
+    "origin": [
+     5.300000000000001,
+     -39.1,
+     61.0
+    ],
+    "x_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "y_dir": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "sketch": "Cover plate",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          25.300000000000004,
+          27.6
+         ],
+         [
+          25.300000000000004,
+          -27.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          25.300000000000004,
+          -27.6
+         ],
+         [
+          73.6,
+          -27.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          73.6,
+          -27.6
+         ],
+         [
+          73.6,
+          27.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          73.6,
+          27.6
+         ],
+         [
+          25.300000000000004,
+          27.6
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "new",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 2.0
+   },
+   "participants": [],
+   "bodies": [],
+   "vols": {
+    "N20_Electronics_Cover": 5332.319999999999
+   }
+  },
+  {
+   "i": 620,
+   "name": "Cover walls (1)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Electronics_Cover",
+   "plane": {
+    "origin": [
+     5.300000000000001,
+     -37.1,
+     61.0
+    ],
+    "x_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "y_dir": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "sketch": "Cover walls",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          72.0,
+          -27.6
+         ],
+         [
+          72.0,
+          -26.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          72.0,
+          -26.0
+         ],
+         [
+          25.300000000000004,
+          -26.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          25.300000000000004,
+          -26.0
+         ],
+         [
+          25.300000000000004,
+          -27.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          25.300000000000004,
+          -27.6
+         ],
+         [
+          72.0,
+          -27.6
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          72.0,
+          -27.6
+         ],
+         [
+          73.6,
+          -27.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          73.6,
+          -27.6
+         ],
+         [
+          73.6,
+          27.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          73.6,
+          27.6
+         ],
+         [
+          72.0,
+          27.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          72.0,
+          26.0
+         ],
+         [
+          72.0,
+          27.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          72.0,
+          26.0
+         ],
+         [
+          72.0,
+          -26.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          72.0,
+          -27.6
+         ],
+         [
+          72.0,
+          -26.0
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          72.0,
+          26.0
+         ],
+         [
+          72.0,
+          27.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          72.0,
+          27.6
+         ],
+         [
+          25.300000000000004,
+          27.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          25.300000000000004,
+          27.6
+         ],
+         [
+          25.300000000000004,
+          26.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          25.300000000000004,
+          26.0
+         ],
+         [
+          72.0,
+          26.0
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "join",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 10.5
+   },
+   "participants": [
+    "N20_Electronics_Cover"
+   ],
+   "bodies": [],
+   "vols": {
+    "N20_Electronics_Cover": 7828.799999999994
+   }
+  },
+  {
+   "i": 622,
+   "name": "Cover posts (9.0 mm, RV1 base height)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Electronics_Cover",
+   "plane": {
+    "origin": [
+     5.300000000000001,
+     -37.1,
+     61.0
+    ],
+    "x_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "y_dir": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "sketch": "Cover posts",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         61.89999999999999,
+         -22.25
+        ],
+        "r": 2.5
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         30.1,
+         22.25
+        ],
+        "r": 2.5
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         61.89999999999999,
+         22.25
+        ],
+        "r": 2.5
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "join",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 9.0
+   },
+   "participants": [
+    "N20_Electronics_Cover"
+   ],
+   "bodies": [],
+   "vols": {
+    "N20_Electronics_Cover": 8358.943760293296
+   }
+  },
+  {
+   "i": 624,
+   "name": "Cover holes (M2 clearance, RV1 7 mm)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Electronics_Cover",
+   "plane": {
+    "origin": [
+     5.300000000000001,
+     -39.1,
+     61.0
+    ],
+    "x_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "y_dir": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "sketch": "Cover holes",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         61.89999999999999,
+         -22.25
+        ],
+        "r": 1.200000000000001
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         61.89999999999999,
+         22.25
+        ],
+        "r": 1.200000000000001
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         30.1,
+         22.25
+        ],
+        "r": 1.200000000000001
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         66.72,
+         -5.08
+        ],
+        "r": 3.4999999999999964
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 12.000000000000002
+   },
+   "participants": [
+    "N20_Electronics_Cover"
+   ],
+   "bodies": [],
+   "vols": {
+    "N20_Electronics_Cover": 8132.686257381748
+   }
+  },
+  {
+   "i": 626,
+   "name": "Cover openings (USB-C, motor wires)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Electronics_Cover",
+   "plane": {
+    "origin": [
+     5.300000000000001,
+     -37.1,
+     61.0
+    ],
+    "x_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "y_dir": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "sketch": "Cover openings",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          40.8,
+          -25.0
+         ],
+         [
+          40.8,
+          -28.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          40.8,
+          -28.6
+         ],
+         [
+          53.8,
+          -28.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          53.8,
+          -28.6
+         ],
+         [
+          53.8,
+          -25.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          53.8,
+          -25.0
+         ],
+         [
+          40.8,
+          -25.0
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          65.5,
+          28.6
+         ],
+         [
+          65.5,
+          25.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          65.5,
+          25.0
+         ],
+         [
+          71.5,
+          25.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          71.5,
+          25.0
+         ],
+         [
+          71.5,
+          28.6
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          71.5,
+          28.6
+         ],
+         [
+          65.5,
+          28.6
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 11.500000000000002
+   },
+   "participants": [
+    "N20_Electronics_Cover"
+   ],
+   "bodies": [],
+   "vols": {
+    "N20_Electronics_Cover": 7813.486257381748
+   }
+  },
+  {
+   "i": 655,
+   "name": "Cover USB-C end and motor notch (1)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Electronics_Cover",
+   "plane": {
+    "origin": [
+     5.300000000000001,
+     -39.699999999999996,
+     61.0
+    ],
+    "x_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "y_dir": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "sketch": "Cover USB-C end and motor notch",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          24.0,
+          -25.8
+         ],
+         [
+          24.0,
+          -29.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          24.0,
+          -29.0
+         ],
+         [
+          54.2,
+          -29.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          54.2,
+          -29.0
+         ],
+         [
+          54.2,
+          -25.8
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          54.2,
+          -25.8
+         ],
+         [
+          24.0,
+          -25.8
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "line",
+        "p": [
+         [
+          71.0,
+          20.0
+         ],
+         [
+          71.0,
+          13.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          71.0,
+          13.0
+         ],
+         [
+          75.0,
+          13.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          75.0,
+          13.0
+         ],
+         [
+          75.0,
+          20.0
+         ]
+        ]
+       },
+       {
+        "t": "line",
+        "p": [
+         [
+          75.0,
+          20.0
+         ],
+         [
+          71.0,
+          20.0
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 0,
+   "e1": {
+    "k": "dist",
+    "d": 15.0
+   },
+   "participants": [
+    "N20_Electronics_Cover"
+   ],
+   "bodies": [],
+   "vols": {
+    "N20_Electronics_Cover": 7288.326257381749
+   }
+  },
+  {
+   "i": 661,
+   "name": "C1 hole (9 mm, the standing can passes through)",
+   "type": "ExtrudeFeature",
+   "comp": "N20_Electronics_Cover",
+   "plane": {
+    "origin": [
+     5.300000000000001,
+     -39.1,
+     61.0
+    ],
+    "x_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "y_dir": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "sketch": "C1 hole",
+   "profiles": [
+    [
+     {
+      "outer": true,
+      "curves": [
+       {
+        "t": "circle",
+        "c": [
+         32.49999999999999,
+         9.6
+        ],
+        "r": 4.500000000000002
+       }
+      ]
+     }
+    ]
+   ],
+   "operation": "cut",
+   "extentType": 2,
+   "e1": {
+    "k": "sym",
+    "total": 30.0
+   },
+   "participants": [
+    "N20_Electronics_Cover"
+   ],
+   "bodies": [],
+   "vols": {
+    "N20_Electronics_Cover": 7161.091754911357
+   }
+  },
+  {
+   "i": 675,
+   "name": "Cover mirrored to the board as built (rows toward -X)",
+   "type": "MirrorFeature",
+   "comp": "N20_Electronics_Cover",
+   "plane": {
+    "origin": [
+     5.300000000000001,
+     -51.7,
+     61.0
+    ],
+    "normal": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "bodies": [
+    "N20_Electronics_Cover"
+   ],
+   "combine": false,
+   "vols": {
+    "N20_Electronics_Cover": 7161.091754911357
+   }
+  },
+  {
+   "i": 676,
+   "name": "Remove the unmirrored cover",
+   "type": "RemoveFeature",
+   "comp": "N20_Electronics_Cover",
+   "bodies": [
+    "N20_Electronics_Cover"
+   ],
+   "vols": {
+    "N20_Electronics_Cover": 7161.091754911357
+   }
+  },
+  {
+   "i": 677,
+   "name": "RVC trim past the new J wall (tools)",
+   "type": "BaseFeature",
+   "comp": "N20_Electronics_Cover",
+   "base_bodies": [
+    {
+     "body": "Body22",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/N20_Electronics_Cover_base_677_Body22.smt"
+    }
+   ],
+   "vols": {
+    "N20_Electronics_Cover": 7161.091754911357,
+    "Body22": 41039.999999999985
+   }
+  },
+  {
+   "i": 678,
+   "name": "RVC trim past the new J wall",
+   "type": "CombineFeature",
+   "comp": "N20_Electronics_Cover",
+   "target": "N20_Electronics_Cover",
+   "tools": [
+    "Body22"
+   ],
+   "operation": "cut",
+   "keep": false,
+   "vols": {
+    "N20_Electronics_Cover": 5411.454560725682
+   }
+  },
+  {
+   "i": 679,
+   "name": "RVC J-edge wall at RV1 face (tools)",
+   "type": "BaseFeature",
+   "comp": "N20_Electronics_Cover",
+   "base_bodies": [
+    {
+     "body": "Body23",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/N20_Electronics_Cover_base_679_Body23.smt"
+    }
+   ],
+   "vols": {
+    "N20_Electronics_Cover": 5411.454560725682,
+    "Body23": 1379.999999999995
+   }
+  },
+  {
+   "i": 680,
+   "name": "RVC J-edge wall at RV1 face",
+   "type": "CombineFeature",
+   "comp": "N20_Electronics_Cover",
+   "target": "N20_Electronics_Cover",
+   "tools": [
+    "Body23"
+   ],
+   "operation": "join",
+   "keep": false,
+   "vols": {
+    "N20_Electronics_Cover": 6791.454560725678
+   }
+  },
+  {
+   "i": 681,
+   "name": "RVC knob hole, motor notch, RV1 and C3 openings (tools)",
+   "type": "BaseFeature",
+   "comp": "N20_Electronics_Cover",
+   "base_bodies": [
+    {
+     "body": "Body24",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/N20_Electronics_Cover_base_681_Body24.smt"
+    },
+    {
+     "body": "Body25",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/N20_Electronics_Cover_base_681_Body25.smt"
+    },
+    {
+     "body": "Body26",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/N20_Electronics_Cover_base_681_Body26.smt"
+    },
+    {
+     "body": "Body27",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/N20_Electronics_Cover_base_681_Body27.smt"
+    },
+    {
+     "body": "Body28",
+     "file": "D:/OneDrive/Documents/GitHub/cam-rotation-starter/drives/n20/cad/solidcraft/pipeline/v41/N20_Electronics_Cover_base_681_Body28.smt"
+    }
+   ],
+   "vols": {
+    "N20_Electronics_Cover": 6791.454560725678,
+    "Body24": 162.86016316210205,
+    "Body25": 186.96403279677122,
+    "Body26": 420.0000000000004,
+    "Body27": 321.63999999999953,
+    "Body28": 254.46900494078383
+   }
+  },
+  {
+   "i": 682,
+   "name": "RVC knob hole, motor notch, RV1 and C3 openings",
+   "type": "CombineFeature",
+   "comp": "N20_Electronics_Cover",
+   "target": "N20_Electronics_Cover",
+   "tools": [
+    "Body24",
+    "Body25",
+    "Body26",
+    "Body27",
+    "Body28"
+   ],
+   "operation": "cut",
+   "keep": false,
+   "vols": {
+    "N20_Electronics_Cover": 6208.897647918508
+   }
+  }
+ ],
+ "warns": [],
+ "finals": {
+  "N20_Electronics_Cover": {
+   "vol": 6208.897647918508,
+   "faces": 38,
+   "bbox": [
+    [
+     -22.300000000000004,
+     -39.1,
+     -6.349999999999998
+    ],
+    [
+     32.9,
+     -26.6,
+     35.699999999999996
+    ]
+   ]
+  }
+ }
+}
