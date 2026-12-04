@@ -23,6 +23,9 @@ Exported from Fusion and oriented for printing (z = 0 is the bed) by [`../fusion
 | Dowel_Gauge_075 | 3/4 dowel gauge strip, flat | 151.5 × 28.8 × 4.0 | 2584 |
 | Dowel_Gauge_0625 | 5/8 dowel gauge strip, flat | 132.4 × 25.6 × 4.0 | 2148 |
 | Dowel_Gauge_025 | 1/4 dowel gauge strip, flat | 75.3 × 16.1 × 4.0 | 997 |
+| Servo_Mount_RevB | rev B: flange (wall face) down | 109.0 × 47.2 × 48.6 | 3506 |
+| Control_Pod_RevB | rev B: front panel down, open back up | 39.2 × 38.0 × 24.0 | 1026 |
+| Electronics_Cover_RevB | rev B: top down, posts up | 55.2 × 42.1 × 12.5 | 2052 |
 | Shim_075_for_19p0mm | shim for 19.0 mm dowel, on end | 21.5 × 21.5 × 17.5 | 73 |
 | Shim_075_for_18p5mm | shim for 18.5 mm dowel, on end | 21.5 × 21.5 × 17.5 | 88 |
 | Shim_075_for_18p0mm | shim for 18.0 mm dowel, on end | 21.5 × 21.5 × 17.5 | 102 |
@@ -34,6 +37,17 @@ All files were checked: watertight, no non-manifold edges, and volumes match Fus
 **Updated 2026-11-03 (Fusion *Cam Rotation Starter* version 50): `Servo_Mount` and the three bushings.** The mount's top-plate bore is now Ø29.2 mm (was Ø23.75), so the assembled 5/8 clamp drops through from above, and the bushings are Ø29.0 mm with a Ø34 mm double-D flange (flats 28.8 mm apart, parallel to the side walls), retained from below as before; the flange recess is double-D too, so the side walls aren't undercut. Dowel bores unchanged. Reprint `Servo_Mount` and the bushings together: old bushings don't fit the new bore, and new ones don't fit an old mount. The N20 drive has the same bore and bushings (a shared part, per `AGENTS.md`). Box wall hole: Ø20 mm is enough if the dowel and clamp go through the mount before it's screwed to the box; to push them in from inside the box with the drive mounted, it needs ≥ Ø29.2 mm.
 
 **Updated 2026-11-03 (Fusion *Cam Rotation Starter* version 51): `Servo_Mount` only.** The bushing's flange recess has moved from the underside of the top plate to the flat wall face: the bushing drops into the bore from the wall side, its Ø34 mm double-D flange sits in a 1.6 mm deep recess (flange 1.5 mm, so it sits 0.1 mm below the face), and the box wall holds it in once the mount is screwed on. Nothing has to slide in under the plate any more, where the 5/8 clamp left no room. The old recess under the plate is filled. Bore (Ø29.2 mm), bushing and dowel bores are unchanged, so the bushings don't need reprinting; reprint only the mount. The recess is on the bed face: its ceiling is a 2.6 mm ring overhang round the bore, which prints without supports. The box wall hole now only needs to pass the dowel (13/16" for 3/4"): the dowel goes through the mount, then the bushing, before the mount goes on the wall. See [assembly step 1](../../docs/assembly.md#1-check-the-bushing-in-the-wall-face).
+
+## Rev B
+
+`Servo_Mount_RevB`, `Control_Pod_RevB` and `Electronics_Cover_RevB` are for [rev B](../../docs/perfboard.md), with the electronics on a perfboard. They come from SolidCraft ([`../solidcraft/rev-b`](../solidcraft/rev-b/README.md#print-files)), not Fusion. Every other part here is the same for rev A and rev B.
+
+- **Which to print:** the files without `_RevB` are rev A, the loose-wired XIAO that the [wiring page](../../docs/wiring.md) and [assembly guide](../../docs/assembly.md) still describe. Print one set or the other.
+- **Not test-fitted:** nothing in rev B has been built yet, and RV1's body size and C3's position are assumed. The N20's `N20_Electronics_Cover` also fits a rev B board (its motor-cable notch unused).
+- **Print settings:** print the mount and the pod as rev A's. Print the cover top down at 0.2 mm, with 3 walls, 20% infill and no supports.
+- **Hardware:** the cover takes three M2 × 20 pan-head screws through its posts and the board into the mount, and RV1's nut on the outside of its knob wall.
+
+`print_orientation_preview.png` doesn't show the rev B parts.
 
 ## Print order for a fit test
 

@@ -46,4 +46,4 @@ The XIAO in the model is the S3 Sense, used as a stand-in; it has the same footp
 python3 cad/fusion/orient_stl.py
 ```
 
-For each part it tries the sensible orientations, keeps the one with the most flat contact on the bed (which also needs the least support), drops it to z = 0, centres it, and updates the parts table in `stl/README.md`.
+Rev B's parts come from SolidCraft instead: see [`solidcraft/rev-b`](solidcraft/rev-b/README.md#print-files). For each part it tries the sensible orientations, keeps the one with the most flat contact on the bed (which also needs the least support), drops it to z = 0, centres it, and updates the parts table in `stl/README.md`.

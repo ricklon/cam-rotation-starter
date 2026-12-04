@@ -154,6 +154,6 @@ Before power, check every row for continuity, and that +5V, the Super Mini's 5 V
 
 ## Still to do
 
-- **Test-fit the cover** on a rev B mount and board. It clears the mount in CAD, but RV1's body and C3's position are still assumed (as on the N20), and nothing has been built. The cover has no print file yet: see [Print files](../cad/solidcraft/rev-b/README.md#not-done-yet).
+- **Test-fit the cover** on a rev B mount and board. It clears the mount in CAD, but RV1's body and C3's position are still assumed (as on the N20), and nothing has been built. Its print file is [`Electronics_Cover_RevB`](../cad/stl/README.md#rev-b).
 - **Inrush.** C1 and C3 together are 940 µF, charged through the PD board when the cable goes in. The N20's [notes on that](../../n20/docs/wiring.md#why-its-wired-this-way) apply here too: test with the charger you'll use, and drop C3 (or C1) to 220 µF if it cycles.
 - **Switch the wiring page over:** once rev B is built, the [wiring page](wiring.md), [`cut-list.csv`](cut-list.csv), the [schematic](images/schematic.svg), the [assembly guide](assembly.md) and the parts list move to rev B, and the print files are exported from SolidCraft.

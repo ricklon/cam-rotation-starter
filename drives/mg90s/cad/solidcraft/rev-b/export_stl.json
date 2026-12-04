@@ -1,0 +1,5 @@
+{"commands":[
+ {"command":"file.export_stl","params":{"path":"../../stl/raw/Servo_Mount_RevB.stl","bodies":["Servo_Mount"],"chord":0.05}},
+ {"command":"file.export_stl","params":{"path":"../../stl/raw/Control_Pod_RevB.stl","bodies":["Control_Pod"],"chord":0.05}},
+ {"command":"file.export_stl","params":{"path":"../../stl/raw/Electronics_Cover_RevB.stl","bodies":["Electronics_Cover"],"chord":0.05}}
+]}
