@@ -1,20 +1,20 @@
 # MG90S rev B in SolidCraft
 
-The MG90S drive's mount, control pod and electronics cover, built natively in SolidCraft from user parameters for rev B. Rev B puts the electronics on the N20's perfboard (see [change request item 6](../../../docs/change-request-rev-b.md#6-perfboard-and-esp32-c6-super-mini)). The mount loses every cut the loose-wired boards needed and gains the N20's perfboard seat. Built with solidcraft-cli 0.54.1 on 2026-12-03.
+Every printed part of the MG90S drive, built natively in SolidCraft from user parameters: rev B's mount, control pod and electronics cover, and the parts rev A and rev B share (the adapters, clamps, sleeved adapter and shim, bushings, fit-test coupon and dowel gauges). Rev B puts the electronics on the N20's perfboard (see [change request item 6](../../../docs/change-request-rev-b.md#6-perfboard-and-esp32-c6-super-mini)). The mount loses every cut the loose-wired boards needed and gains the N20's perfboard seat. Built with solidcraft-cli 0.54.1 on 2026-12-03.
 
-This is where rev B's mount, pod and cover are edited. The [v52 port](../README.md) beside it stays as the record of Fusion version 52, the last MG90S design in Fusion.
+This is where the MG90S's printed parts are edited. The [v52 port](../README.md) is kept only as the record of Fusion version 52, the last MG90S design in Fusion: it still has rev A's mount and pod, with all their history.
 
 | File | What |
 |---|---|
-| `MG90S rev B.solidcraft` | The design: `Servo_Mount`, `Control_Pod` and `Electronics_Cover`, each in its own component, driven by one set of 109 user parameters. It's saved without a body cache, so SolidCraft rebuilds the bodies on opening. |
-| `servo_mount.js`, `control_pod.js`, `electronics_cover.js` | Each part's parameters (with comments) and features |
+| `MG90S rev B.solidcraft` | The design: `Servo_Mount`, `Control_Pod`, `Electronics_Cover` and the [shared parts](#the-shared-parts), each in its own component, driven by one set of 162 user parameters. It's saved without a body cache, so SolidCraft rebuilds the bodies on opening. |
+| `servo_mount.js`, `control_pod.js`, `electronics_cover.js`, `shared_parts.js` | Each part's parameters (with comments) and features |
 | `build.js`, `lib.js` | Write `mg90s_rev_b.commands.json`, the command script that builds the design |
-| `export_stl.json` | Exports the three bodies to [`../../stl/raw`](../../stl/README.md#rev-b) (see [Print files](#print-files)) |
+| `export_stl.json` | Exports rev B's mount, pod and cover to [`../../stl/raw`](../../stl/README.md#rev-b) (see [Print files](#print-files)) |
 | `perfboard.js` | The [perfboard layout](../../../docs/perfboard.md) as data: checks its nets and draws `docs/images/perfboard.svg` |
 
 ## Changing it
 
-Open `MG90S rev B.solidcraft` and change a user parameter. Every size and position is an expression of the parameters, and the mount and pod share the ones they have in common (`half_w`, `end_x0`, `wall_x1`, and the pod screw positions `pod_x0`, `pod_x1`, `pod_z0`, `pod_z1`, `pod_z_top`), so the mount and the pod move together. The cover shares the board seat's (`pb_cx`, `pb_cz`, `pb_gap`, the corner holes) and follows it.
+Open `MG90S rev B.solidcraft` and change a user parameter. Every size and position is an expression of the parameters, and the mount and pod share the ones they have in common (`half_w`, `end_x0`, `wall_x1`, and the pod screw positions `pod_x0`, `pod_x1`, `pod_z0`, `pod_z1`, `pod_z_top`), so the mount and the pod move together. The cover shares the board seat's (`pb_cx`, `pb_cz`, `pb_gap`, the corner holes) and follows it. The mount's bore and flange recess follow the bushings' `bush_od`, `bush_flange_dia` and `bush_flats`.
 
 To add or remove a feature, or to change a parameter's default, edit the part's `.js` file and rebuild:
 
@@ -25,7 +25,7 @@ solidcraft-cli run mg90s_rev_b.commands.json --save "MG90S rev B.solidcraft"
 
 `solidcraft-cli` keeps the body cache when it saves this way. To save without it, as the committed file is, run `file.save` with `cache: false` on the result.
 
-The fillets and chamfers pick their edges by points written as numbers in `servo_mount.js`. In the saved design the picks follow their edges when a parameter changes. A rebuild from the script starts from the defaults, so if you change the default of a parameter that moves one of those edges (`half_w`, `wall_t`, `base_z`, `mount_h`, `flange_l`, the base or wall ends), update its pick points too.
+The fillets and chamfers pick their edges by points written as numbers in `servo_mount.js` and `shared_parts.js`. In the saved design the picks follow their edges when a parameter changes. A rebuild from the script starts from the defaults, so if you change the default of a parameter that moves one of those edges (`half_w`, `wall_t`, `base_z`, `mount_h`, `flange_l`, the base or wall ends), update its pick points too. In `shared_parts.js` the same goes for the adapters' and bushings' sizes and `adapter_z`, and for the coupon's corners.
 
 ## What changed from Fusion version 52
 
@@ -83,6 +83,26 @@ Fusion's history built the cover the wrong way round, mirrored it, trimmed it an
 - **Volumes:** `Servo_Mount` 47,424.98 mm³ (Fusion version 52: 43,322.54), `Control_Pod` 8,094.51 mm³ (Fusion version 52, with the switch and pot holes: 7,962.16), `Electronics_Cover` 6,397.90 mm³. The committed file was reopened and rebuilt to these numbers with no feature errors.
 - **Clearances:** unchanged from Fusion version 52. The side walls are still 14.675 mm from the servo axis inside, and the pod's interior is still 23 × 34 × 22 mm.
 
+## The shared parts
+
+The parts rev A and rev B both use, rebuilt from Fusion's user parameters and expressions, with Fusion's names. The expressions were read from *Cam Rotation Starter* version 53, and the parts checked against version 52's STEP. So `fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel` and the rest are changed here as the [print notes](../../stl/README.md) describe for Fusion. Each sits where it does in Fusion: the adapters and clamps on the servo axis, the bushings in the mount's bore, and the coupon and gauges off to one side.
+
+| Part | Features | Against Fusion's STEP (0.01 mm) |
+|---|---|---|
+| `Bushing_075`, `_0625`, `_025` | 7 each | identical |
+| `Adapter_Clamp_0625`, `_025`, with `Clamp_0625 cap`, `Clamp_025 cap` | 17 each | identical |
+| `Shim_075` | 5 | identical |
+| `Fit_Test_Coupon` | 13 | identical |
+| `Adapter_075`, `_0625`, `_025`, `_075_Sleeved` | 10 each | the grip countersinks differ, by up to 0.27 mm (0.7–0.9 mm³), as in the v52 port |
+| `Dowel_Gauge_075`, `_0625`, `_025` | 8 each | the strips and holes match; the engraved labels are SolidCraft's Arial, not Fusion's, so their outlines differ by up to 0.22 mm (0.03 mm³) |
+
+- **Simpler than Fusion's history.** In Fusion each clamp's ring refills the socket's lead-in chamfer, so the clamps have none, and here the ring goes on before the socket is cut. The cut that separates the cap starts inside the gap, not on its face. The countersinks under the clamp screw heads are cones, run 0.1 mm into the clearance hole.
+- **Gauges.** In Fusion the gauges are fixed numbers, not parameters: holes at +0.1, +0.2, +0.3 (A), +0.4, +0.5 (B) and +0.7 mm over each dowel. Here they follow `dowel_large`, `dowel_mid` and `dowel_small`, but not `fit_clear` or `hole_clear`: A and B mark those parameters' defaults.
+- **Checked:**
+  - Against the rev B mount, pod and cover, none of these parts interferes (`inspect.interference`), at the defaults or with the parameters changed. The adapters and clamps sit on the same axis, one inside another, so they're checked against the mount, not each other.
+  - `fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel` and `bush_od` were changed and set back in one run, then `dowel_large`, `socket_depth`, `wall`, `clamp_gap` and `grip_z1` in another. Every part rebuilt without an error and followed (the mount's bore with the bushings, the 3/4 gauge's holes and labels with the dowel), and every volume came back exactly.
+- **Not ported:** rev A's `Panel_Fit_Coupon`, which tests the pod's button, switch and pot holes. Rev B's pod has only the button. Its print file is still Fusion's.
+
 ## Print files
 
 `Servo_Mount_RevB`, `Control_Pod_RevB` and `Electronics_Cover_RevB` are in [`../../stl`](../../stl/README.md#rev-b), beside the rev A parts. Rev A's files keep their names until the wiring and assembly pages switch over. To make them again after a change, from this folder:
@@ -98,4 +118,5 @@ The STL chord tolerance is 0.05 mm. The meshes are closed, with every edge share
 
 - **The perfboard layout is done** ([perfboard.md](../../../docs/perfboard.md), 2026-12-04), but the wiring page, cut list and schematic still describe the loose-wired drive until rev B is built.
 - **A test fit.** The cover clears the mount and the pod in CAD, but nothing has been built on a real rev B mount and board.
-- **The adapters, bushings, clamps, shims and coupons** are unchanged by rev B. Their v52 port and the Fusion STLs still apply.
+- **The shared parts' print files** still come from Fusion. They match this design except for the adapters' countersinks and the gauges' label font. Export them from here once the gauges' labels have been checked on a print.
+- **A panel fit coupon for rev B**, testing only the button hole and its nut against the side wall.

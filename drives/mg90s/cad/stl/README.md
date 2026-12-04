@@ -49,6 +49,8 @@ All files were checked: watertight, no non-manifold edges, and volumes match Fus
 
 `print_orientation_preview.png` doesn't show the rev B parts.
 
+The parameters named below (`fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel`) are also in the SolidCraft design, [`rev-b`](../solidcraft/rev-b/README.md#the-shared-parts), under the same names. The shared parts' files here still come from Fusion: change a parameter in SolidCraft and you'll need to export that part from there yourself.
+
 ## Print order for a fit test
 
 1. **Panel_Fit_Coupon**: a slice of the control pod with the button, switch and pot holes and the wall next to the button nut, printed the same way up as the pod. Fit all three controls and tighten the button's nut: it has only 0.2 mm to spare against the side wall. If anything is tight, fix it before printing the full pod (see "If the panel coupon doesn't fit" below).

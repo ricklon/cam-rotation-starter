@@ -4,7 +4,7 @@
 //   node build.js   -> mg90s_rev_b.commands.json
 // A parameter both parts declare must have the same expression in both, or this stops.
 const { script } = require('./lib');
-const parts = [require('./servo_mount'), require('./control_pod'), require('./electronics_cover')];
+const parts = [require('./servo_mount'), require('./control_pod'), require('./electronics_cover'), require('./shared_parts')];
 
 const P = [], seen = new Map();
 for (const part of parts)
@@ -15,6 +15,7 @@ for (const part of parts)
 
 const s = script(P);
 for (const part of parts) {
+  if (part.raw) { part.build(s); continue; }   // makes its own components
   s.cmd('component.create', { name: part.name });
   part.build(s);
   s.cmd('component.activate', { component: 'root' });

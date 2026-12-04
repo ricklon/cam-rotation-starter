@@ -115,33 +115,81 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "bush_od",
+    "expression": "29 mm",
+    "comment": "bushing OD; the mount bore is bush_od + bush_fit"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bush_fit",
+    "expression": "0.2 mm",
+    "comment": "diametral clearance of the bushing in the mount bore"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bush_flange_dia",
+    "expression": "bush_od + 5 mm",
+    "comment": "bushing flange OD"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bush_flange_thk",
+    "expression": "1.5 mm",
+    "comment": "bushing flange thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bush_flats",
+    "expression": "28.8 mm",
+    "comment": "flange flats, parallel to the mount side walls"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bush_recess_clear",
+    "expression": "0.4 mm",
+    "comment": "diametral clearance of the flange recess"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "bore_d",
-    "expression": "29.2 mm",
-    "comment": "bushing bore; the assembled 5/8 clamp drops through it"
+    "expression": "bush_od + bush_fit",
+    "comment": "bushing bore; the assembled 5/8 clamp drops through it (derived)"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "recess_d",
-    "expression": "34.4 mm",
-    "comment": "bushing flange recess in the wall face"
+    "expression": "bush_flange_dia + bush_recess_clear",
+    "comment": "bushing flange recess in the wall face (derived)"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "recess_flats",
-    "expression": "29.36 mm",
-    "comment": "recess flats, parallel to the side walls"
+    "expression": "bush_flats + 0.56 mm",
+    "comment": "recess flats, parallel to the side walls (derived)"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "recess_depth",
-    "expression": "1.6 mm",
-    "comment": "recess depth (bush_recess_depth; flange is 1.5 mm)"
+    "expression": "bush_flange_thk + 0.1 mm",
+    "comment": "recess depth: the flange sits 0.1 mm below the wall face (derived)"
    }
   },
   {
@@ -870,6 +918,382 @@
     "name": "cov_nut_recess",
     "expression": "0.8 mm",
     "comment": "recess depth: the wall is cov_j_wall minus this at the nut"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "dowel_large",
+    "expression": "19.05 mm",
+    "comment": "3/4 in dowel"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "dowel_mid",
+    "expression": "15.875 mm",
+    "comment": "5/8 in dowel"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "dowel_small",
+    "expression": "6.35 mm",
+    "comment": "1/4 in dowel"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "fit_clear",
+    "expression": "0.3 mm",
+    "comment": "diametral clearance of the adapter socket over the dowel: set it from the dowel gauge (A)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_clear",
+    "expression": "0.5 mm",
+    "comment": "diametral clearance of the bushing bore over the dowel: set it from the dowel gauge (B)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall",
+    "expression": "3 mm",
+    "comment": "adapter socket wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "base_thk",
+    "expression": "6 mm",
+    "comment": "solid base under the dowel socket"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "socket_depth",
+    "expression": "18 mm",
+    "comment": "how far the dowel goes into the adapter"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "spline_dia",
+    "expression": "5 mm",
+    "comment": "servo spline pocket: set it from the fit-test coupon"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "spline_depth",
+    "expression": "2.8 mm",
+    "comment": "spline pocket depth"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "horn_screw_dia",
+    "expression": "2.2 mm",
+    "comment": "clearance for the servo horn screw"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "horn_head_dia",
+    "expression": "4.5 mm",
+    "comment": "horn screw head counterbore in the socket floor"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "horn_head_depth",
+    "expression": "1.5 mm",
+    "comment": "horn screw head counterbore depth"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "srv_boss_h",
+    "expression": "4 mm",
+    "comment": "servo gear boss height above its top face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "srv_shaft_len",
+    "expression": "3 mm",
+    "comment": "servo spline height above the boss"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "adapter_z",
+    "expression": "srv_boss_h + srv_shaft_len - spline_depth",
+    "comment": "bottom of the adapters (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "od_large",
+    "expression": "dowel_large + fit_clear + 2*wall",
+    "comment": "adapter OD, 3/4 (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "od_mid",
+    "expression": "dowel_mid + fit_clear + 2*wall",
+    "comment": "adapter OD, 5/8 (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "od_small",
+    "expression": "dowel_small + fit_clear + 2*wall",
+    "comment": "adapter OD, 1/4 (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "grip_screw_dia",
+    "expression": "3.1 mm",
+    "comment": "#4 wood screw clearance"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "grip_csk",
+    "expression": "1.3 mm",
+    "comment": "countersink chamfer for the #4 flat heads"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "grip_z1",
+    "expression": "11 mm",
+    "comment": "lower grip screw (+Y side), above the adapter bottom"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "grip_z2",
+    "expression": "19 mm",
+    "comment": "upper grip screw (-Y side), above the adapter bottom"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bed_chamfer",
+    "expression": "0.4 mm",
+    "comment": "chamfer on bed-side edges (elephant foot relief)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lead_chamfer",
+    "expression": "0.6 mm",
+    "comment": "lead-in chamfer where dowels enter"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_gap",
+    "expression": "1.5 mm",
+    "comment": "split clamp gap: how far under size it can take up"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_relief",
+    "expression": "0.5 mm",
+    "comment": "gap under the loose cap"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_clear",
+    "expression": "3.4 mm",
+    "comment": "cap clearance for the M3 thread-forming screws"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_pilot",
+    "expression": "2.5 mm",
+    "comment": "pilot for the M3 thread-forming screws"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_pilot_depth",
+    "expression": "7.5 mm",
+    "comment": "pilot depth below the split plane"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_cbore",
+    "expression": "5.8 mm",
+    "comment": "counterbore for the flat heads (5.47 mm + 0.33)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_csk_ang",
+    "expression": "45 deg",
+    "comment": "countersink half angle (90 degree heads)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_R_mid",
+    "expression": "13.25 mm",
+    "comment": "5/8 clamp radius (the mount side walls are 14.75 mm from the axis)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_R_small",
+    "expression": "10 mm",
+    "comment": "1/4 clamp radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_x_mid",
+    "expression": "10.3 mm",
+    "comment": "5/8 clamp screws, off the axis"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_x_small",
+    "expression": "5.6 mm",
+    "comment": "1/4 clamp screws, off the axis"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_head_y_mid",
+    "expression": "2.8 mm",
+    "comment": "5/8 clamp: screw head tops above the split plane (keeps the heads inside the walls)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clamp_head_y_small",
+    "expression": "4 mm",
+    "comment": "1/4 clamp: screw head tops above the split plane (a number in Fusion, not a parameter)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shim_wall",
+    "expression": "1.2 mm",
+    "comment": "thinnest shim wall (on a nominal dowel)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "od_sleeved",
+    "expression": "2*clamp_R_mid",
+    "comment": "sleeved 3/4 adapter OD (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "sleeve_bore",
+    "expression": "dowel_large + fit_clear + 2*shim_wall",
+    "comment": "sleeved 3/4 adapter bore (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shim_dowel",
+    "expression": "18.5 mm",
+    "comment": "MEASURED diameter of the sanded 3/4 dowel the shim is for"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shim_clear",
+    "expression": "0.25 mm",
+    "comment": "shim to socket clearance"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shim_slit",
+    "expression": "1.5 mm",
+    "comment": "shim slit width"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "coupon_thk",
+    "expression": "6 mm",
+    "comment": "fit-test coupon thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "gauge_thk",
+    "expression": "4 mm",
+    "comment": "dowel gauge strip thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "gauge_label_depth",
+    "expression": "0.5 mm",
+    "comment": "dowel gauge labels, engraved"
    }
   },
   {
@@ -1937,6 +2361,2813 @@
      0,
      0,
      -1
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Adapter_075"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075 body",
+    "operation": "new",
+    "diameter": "od_large",
+    "height": "base_thk + socket_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z"
+    ],
+    "axis": "Z",
+    "body_name": "Adapter_075"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075 socket",
+    "operation": "cut",
+    "diameter": "dowel_large + fit_clear",
+    "height": "socket_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075 spline pocket",
+    "operation": "cut",
+    "diameter": "spline_dia",
+    "height": "spline_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075 horn screw hole",
+    "operation": "cut",
+    "diameter": "horn_screw_dia",
+    "height": "base_thk + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075 horn screw head",
+    "operation": "cut",
+    "diameter": "horn_head_dia",
+    "height": "horn_head_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk - horn_head_depth"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_075 bed chamfer",
+    "distance": "bed_chamfer",
+    "edges": [
+     [
+      12.675,
+      0,
+      4.2
+     ],
+     [
+      2.5,
+      0,
+      4.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_075 socket lead-in",
+    "distance": "lead_chamfer",
+    "edges": [
+     [
+      0,
+      9.675,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075 grip screw +Y",
+    "operation": "cut",
+    "diameter": "grip_screw_dia",
+    "height": "od_large/2 + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + grip_z1"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075 grip screw -Y",
+    "operation": "cut",
+    "diameter": "grip_screw_dia",
+    "height": "od_large/2 + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + grip_z2"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_075 grip countersinks",
+    "distance": "grip_csk",
+    "edges": [
+     [
+      0,
+      12.675,
+      16.75
+     ],
+     [
+      0,
+      -12.675,
+      24.75
+     ]
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Adapter_0625"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_0625 body",
+    "operation": "new",
+    "diameter": "od_mid",
+    "height": "base_thk + socket_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z"
+    ],
+    "axis": "Z",
+    "body_name": "Adapter_0625"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_0625 socket",
+    "operation": "cut",
+    "diameter": "dowel_mid + fit_clear",
+    "height": "socket_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_0625 spline pocket",
+    "operation": "cut",
+    "diameter": "spline_dia",
+    "height": "spline_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_0625 horn screw hole",
+    "operation": "cut",
+    "diameter": "horn_screw_dia",
+    "height": "base_thk + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_0625 horn screw head",
+    "operation": "cut",
+    "diameter": "horn_head_dia",
+    "height": "horn_head_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk - horn_head_depth"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_0625 bed chamfer",
+    "distance": "bed_chamfer",
+    "edges": [
+     [
+      11.0875,
+      0,
+      4.2
+     ],
+     [
+      2.5,
+      0,
+      4.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_0625 socket lead-in",
+    "distance": "lead_chamfer",
+    "edges": [
+     [
+      0,
+      8.0875,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_0625 grip screw +Y",
+    "operation": "cut",
+    "diameter": "grip_screw_dia",
+    "height": "od_mid/2 + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + grip_z1"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_0625 grip screw -Y",
+    "operation": "cut",
+    "diameter": "grip_screw_dia",
+    "height": "od_mid/2 + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + grip_z2"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_0625 grip countersinks",
+    "distance": "grip_csk",
+    "edges": [
+     [
+      0,
+      11.0875,
+      16.75
+     ],
+     [
+      0,
+      -11.0875,
+      24.75
+     ]
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Adapter_025"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_025 body",
+    "operation": "new",
+    "diameter": "od_small",
+    "height": "base_thk + socket_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z"
+    ],
+    "axis": "Z",
+    "body_name": "Adapter_025"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_025 socket",
+    "operation": "cut",
+    "diameter": "dowel_small + fit_clear",
+    "height": "socket_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_025 spline pocket",
+    "operation": "cut",
+    "diameter": "spline_dia",
+    "height": "spline_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_025 horn screw hole",
+    "operation": "cut",
+    "diameter": "horn_screw_dia",
+    "height": "base_thk + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_025 horn screw head",
+    "operation": "cut",
+    "diameter": "horn_head_dia",
+    "height": "horn_head_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk - horn_head_depth"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_025 bed chamfer",
+    "distance": "bed_chamfer",
+    "edges": [
+     [
+      6.324999999999999,
+      0,
+      4.2
+     ],
+     [
+      2.5,
+      0,
+      4.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_025 socket lead-in",
+    "distance": "lead_chamfer",
+    "edges": [
+     [
+      0,
+      3.3249999999999997,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_025 grip screw +Y",
+    "operation": "cut",
+    "diameter": "grip_screw_dia",
+    "height": "od_small/2 + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + grip_z1"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_025 grip screw -Y",
+    "operation": "cut",
+    "diameter": "grip_screw_dia",
+    "height": "od_small/2 + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + grip_z2"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_025 grip countersinks",
+    "distance": "grip_csk",
+    "edges": [
+     [
+      0,
+      6.324999999999999,
+      16.75
+     ],
+     [
+      0,
+      -6.324999999999999,
+      24.75
+     ]
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Adapter_075_Sleeved"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075_Sleeved body",
+    "operation": "new",
+    "diameter": "od_sleeved",
+    "height": "base_thk + socket_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z"
+    ],
+    "axis": "Z",
+    "body_name": "Adapter_075_Sleeved"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075_Sleeved socket",
+    "operation": "cut",
+    "diameter": "sleeve_bore",
+    "height": "socket_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075_Sleeved spline pocket",
+    "operation": "cut",
+    "diameter": "spline_dia",
+    "height": "spline_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075_Sleeved horn screw hole",
+    "operation": "cut",
+    "diameter": "horn_screw_dia",
+    "height": "base_thk + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075_Sleeved horn screw head",
+    "operation": "cut",
+    "diameter": "horn_head_dia",
+    "height": "horn_head_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk - horn_head_depth"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_075_Sleeved bed chamfer",
+    "distance": "bed_chamfer",
+    "edges": [
+     [
+      13.25,
+      0,
+      4.2
+     ],
+     [
+      2.5,
+      0,
+      4.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_075_Sleeved socket lead-in",
+    "distance": "lead_chamfer",
+    "edges": [
+     [
+      0,
+      10.875,
+      28.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075_Sleeved grip screw +Y",
+    "operation": "cut",
+    "diameter": "grip_screw_dia",
+    "height": "od_sleeved/2 + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + grip_z1"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_075_Sleeved grip screw -Y",
+    "operation": "cut",
+    "diameter": "grip_screw_dia",
+    "height": "od_sleeved/2 + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + grip_z2"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_075_Sleeved grip countersinks",
+    "distance": "grip_csk",
+    "edges": [
+     [
+      0,
+      13.25,
+      16.75
+     ],
+     [
+      0,
+      -13.25,
+      24.75
+     ]
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Adapter_Clamp_0625"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_0625 body",
+    "operation": "new",
+    "diameter": "od_mid",
+    "height": "base_thk + socket_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z"
+    ],
+    "axis": "Z",
+    "body_name": "Adapter_Clamp_0625"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_0625 clamp ring",
+    "operation": "join",
+    "diameter": "2*clamp_R_mid",
+    "height": "socket_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_0625 socket",
+    "operation": "cut",
+    "diameter": "dowel_mid + fit_clear",
+    "height": "socket_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_0625 spline pocket",
+    "operation": "cut",
+    "diameter": "spline_dia",
+    "height": "spline_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_0625 horn screw hole",
+    "operation": "cut",
+    "diameter": "horn_screw_dia",
+    "height": "base_thk + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_0625 horn screw head",
+    "operation": "cut",
+    "diameter": "horn_head_dia",
+    "height": "horn_head_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk - horn_head_depth"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_Clamp_0625 bed chamfer",
+    "distance": "bed_chamfer",
+    "edges": [
+     [
+      11.0875,
+      0,
+      4.2
+     ],
+     [
+      2.5,
+      0,
+      4.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Adapter_Clamp_0625 gap",
+    "operation": "cut",
+    "length": "(clamp_R_mid + 2 mm) - (-clamp_R_mid - 2 mm)",
+    "width": "(clamp_gap/2) - (-clamp_gap/2)",
+    "height": "(adapter_z + base_thk + socket_depth + 1 mm) - (adapter_z + base_thk)",
+    "center": [
+     "((-clamp_R_mid - 2 mm) + (clamp_R_mid + 2 mm))/2",
+     "((-clamp_gap/2) + (clamp_gap/2))/2",
+     "((adapter_z + base_thk) + (adapter_z + base_thk + socket_depth + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Adapter_Clamp_0625 cap relief",
+    "operation": "cut",
+    "length": "(clamp_R_mid + 2 mm) - (-clamp_R_mid - 2 mm)",
+    "width": "(clamp_R_mid + 2 mm) - (0)",
+    "height": "(adapter_z + base_thk + clamp_relief) - (adapter_z + base_thk)",
+    "center": [
+     "((-clamp_R_mid - 2 mm) + (clamp_R_mid + 2 mm))/2",
+     "((0) + (clamp_R_mid + 2 mm))/2",
+     "((adapter_z + base_thk) + (adapter_z + base_thk + clamp_relief))/2"
+    ]
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Adapter_Clamp_0625 (1)",
+    "name": "Clamp_0625 cap"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Clamp_0625 cap clearance +X",
+    "operation": "cut",
+    "diameter": "clamp_clear",
+    "height": "clamp_R_mid + 2 mm",
+    "base": [
+     "clamp_x_mid",
+     0,
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "targets": [
+     "Clamp_0625 cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_0625 pilot +X",
+    "operation": "cut",
+    "diameter": "clamp_pilot",
+    "height": "clamp_pilot_depth",
+    "base": [
+     "clamp_x_mid",
+     0,
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "targets": [
+     "Adapter_Clamp_0625"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Clamp_0625 cap counterbore +X",
+    "operation": "cut",
+    "diameter": "clamp_cbore",
+    "height": "clamp_R_mid + 2 mm",
+    "base": [
+     "clamp_x_mid",
+     "clamp_head_y_mid",
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "targets": [
+     "Clamp_0625 cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "Clamp_0625 cap countersink +X",
+    "operation": "cut",
+    "targets": [
+     "Clamp_0625 cap"
+    ],
+    "base": [
+     "clamp_x_mid",
+     "clamp_head_y_mid",
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "diameter": "clamp_cbore",
+    "top_diameter": "clamp_clear - 0.2 mm",
+    "height": "(clamp_cbore - clamp_clear)/2 / tan(clamp_csk_ang) + 0.1 mm"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Clamp_0625 cap clearance -X",
+    "operation": "cut",
+    "diameter": "clamp_clear",
+    "height": "clamp_R_mid + 2 mm",
+    "base": [
+     "-clamp_x_mid",
+     0,
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "targets": [
+     "Clamp_0625 cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_0625 pilot -X",
+    "operation": "cut",
+    "diameter": "clamp_pilot",
+    "height": "clamp_pilot_depth",
+    "base": [
+     "-clamp_x_mid",
+     0,
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "targets": [
+     "Adapter_Clamp_0625"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Clamp_0625 cap counterbore -X",
+    "operation": "cut",
+    "diameter": "clamp_cbore",
+    "height": "clamp_R_mid + 2 mm",
+    "base": [
+     "-clamp_x_mid",
+     "clamp_head_y_mid",
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "targets": [
+     "Clamp_0625 cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "Clamp_0625 cap countersink -X",
+    "operation": "cut",
+    "targets": [
+     "Clamp_0625 cap"
+    ],
+    "base": [
+     "-clamp_x_mid",
+     "clamp_head_y_mid",
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "diameter": "clamp_cbore",
+    "top_diameter": "clamp_clear - 0.2 mm",
+    "height": "(clamp_cbore - clamp_clear)/2 / tan(clamp_csk_ang) + 0.1 mm"
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Adapter_Clamp_025"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_025 body",
+    "operation": "new",
+    "diameter": "od_small",
+    "height": "base_thk + socket_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z"
+    ],
+    "axis": "Z",
+    "body_name": "Adapter_Clamp_025"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_025 clamp ring",
+    "operation": "join",
+    "diameter": "2*clamp_R_small",
+    "height": "socket_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_025 socket",
+    "operation": "cut",
+    "diameter": "dowel_small + fit_clear",
+    "height": "socket_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_025 spline pocket",
+    "operation": "cut",
+    "diameter": "spline_dia",
+    "height": "spline_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_025 horn screw hole",
+    "operation": "cut",
+    "diameter": "horn_screw_dia",
+    "height": "base_thk + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_025 horn screw head",
+    "operation": "cut",
+    "diameter": "horn_head_dia",
+    "height": "horn_head_depth",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk - horn_head_depth"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Adapter_Clamp_025 bed chamfer",
+    "distance": "bed_chamfer",
+    "edges": [
+     [
+      6.324999999999999,
+      0,
+      4.2
+     ],
+     [
+      2.5,
+      0,
+      4.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Adapter_Clamp_025 gap",
+    "operation": "cut",
+    "length": "(clamp_R_small + 2 mm) - (-clamp_R_small - 2 mm)",
+    "width": "(clamp_gap/2) - (-clamp_gap/2)",
+    "height": "(adapter_z + base_thk + socket_depth + 1 mm) - (adapter_z + base_thk)",
+    "center": [
+     "((-clamp_R_small - 2 mm) + (clamp_R_small + 2 mm))/2",
+     "((-clamp_gap/2) + (clamp_gap/2))/2",
+     "((adapter_z + base_thk) + (adapter_z + base_thk + socket_depth + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Adapter_Clamp_025 cap relief",
+    "operation": "cut",
+    "length": "(clamp_R_small + 2 mm) - (-clamp_R_small - 2 mm)",
+    "width": "(clamp_R_small + 2 mm) - (0)",
+    "height": "(adapter_z + base_thk + clamp_relief) - (adapter_z + base_thk)",
+    "center": [
+     "((-clamp_R_small - 2 mm) + (clamp_R_small + 2 mm))/2",
+     "((0) + (clamp_R_small + 2 mm))/2",
+     "((adapter_z + base_thk) + (adapter_z + base_thk + clamp_relief))/2"
+    ]
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Adapter_Clamp_025 (1)",
+    "name": "Clamp_025 cap"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Clamp_025 cap clearance +X",
+    "operation": "cut",
+    "diameter": "clamp_clear",
+    "height": "clamp_R_small + 2 mm",
+    "base": [
+     "clamp_x_small",
+     0,
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "targets": [
+     "Clamp_025 cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_025 pilot +X",
+    "operation": "cut",
+    "diameter": "clamp_pilot",
+    "height": "clamp_pilot_depth",
+    "base": [
+     "clamp_x_small",
+     0,
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "targets": [
+     "Adapter_Clamp_025"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Clamp_025 cap counterbore +X",
+    "operation": "cut",
+    "diameter": "clamp_cbore",
+    "height": "clamp_R_small + 2 mm",
+    "base": [
+     "clamp_x_small",
+     "clamp_head_y_small",
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "targets": [
+     "Clamp_025 cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "Clamp_025 cap countersink +X",
+    "operation": "cut",
+    "targets": [
+     "Clamp_025 cap"
+    ],
+    "base": [
+     "clamp_x_small",
+     "clamp_head_y_small",
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "diameter": "clamp_cbore",
+    "top_diameter": "clamp_clear - 0.2 mm",
+    "height": "(clamp_cbore - clamp_clear)/2 / tan(clamp_csk_ang) + 0.1 mm"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Clamp_025 cap clearance -X",
+    "operation": "cut",
+    "diameter": "clamp_clear",
+    "height": "clamp_R_small + 2 mm",
+    "base": [
+     "-clamp_x_small",
+     0,
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "targets": [
+     "Clamp_025 cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Adapter_Clamp_025 pilot -X",
+    "operation": "cut",
+    "diameter": "clamp_pilot",
+    "height": "clamp_pilot_depth",
+    "base": [
+     "-clamp_x_small",
+     0,
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "targets": [
+     "Adapter_Clamp_025"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Clamp_025 cap counterbore -X",
+    "operation": "cut",
+    "diameter": "clamp_cbore",
+    "height": "clamp_R_small + 2 mm",
+    "base": [
+     "-clamp_x_small",
+     "clamp_head_y_small",
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "targets": [
+     "Clamp_025 cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "Clamp_025 cap countersink -X",
+    "operation": "cut",
+    "targets": [
+     "Clamp_025 cap"
+    ],
+    "base": [
+     "-clamp_x_small",
+     "clamp_head_y_small",
+     "adapter_z + 15.25 mm"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "diameter": "clamp_cbore",
+    "top_diameter": "clamp_clear - 0.2 mm",
+    "height": "(clamp_cbore - clamp_clear)/2 / tan(clamp_csk_ang) + 0.1 mm"
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Shim_075"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Shim",
+    "operation": "new",
+    "diameter": "sleeve_bore - shim_clear",
+    "height": "socket_depth - 0.5 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk"
+    ],
+    "axis": "Z",
+    "body_name": "Shim_075"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Shim bore",
+    "operation": "cut",
+    "diameter": "shim_dowel + 0.15 mm",
+    "height": "socket_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + base_thk - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shim slit",
+    "operation": "cut",
+    "length": "(15 mm) - (5 mm)",
+    "width": "(shim_slit/2) - (-shim_slit/2)",
+    "height": "(adapter_z + base_thk + socket_depth) - (adapter_z + base_thk - 1 mm)",
+    "center": [
+     "((5 mm) + (15 mm))/2",
+     "((-shim_slit/2) + (shim_slit/2))/2",
+     "((adapter_z + base_thk - 1 mm) + (adapter_z + base_thk + socket_depth))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Shim hole +Y",
+    "operation": "cut",
+    "diameter": "grip_screw_dia",
+    "height": "15 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + grip_z1"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Shim hole -Y",
+    "operation": "cut",
+    "diameter": "grip_screw_dia",
+    "height": "15 mm",
+    "base": [
+     0,
+     0,
+     "adapter_z + grip_z2"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Bushing_075"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bushing_075 body",
+    "operation": "new",
+    "diameter": "bush_od",
+    "height": "plate_t",
+    "base": [
+     0,
+     0,
+     "wall_face - (recess_depth - bush_flange_thk) - plate_t"
+    ],
+    "axis": "Z",
+    "body_name": "Bushing_075"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bushing_075 flange",
+    "operation": "join",
+    "diameter": "bush_flange_dia",
+    "height": "bush_flange_thk",
+    "base": [
+     0,
+     0,
+     "wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bushing_075 bore",
+    "operation": "cut",
+    "diameter": "dowel_large + hole_clear",
+    "height": "plate_t + 2 mm",
+    "base": [
+     0,
+     0,
+     "wall_face - (recess_depth - bush_flange_thk) - plate_t - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Bushing_075 bed chamfer",
+    "distance": "bed_chamfer",
+    "edges": [
+     [
+      11.637,
+      12.392,
+      38.1
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Bushing_075 bore lead-in",
+    "distance": "lead_chamfer",
+    "edges": [
+     [
+      9.775,
+      0,
+      38.1
+     ],
+     [
+      9.775,
+      0,
+      32.1
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bushing_075 flange flat +Y",
+    "operation": "cut",
+    "length": "(bush_flange_dia) - (-bush_flange_dia)",
+    "width": "(bush_flange_dia) - (bush_flats/2)",
+    "height": "(wall_face - (recess_depth - bush_flange_thk) + 1 mm) - (wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk)",
+    "center": [
+     "((-bush_flange_dia) + (bush_flange_dia))/2",
+     "((bush_flats/2) + (bush_flange_dia))/2",
+     "((wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk) + (wall_face - (recess_depth - bush_flange_thk) + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bushing_075 flange flat -Y",
+    "operation": "cut",
+    "length": "(bush_flange_dia) - (-bush_flange_dia)",
+    "width": "(-bush_flats/2) - (-bush_flange_dia)",
+    "height": "(wall_face - (recess_depth - bush_flange_thk) + 1 mm) - (wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk)",
+    "center": [
+     "((-bush_flange_dia) + (bush_flange_dia))/2",
+     "((-bush_flange_dia) + (-bush_flats/2))/2",
+     "((wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk) + (wall_face - (recess_depth - bush_flange_thk) + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Bushing_0625"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bushing_0625 body",
+    "operation": "new",
+    "diameter": "bush_od",
+    "height": "plate_t",
+    "base": [
+     0,
+     0,
+     "wall_face - (recess_depth - bush_flange_thk) - plate_t"
+    ],
+    "axis": "Z",
+    "body_name": "Bushing_0625"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bushing_0625 flange",
+    "operation": "join",
+    "diameter": "bush_flange_dia",
+    "height": "bush_flange_thk",
+    "base": [
+     0,
+     0,
+     "wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bushing_0625 bore",
+    "operation": "cut",
+    "diameter": "dowel_mid + hole_clear",
+    "height": "plate_t + 2 mm",
+    "base": [
+     0,
+     0,
+     "wall_face - (recess_depth - bush_flange_thk) - plate_t - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Bushing_0625 bed chamfer",
+    "distance": "bed_chamfer",
+    "edges": [
+     [
+      11.637,
+      12.392,
+      38.1
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Bushing_0625 bore lead-in",
+    "distance": "lead_chamfer",
+    "edges": [
+     [
+      8.1875,
+      0,
+      38.1
+     ],
+     [
+      8.1875,
+      0,
+      32.1
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bushing_0625 flange flat +Y",
+    "operation": "cut",
+    "length": "(bush_flange_dia) - (-bush_flange_dia)",
+    "width": "(bush_flange_dia) - (bush_flats/2)",
+    "height": "(wall_face - (recess_depth - bush_flange_thk) + 1 mm) - (wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk)",
+    "center": [
+     "((-bush_flange_dia) + (bush_flange_dia))/2",
+     "((bush_flats/2) + (bush_flange_dia))/2",
+     "((wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk) + (wall_face - (recess_depth - bush_flange_thk) + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bushing_0625 flange flat -Y",
+    "operation": "cut",
+    "length": "(bush_flange_dia) - (-bush_flange_dia)",
+    "width": "(-bush_flats/2) - (-bush_flange_dia)",
+    "height": "(wall_face - (recess_depth - bush_flange_thk) + 1 mm) - (wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk)",
+    "center": [
+     "((-bush_flange_dia) + (bush_flange_dia))/2",
+     "((-bush_flange_dia) + (-bush_flats/2))/2",
+     "((wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk) + (wall_face - (recess_depth - bush_flange_thk) + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Bushing_025"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bushing_025 body",
+    "operation": "new",
+    "diameter": "bush_od",
+    "height": "plate_t",
+    "base": [
+     0,
+     0,
+     "wall_face - (recess_depth - bush_flange_thk) - plate_t"
+    ],
+    "axis": "Z",
+    "body_name": "Bushing_025"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bushing_025 flange",
+    "operation": "join",
+    "diameter": "bush_flange_dia",
+    "height": "bush_flange_thk",
+    "base": [
+     0,
+     0,
+     "wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bushing_025 bore",
+    "operation": "cut",
+    "diameter": "dowel_small + hole_clear",
+    "height": "plate_t + 2 mm",
+    "base": [
+     0,
+     0,
+     "wall_face - (recess_depth - bush_flange_thk) - plate_t - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Bushing_025 bed chamfer",
+    "distance": "bed_chamfer",
+    "edges": [
+     [
+      11.637,
+      12.392,
+      38.1
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Bushing_025 bore lead-in",
+    "distance": "lead_chamfer",
+    "edges": [
+     [
+      3.425,
+      0,
+      38.1
+     ],
+     [
+      3.425,
+      0,
+      32.1
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bushing_025 flange flat +Y",
+    "operation": "cut",
+    "length": "(bush_flange_dia) - (-bush_flange_dia)",
+    "width": "(bush_flange_dia) - (bush_flats/2)",
+    "height": "(wall_face - (recess_depth - bush_flange_thk) + 1 mm) - (wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk)",
+    "center": [
+     "((-bush_flange_dia) + (bush_flange_dia))/2",
+     "((bush_flats/2) + (bush_flange_dia))/2",
+     "((wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk) + (wall_face - (recess_depth - bush_flange_thk) + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Bushing_025 flange flat -Y",
+    "operation": "cut",
+    "length": "(bush_flange_dia) - (-bush_flange_dia)",
+    "width": "(-bush_flats/2) - (-bush_flange_dia)",
+    "height": "(wall_face - (recess_depth - bush_flange_thk) + 1 mm) - (wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk)",
+    "center": [
+     "((-bush_flange_dia) + (bush_flange_dia))/2",
+     "((-bush_flange_dia) + (-bush_flats/2))/2",
+     "((wall_face - (recess_depth - bush_flange_thk) - bush_flange_thk) + (wall_face - (recess_depth - bush_flange_thk) + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Fit_Test_Coupon"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Coupon plate",
+    "operation": "new",
+    "length": "(-250 mm + 80 mm) - (-250 mm + 0)",
+    "width": "(-200 mm + 13 mm) - (-200 mm + -32 mm)",
+    "height": "(-10.4 mm + coupon_thk) - (-10.4 mm)",
+    "center": [
+     "((-250 mm + 0) + (-250 mm + 80 mm))/2",
+     "((-200 mm + -32 mm) + (-200 mm + 13 mm))/2",
+     "((-10.4 mm) + (-10.4 mm + coupon_thk))/2"
+    ],
+    "body_name": "Fit_Test_Coupon"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon 3/4 bore -0.2",
+    "operation": "cut",
+    "diameter": "dowel_large + fit_clear - 0.2 mm",
+    "height": "coupon_thk + 2 mm",
+    "base": [
+     "-250 mm + 14 mm",
+     "-200 mm + 0 mm",
+     "-10.4 mm - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon 3/4 bore",
+    "operation": "cut",
+    "diameter": "dowel_large + fit_clear",
+    "height": "coupon_thk + 2 mm",
+    "base": [
+     "-250 mm + 40 mm",
+     "-200 mm + 0 mm",
+     "-10.4 mm - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon 3/4 bore +0.2",
+    "operation": "cut",
+    "diameter": "dowel_large + fit_clear + 0.2 mm",
+    "height": "coupon_thk + 2 mm",
+    "base": [
+     "-250 mm + 66 mm",
+     "-200 mm + 0 mm",
+     "-10.4 mm - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon 1/4 bore -0.2",
+    "operation": "cut",
+    "diameter": "dowel_small + fit_clear - 0.2 mm",
+    "height": "coupon_thk + 2 mm",
+    "base": [
+     "-250 mm + 8 mm",
+     "-200 mm + -22 mm",
+     "-10.4 mm - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon 1/4 bore",
+    "operation": "cut",
+    "diameter": "dowel_small + fit_clear",
+    "height": "coupon_thk + 2 mm",
+    "base": [
+     "-250 mm + 18 mm",
+     "-200 mm + -22 mm",
+     "-10.4 mm - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon 1/4 bore +0.2",
+    "operation": "cut",
+    "diameter": "dowel_small + fit_clear + 0.2 mm",
+    "height": "coupon_thk + 2 mm",
+    "base": [
+     "-250 mm + 28 mm",
+     "-200 mm + -22 mm",
+     "-10.4 mm - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon spline pocket -0.3",
+    "operation": "cut",
+    "diameter": "spline_dia - 0.3 mm",
+    "height": "spline_depth + 1 mm",
+    "base": [
+     "-250 mm + 42 mm",
+     "-200 mm + -22 mm",
+     "-10.4 mm - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon spline pocket -0.2",
+    "operation": "cut",
+    "diameter": "spline_dia - 0.2 mm",
+    "height": "spline_depth + 1 mm",
+    "base": [
+     "-250 mm + 51 mm",
+     "-200 mm + -22 mm",
+     "-10.4 mm - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon spline pocket -0.1",
+    "operation": "cut",
+    "diameter": "spline_dia - 0.1 mm",
+    "height": "spline_depth + 1 mm",
+    "base": [
+     "-250 mm + 60 mm",
+     "-200 mm + -22 mm",
+     "-10.4 mm - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon spline pocket",
+    "operation": "cut",
+    "diameter": "spline_dia",
+    "height": "spline_depth + 1 mm",
+    "base": [
+     "-250 mm + 69 mm",
+     "-200 mm + -22 mm",
+     "-10.4 mm - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "-10.4 mm",
+    "name": "Coupon corner mark sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-250 mm + -1 mm",
+      "-200 mm + 6 mm"
+     ],
+     [
+      "-250 mm + -1 mm",
+      "-200 mm + 14 mm"
+     ],
+     [
+      "-250 mm + 7 mm",
+      "-200 mm + 14 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Coupon corner mark",
+    "distance": "coupon_thk",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Coupon bed chamfer",
+    "distance": "bed_chamfer",
+    "edges": [
+     [
+      -247.78,
+      -190.78,
+      -10.4
+     ],
+     [
+      -197.38,
+      -187,
+      -10.4
+     ],
+     [
+      -170,
+      -215.35,
+      -10.4
+     ],
+     [
+      -220.4,
+      -232,
+      -10.4
+     ],
+     [
+      -250,
+      -207.43,
+      -10.4
+     ]
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Dowel_Fit_Gauge"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dowel_Gauge_075 strip",
+    "operation": "new",
+    "length": "(12.5 mm + dowel_large + 1.6 mm + 5*(dowel_large + 4.2 mm) + 2.1 mm) - (0)",
+    "width": "(-300 mm + 0 mm + 6.85 mm + dowel_large + 2.85 mm) - (-300 mm + 0 mm)",
+    "height": "(-100 mm + gauge_thk) - (-100 mm)",
+    "center": [
+     "((0) + (12.5 mm + dowel_large + 1.6 mm + 5*(dowel_large + 4.2 mm) + 2.1 mm))/2",
+     "((-300 mm + 0 mm) + (-300 mm + 0 mm + 6.85 mm + dowel_large + 2.85 mm))/2",
+     "((-100 mm) + (-100 mm + gauge_thk))/2"
+    ],
+    "body_name": "Dowel_Gauge_075"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_075 hole +0.1",
+    "operation": "cut",
+    "diameter": "dowel_large + 0.1 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 0*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 6.85 mm + dowel_large/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_075"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_075 hole +0.2",
+    "operation": "cut",
+    "diameter": "dowel_large + 0.2 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 1*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 6.85 mm + dowel_large/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_075"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_075 hole +0.3 A",
+    "operation": "cut",
+    "diameter": "dowel_large + 0.3 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 2*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 6.85 mm + dowel_large/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_075"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_075 hole +0.4",
+    "operation": "cut",
+    "diameter": "dowel_large + 0.4 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 3*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 6.85 mm + dowel_large/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_075"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_075 hole +0.5 B",
+    "operation": "cut",
+    "diameter": "dowel_large + 0.5 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 4*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 6.85 mm + dowel_large/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_075"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_075 hole +0.7",
+    "operation": "cut",
+    "diameter": "dowel_large + 0.7 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 5*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 6.85 mm + dowel_large/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_075"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "-100 mm + gauge_thk",
+    "name": "Dowel_Gauge_075 labels"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "3/4\"",
+    "at": [
+     "6 mm",
+     "-300 mm + 0 mm + 6.85 mm + dowel_large/2 - 3.67 mm"
+    ],
+    "height": 4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.1",
+    "at": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 0*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.2",
+    "at": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 1*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.3 A",
+    "at": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 2*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.4",
+    "at": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 3*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.5 B",
+    "at": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 4*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.7",
+    "at": [
+     "12.5 mm + dowel_large/2 + 1.6 mm + 5*(dowel_large + 4.2 mm)",
+     "-300 mm + 0 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Dowel_Gauge_075 labels",
+    "distance": "-gauge_label_depth",
+    "operation": "cut",
+    "targets": [
+     "Dowel_Gauge_075"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dowel_Gauge_0625 strip",
+    "operation": "new",
+    "length": "(12.5 mm + dowel_mid + 1.6 mm + 5*(dowel_mid + 4.2 mm) + 2.1 mm) - (0)",
+    "width": "(-300 mm + 40 mm + 6.85 mm + dowel_mid + 2.85 mm) - (-300 mm + 40 mm)",
+    "height": "(-100 mm + gauge_thk) - (-100 mm)",
+    "center": [
+     "((0) + (12.5 mm + dowel_mid + 1.6 mm + 5*(dowel_mid + 4.2 mm) + 2.1 mm))/2",
+     "((-300 mm + 40 mm) + (-300 mm + 40 mm + 6.85 mm + dowel_mid + 2.85 mm))/2",
+     "((-100 mm) + (-100 mm + gauge_thk))/2"
+    ],
+    "body_name": "Dowel_Gauge_0625"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_0625 hole +0.1",
+    "operation": "cut",
+    "diameter": "dowel_mid + 0.1 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 0*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 6.85 mm + dowel_mid/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_0625"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_0625 hole +0.2",
+    "operation": "cut",
+    "diameter": "dowel_mid + 0.2 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 1*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 6.85 mm + dowel_mid/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_0625"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_0625 hole +0.3 A",
+    "operation": "cut",
+    "diameter": "dowel_mid + 0.3 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 2*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 6.85 mm + dowel_mid/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_0625"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_0625 hole +0.4",
+    "operation": "cut",
+    "diameter": "dowel_mid + 0.4 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 3*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 6.85 mm + dowel_mid/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_0625"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_0625 hole +0.5 B",
+    "operation": "cut",
+    "diameter": "dowel_mid + 0.5 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 4*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 6.85 mm + dowel_mid/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_0625"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_0625 hole +0.7",
+    "operation": "cut",
+    "diameter": "dowel_mid + 0.7 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 5*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 6.85 mm + dowel_mid/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_0625"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "-100 mm + gauge_thk",
+    "name": "Dowel_Gauge_0625 labels"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "5/8\"",
+    "at": [
+     "6 mm",
+     "-300 mm + 40 mm + 6.85 mm + dowel_mid/2 - 3.67 mm"
+    ],
+    "height": 4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.1",
+    "at": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 0*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.2",
+    "at": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 1*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.3 A",
+    "at": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 2*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.4",
+    "at": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 3*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.5 B",
+    "at": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 4*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.7",
+    "at": [
+     "12.5 mm + dowel_mid/2 + 1.6 mm + 5*(dowel_mid + 4.2 mm)",
+     "-300 mm + 40 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Dowel_Gauge_0625 labels",
+    "distance": "-gauge_label_depth",
+    "operation": "cut",
+    "targets": [
+     "Dowel_Gauge_0625"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Dowel_Gauge_025 strip",
+    "operation": "new",
+    "length": "(12.5 mm + dowel_small + 1.6 mm + 5*(dowel_small + 4.2 mm) + 2.1 mm) - (0)",
+    "width": "(-300 mm + 70 mm + 6.85 mm + dowel_small + 2.85 mm) - (-300 mm + 70 mm)",
+    "height": "(-100 mm + gauge_thk) - (-100 mm)",
+    "center": [
+     "((0) + (12.5 mm + dowel_small + 1.6 mm + 5*(dowel_small + 4.2 mm) + 2.1 mm))/2",
+     "((-300 mm + 70 mm) + (-300 mm + 70 mm + 6.85 mm + dowel_small + 2.85 mm))/2",
+     "((-100 mm) + (-100 mm + gauge_thk))/2"
+    ],
+    "body_name": "Dowel_Gauge_025"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_025 hole +0.1",
+    "operation": "cut",
+    "diameter": "dowel_small + 0.1 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 0*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 6.85 mm + dowel_small/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_025"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_025 hole +0.2",
+    "operation": "cut",
+    "diameter": "dowel_small + 0.2 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 1*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 6.85 mm + dowel_small/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_025"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_025 hole +0.3 A",
+    "operation": "cut",
+    "diameter": "dowel_small + 0.3 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 2*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 6.85 mm + dowel_small/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_025"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_025 hole +0.4",
+    "operation": "cut",
+    "diameter": "dowel_small + 0.4 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 3*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 6.85 mm + dowel_small/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_025"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_025 hole +0.5 B",
+    "operation": "cut",
+    "diameter": "dowel_small + 0.5 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 4*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 6.85 mm + dowel_small/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_025"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Dowel_Gauge_025 hole +0.7",
+    "operation": "cut",
+    "diameter": "dowel_small + 0.7 mm",
+    "height": "gauge_thk + 2 mm",
+    "base": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 5*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 6.85 mm + dowel_small/2",
+     "-101 mm"
+    ],
+    "axis": "Z",
+    "targets": [
+     "Dowel_Gauge_025"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "-100 mm + gauge_thk",
+    "name": "Dowel_Gauge_025 labels"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "1/4\"",
+    "at": [
+     "6 mm",
+     "-300 mm + 70 mm + 6.85 mm + dowel_small/2 - 3.67 mm"
+    ],
+    "height": 4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.1",
+    "at": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 0*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.2",
+    "at": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 1*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.3 A",
+    "at": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 2*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.4",
+    "at": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 3*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.5 B",
+    "at": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 4*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "+0.7",
+    "at": [
+     "12.5 mm + dowel_small/2 + 1.6 mm + 5*(dowel_small + 4.2 mm)",
+     "-300 mm + 70 mm + 1.12 mm"
+    ],
+    "height": 2.4,
+    "font": "Arial",
+    "align": "center"
+   }
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Dowel_Gauge_025 labels",
+    "distance": "-gauge_label_depth",
+    "operation": "cut",
+    "targets": [
+     "Dowel_Gauge_025"
     ]
    }
   },
