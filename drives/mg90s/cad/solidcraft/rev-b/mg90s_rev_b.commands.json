@@ -1,0 +1,1479 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "base_z",
+    "expression": "-10.4 mm",
+    "comment": "outside face of the base (the top as printed)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mount_h",
+    "expression": "48.6 mm",
+    "comment": "base outside face to the wall face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_face",
+    "expression": "base_z + mount_h",
+    "comment": "the face that goes against the box wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "base_t",
+    "expression": "4 mm",
+    "comment": "base plate thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "end_x0",
+    "expression": "-17.2 mm",
+    "comment": "-X end of the base and side walls"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "base_x1",
+    "expression": "27.8 mm",
+    "comment": "+X end of the base"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_x1",
+    "expression": "22 mm",
+    "comment": "+X end of the side walls"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "half_w",
+    "expression": "20.675 mm",
+    "comment": "axis to the outside of a side wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_t",
+    "expression": "6 mm",
+    "comment": "side wall thickness; inner faces stay 14.675 mm from the axis"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_t",
+    "expression": "6 mm",
+    "comment": "wall-mount flange thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_l",
+    "expression": "109 mm",
+    "comment": "flange length along X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_r",
+    "expression": "4 mm",
+    "comment": "flange corner radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_screw_x",
+    "expression": "42 mm",
+    "comment": "wall screw holes, either side of the axis"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_screw_d",
+    "expression": "7 mm",
+    "comment": "wall screw hole diameter (#14 screw)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_d",
+    "expression": "29.2 mm",
+    "comment": "bushing bore; the assembled 5/8 clamp drops through it"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "recess_d",
+    "expression": "34.4 mm",
+    "comment": "bushing flange recess in the wall face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "recess_flats",
+    "expression": "29.36 mm",
+    "comment": "recess flats, parallel to the side walls"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "recess_depth",
+    "expression": "1.6 mm",
+    "comment": "recess depth (bush_recess_depth; flange is 1.5 mm)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "servo_x0",
+    "expression": "-6.6 mm",
+    "comment": "servo body opening in the base, -X end"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "servo_x1",
+    "expression": "17.2 mm",
+    "comment": "servo body opening in the base, +X end"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "servo_w",
+    "expression": "13.2 mm",
+    "comment": "servo body opening width"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tab_x0",
+    "expression": "-8.7 mm",
+    "comment": "servo tab screw hole, -X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tab_x1",
+    "expression": "19.3 mm",
+    "comment": "servo tab screw hole, +X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tab_d",
+    "expression": "1.8 mm",
+    "comment": "servo tab screw pilot"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "inner_r",
+    "expression": "2 mm",
+    "comment": "fillet where the side walls meet the base"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "edge_ch",
+    "expression": "0.4 mm",
+    "comment": "edge chamfer on the base and the wall face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_x0",
+    "expression": "-14.1 mm",
+    "comment": "control pod screws, -X column"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_x1",
+    "expression": "19.1 mm",
+    "comment": "control pod screws, +X column"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_z_top",
+    "expression": "28 mm",
+    "comment": "control pod screws, row near the wall face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_z0",
+    "expression": "8 mm",
+    "comment": "control pod screw, -X lower"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_z1",
+    "expression": "-2 mm",
+    "comment": "control pod screw, +X lower"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_pilot_d",
+    "expression": "2.6 mm",
+    "comment": "M3 pilot for the pod screws"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_pilot_depth",
+    "expression": "5.6 mm",
+    "comment": "pod pilot depth (pod_pilot_depth)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "servo_groove_x",
+    "expression": "-12.5 mm",
+    "comment": "servo lead groove centre, -Y face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "servo_groove_w",
+    "expression": "6 mm",
+    "comment": "servo lead groove width; its -X edge stays clear of the lower -X board screw (M2, x pb_xl + 1)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "servo_groove_top",
+    "expression": "25.95 mm",
+    "comment": "servo lead groove upper end"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "servo_groove_depth",
+    "expression": "3 mm",
+    "comment": "servo lead groove depth"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_wire_x",
+    "expression": "-12 mm",
+    "comment": "pod wire route centre (across the base, up the +Y face)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_wire_w",
+    "expression": "4 mm",
+    "comment": "pod wire route width"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_wire_top",
+    "expression": "-1 mm",
+    "comment": "pod wire groove upper end, under the pod"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_wire_depth",
+    "expression": "2.5 mm",
+    "comment": "pod wire route depth"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_cx",
+    "expression": "5.3 mm",
+    "comment": "perfboard centre, X (as on the N20)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_cz",
+    "expression": "15 mm",
+    "comment": "perfboard centre, Z"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_hx",
+    "expression": "44.5 mm",
+    "comment": "perfboard M2 corner holes, spacing along X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_hz",
+    "expression": "31.8 mm",
+    "comment": "perfboard M2 corner holes, spacing along Z"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_gap",
+    "expression": "5.825 mm",
+    "comment": "side wall to the back of the perfboard"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_root",
+    "expression": "0.675 mm",
+    "comment": "how far the supports start inside the wall face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_pad",
+    "expression": "5 mm",
+    "comment": "square support under each M2 hole"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_rail",
+    "expression": "3.325 mm",
+    "comment": "rail at the +X end, out from the wall face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_rail_z0",
+    "expression": "-8 mm",
+    "comment": "rail lower end"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_pilot_d",
+    "expression": "1.6 mm",
+    "comment": "M2 pilot for the perfboard and cover screws"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_pilot_depth",
+    "expression": "9 mm",
+    "comment": "M2 pilot depth from the board face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_y",
+    "expression": "-(half_w + pb_gap)",
+    "comment": "board seat face (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_y0",
+    "expression": "pb_root - half_w",
+    "comment": "supports start here (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_xl",
+    "expression": "pb_cx - pb_hx/2",
+    "comment": "board holes, -X column (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_xr",
+    "expression": "pb_cx + pb_hx/2",
+    "comment": "board holes, +X column (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_zl",
+    "expression": "pb_cz - pb_hz/2",
+    "comment": "board holes, lower row (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pb_zu",
+    "expression": "pb_cz + pb_hz/2",
+    "comment": "board holes, upper row (derived)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "back_t",
+    "expression": "2.5 mm",
+    "comment": "back frame thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shell_x0",
+    "expression": "-11 mm",
+    "comment": "pod shell, -X side"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shell_x1",
+    "expression": "16 mm",
+    "comment": "pod shell, +X side"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shell_z0",
+    "expression": "-6 mm",
+    "comment": "pod shell, bottom (base end)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shell_z1",
+    "expression": "32 mm",
+    "comment": "pod shell, top (wall-face end)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_depth",
+    "expression": "24 mm",
+    "comment": "mount face to the front panel face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_wall",
+    "expression": "2 mm",
+    "comment": "shell wall thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "panel_t",
+    "expression": "2 mm",
+    "comment": "front panel thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_screw_d",
+    "expression": "3.4 mm",
+    "comment": "M3 clearance in the back frame"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "btn12_x",
+    "expression": "7 mm",
+    "comment": "12 mm button, X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "btn12_y",
+    "expression": "32.7 mm",
+    "comment": "12 mm button, Y (out from the axis)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "btn12_hole",
+    "expression": "12.2 mm",
+    "comment": "12 mm button hole, in the bottom wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_sw_x",
+    "expression": "-4 mm",
+    "comment": "direction switch, X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_sw_z",
+    "expression": "5 mm",
+    "comment": "direction switch, Z"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_sw_hole",
+    "expression": "6.2 mm",
+    "comment": "direction switch hole (MTS-103, 6 mm bushing)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_pot_x",
+    "expression": "2.5 mm",
+    "comment": "speed pot, X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_pot_z",
+    "expression": "21 mm",
+    "comment": "speed pot, Z"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_pot_hole",
+    "expression": "7.2 mm",
+    "comment": "speed pot hole (M7 bushing)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "notch_x0",
+    "expression": "-14 mm",
+    "comment": "wire notch, -X (over the mount pod wire groove)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "notch_x1",
+    "expression": "-8 mm",
+    "comment": "wire notch, +X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "notch_z0",
+    "expression": "-4.6 mm",
+    "comment": "wire notch, lower"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "notch_z1",
+    "expression": "2 mm",
+    "comment": "wire notch, upper"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "notch_depth",
+    "expression": "8 mm",
+    "comment": "wire notch, out from the mount face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pod_front",
+    "expression": "half_w + pod_depth",
+    "comment": "front panel face (derived)"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Servo_Mount"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Base",
+    "operation": "new",
+    "length": "(base_x1) - (end_x0)",
+    "width": "(half_w) - (-half_w)",
+    "height": "(base_z + base_t) - (base_z)",
+    "center": [
+     "((end_x0) + (base_x1))/2",
+     "((-half_w) + (half_w))/2",
+     "((base_z) + (base_z + base_t))/2"
+    ],
+    "body_name": "Servo_Mount"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Side wall -Y",
+    "operation": "join",
+    "length": "(wall_x1) - (end_x0)",
+    "width": "(wall_t - half_w) - (-half_w)",
+    "height": "(wall_face) - (base_z)",
+    "center": [
+     "((end_x0) + (wall_x1))/2",
+     "((-half_w) + (wall_t - half_w))/2",
+     "((base_z) + (wall_face))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Side wall +Y",
+    "operation": "join",
+    "length": "(wall_x1) - (end_x0)",
+    "width": "(half_w) - (half_w - wall_t)",
+    "height": "(wall_face) - (base_z)",
+    "center": [
+     "((end_x0) + (wall_x1))/2",
+     "((half_w - wall_t) + (half_w))/2",
+     "((base_z) + (wall_face))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Servo opening",
+    "operation": "cut",
+    "length": "(servo_x1) - (servo_x0)",
+    "width": "(servo_w/2) - (-servo_w/2)",
+    "height": "(base_z + base_t + 1 mm) - (base_z - 1 mm)",
+    "center": [
+     "((servo_x0) + (servo_x1))/2",
+     "((-servo_w/2) + (servo_w/2))/2",
+     "((base_z - 1 mm) + (base_z + base_t + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Servo tab hole -X",
+    "operation": "cut",
+    "diameter": "tab_d",
+    "height": "base_t + 2 mm",
+    "base": [
+     "tab_x0",
+     0,
+     "base_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Servo tab hole +X",
+    "operation": "cut",
+    "diameter": "tab_d",
+    "height": "base_t + 2 mm",
+    "base": [
+     "tab_x1",
+     0,
+     "base_z - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Wall to base fillets",
+    "radius": "inner_r",
+    "edges": [
+     [
+      5,
+      -14.675,
+      -6.4
+     ],
+     [
+      5,
+      14.675,
+      -6.4
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Base edge chamfer",
+    "distance": "edge_ch",
+    "edges": [
+     [
+      5,
+      -20.675,
+      -10.4
+     ],
+     [
+      5,
+      20.675,
+      -10.4
+     ],
+     [
+      -17.2,
+      0,
+      -10.4
+     ],
+     [
+      27.8,
+      0,
+      -10.4
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wall mount flange",
+    "operation": "join",
+    "length": "(flange_l/2) - (-flange_l/2)",
+    "width": "(half_w) - (-half_w)",
+    "height": "(wall_face) - (wall_face - plate_t)",
+    "center": [
+     "((-flange_l/2) + (flange_l/2))/2",
+     "((-half_w) + (half_w))/2",
+     "((wall_face - plate_t) + (wall_face))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "Flange corner rounds",
+    "radius": "flange_r",
+    "edges": [
+     [
+      54.5,
+      -20.675,
+      35.2
+     ],
+     [
+      54.5,
+      20.675,
+      35.2
+     ],
+     [
+      -54.5,
+      20.675,
+      35.2
+     ],
+     [
+      -54.5,
+      -20.675,
+      35.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "name": "Wall face chamfer",
+    "distance": "edge_ch",
+    "edges": [
+     [
+      30,
+      -20.675,
+      38.2
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Bushing bore",
+    "operation": "cut",
+    "diameter": "bore_d",
+    "height": "plate_t + 2 mm",
+    "base": [
+     0,
+     0,
+     "wall_face - plate_t - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Wall screw hole -X",
+    "operation": "cut",
+    "diameter": "wall_screw_d",
+    "height": "plate_t + 2 mm",
+    "base": [
+     "-wall_screw_x",
+     0,
+     "wall_face - plate_t - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Wall screw hole +X",
+    "operation": "cut",
+    "diameter": "wall_screw_d",
+    "height": "plate_t + 2 mm",
+    "base": [
+     "wall_screw_x",
+     0,
+     "wall_face - plate_t - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Recess tool",
+    "operation": "new",
+    "diameter": "recess_d",
+    "height": "recess_depth + 1 mm",
+    "base": [
+     0,
+     0,
+     "wall_face - recess_depth"
+    ],
+    "axis": "Z",
+    "body_name": "Recess_Tool"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Recess flats",
+    "operation": "intersect",
+    "length": "(recess_d) - (-recess_d)",
+    "width": "(recess_flats/2) - (-recess_flats/2)",
+    "height": "(wall_face + 2 mm) - (wall_face - recess_depth - 1 mm)",
+    "center": [
+     "((-recess_d) + (recess_d))/2",
+     "((-recess_flats/2) + (recess_flats/2))/2",
+     "((wall_face - recess_depth - 1 mm) + (wall_face + 2 mm))/2"
+    ],
+    "targets": [
+     "Recess_Tool"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "Bushing flange recess",
+    "target": "Servo_Mount",
+    "tools": [
+     "Recess_Tool"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pod pilot 1",
+    "operation": "cut",
+    "diameter": "pod_pilot_d",
+    "height": "pod_pilot_depth",
+    "base": [
+     "pod_x0",
+     "half_w",
+     "pod_z0"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pod pilot 2",
+    "operation": "cut",
+    "diameter": "pod_pilot_d",
+    "height": "pod_pilot_depth",
+    "base": [
+     "pod_x1",
+     "half_w",
+     "pod_z1"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pod pilot 3",
+    "operation": "cut",
+    "diameter": "pod_pilot_d",
+    "height": "pod_pilot_depth",
+    "base": [
+     "pod_x0",
+     "half_w",
+     "pod_z_top"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pod pilot 4",
+    "operation": "cut",
+    "diameter": "pod_pilot_d",
+    "height": "pod_pilot_depth",
+    "base": [
+     "pod_x1",
+     "half_w",
+     "pod_z_top"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Servo lead groove",
+    "operation": "cut",
+    "length": "(servo_groove_x + servo_groove_w/2) - (servo_groove_x - servo_groove_w/2)",
+    "width": "(servo_groove_depth - half_w) - (-half_w - 1 mm)",
+    "height": "(servo_groove_top) - (base_z - 1 mm)",
+    "center": [
+     "((servo_groove_x - servo_groove_w/2) + (servo_groove_x + servo_groove_w/2))/2",
+     "((-half_w - 1 mm) + (servo_groove_depth - half_w))/2",
+     "((base_z - 1 mm) + (servo_groove_top))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pod wire channel (base)",
+    "operation": "cut",
+    "length": "(pod_wire_x + pod_wire_w/2) - (pod_wire_x - pod_wire_w/2)",
+    "width": "(half_w + 1 mm) - (-half_w - 1 mm)",
+    "height": "(base_z + pod_wire_depth) - (base_z - 1 mm)",
+    "center": [
+     "((pod_wire_x - pod_wire_w/2) + (pod_wire_x + pod_wire_w/2))/2",
+     "((-half_w - 1 mm) + (half_w + 1 mm))/2",
+     "((base_z - 1 mm) + (base_z + pod_wire_depth))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Pod wire groove (+Y face)",
+    "operation": "cut",
+    "length": "(pod_wire_x + pod_wire_w/2) - (pod_wire_x - pod_wire_w/2)",
+    "width": "(half_w + 1 mm) - (half_w - pod_wire_depth)",
+    "height": "(pod_wire_top) - (base_z - 1 mm)",
+    "center": [
+     "((pod_wire_x - pod_wire_w/2) + (pod_wire_x + pod_wire_w/2))/2",
+     "((half_w - pod_wire_depth) + (half_w + 1 mm))/2",
+     "((base_z - 1 mm) + (pod_wire_top))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Perfboard rail",
+    "operation": "join",
+    "length": "(pb_xr + pb_pad/2) - (wall_x1)",
+    "width": "(pb_y0) - (-half_w - pb_rail)",
+    "height": "(wall_face) - (pb_rail_z0)",
+    "center": [
+     "((wall_x1) + (pb_xr + pb_pad/2))/2",
+     "((-half_w - pb_rail) + (pb_y0))/2",
+     "((pb_rail_z0) + (wall_face))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Perfboard support, -X lower",
+    "operation": "join",
+    "length": "(pb_xl + pb_pad/2) - (pb_xl - pb_pad/2)",
+    "width": "(pb_y0) - (pb_y)",
+    "height": "(pb_zl + pb_pad/2) - (pb_zl - pb_pad/2)",
+    "center": [
+     "((pb_xl - pb_pad/2) + (pb_xl + pb_pad/2))/2",
+     "((pb_y) + (pb_y0))/2",
+     "((pb_zl - pb_pad/2) + (pb_zl + pb_pad/2))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Perfboard support, -X upper",
+    "operation": "join",
+    "length": "(pb_xl + pb_pad/2) - (pb_xl - pb_pad/2)",
+    "width": "(pb_y0) - (pb_y)",
+    "height": "(wall_face) - (pb_zu - pb_pad/2)",
+    "center": [
+     "((pb_xl - pb_pad/2) + (pb_xl + pb_pad/2))/2",
+     "((pb_y) + (pb_y0))/2",
+     "((pb_zu - pb_pad/2) + (wall_face))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Perfboard support, +X lower",
+    "operation": "join",
+    "length": "(pb_xr + pb_pad/2) - (pb_xr - pb_pad/2)",
+    "width": "(pb_y0) - (pb_y)",
+    "height": "(pb_zl + pb_pad/2) - (pb_zl - pb_pad/2)",
+    "center": [
+     "((pb_xr - pb_pad/2) + (pb_xr + pb_pad/2))/2",
+     "((pb_y) + (pb_y0))/2",
+     "((pb_zl - pb_pad/2) + (pb_zl + pb_pad/2))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Perfboard support, +X upper",
+    "operation": "join",
+    "length": "(pb_xr + pb_pad/2) - (pb_xr - pb_pad/2)",
+    "width": "(pb_y0) - (pb_y)",
+    "height": "(wall_face) - (pb_zu - pb_pad/2)",
+    "center": [
+     "((pb_xr - pb_pad/2) + (pb_xr + pb_pad/2))/2",
+     "((pb_y) + (pb_y0))/2",
+     "((pb_zu - pb_pad/2) + (wall_face))/2"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "pb_xl - pb_pad/2",
+    "name": "Perfboard gusset -X sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "pb_y",
+      "pb_zl + pb_pad/2 - 0.1 mm"
+     ],
+     [
+      "pb_y0",
+      "pb_zl + pb_pad/2 - 0.1 mm + (pb_y0) - pb_y"
+     ],
+     [
+      "pb_y0",
+      "pb_zl + pb_pad/2 - 0.1 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Perfboard gusset -X",
+    "distance": "pb_pad",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "pb_xr - pb_pad/2",
+    "name": "Perfboard gusset +X sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "pb_y",
+      "pb_zl + pb_pad/2 - 0.1 mm"
+     ],
+     [
+      "0.5 mm - half_w - pb_rail",
+      "pb_zl + pb_pad/2 - 0.1 mm + (0.5 mm - half_w - pb_rail) - pb_y"
+     ],
+     [
+      "0.5 mm - half_w - pb_rail",
+      "pb_zl + pb_pad/2 - 0.1 mm"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Perfboard gusset +X",
+    "distance": "pb_pad",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Perfboard pilot",
+    "operation": "cut",
+    "diameter": "pb_pilot_d",
+    "height": "pb_pilot_depth",
+    "base": [
+     "pb_xl",
+     "pb_y",
+     "pb_zl"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "Perfboard pilots",
+    "features": [
+     "Perfboard pilot"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 2,
+    "spacing1": "pb_hx",
+    "dir2": [
+     0,
+     0,
+     1
+    ],
+    "count2": 2,
+    "spacing2": "pb_hz"
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Control_Pod"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Back frame",
+    "operation": "new",
+    "length": "(wall_x1) - (end_x0)",
+    "width": "(half_w + back_t) - (half_w)",
+    "height": "(shell_z1) - (shell_z0)",
+    "center": [
+     "((end_x0) + (wall_x1))/2",
+     "((half_w) + (half_w + back_t))/2",
+     "((shell_z0) + (shell_z1))/2"
+    ],
+    "body_name": "Control_Pod"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shell",
+    "operation": "join",
+    "length": "(shell_x1) - (shell_x0)",
+    "width": "(pod_front) - (half_w)",
+    "height": "(shell_z1) - (shell_z0)",
+    "center": [
+     "((shell_x0) + (shell_x1))/2",
+     "((half_w) + (pod_front))/2",
+     "((shell_z0) + (shell_z1))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Inside",
+    "operation": "cut",
+    "length": "(shell_x1 - pod_wall) - (shell_x0 + pod_wall)",
+    "width": "(pod_front - panel_t) - (half_w - 1 mm)",
+    "height": "(shell_z1 - pod_wall) - (shell_z0 + pod_wall)",
+    "center": [
+     "((shell_x0 + pod_wall) + (shell_x1 - pod_wall))/2",
+     "((half_w - 1 mm) + (pod_front - panel_t))/2",
+     "((shell_z0 + pod_wall) + (shell_z1 - pod_wall))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pod screw 1",
+    "operation": "cut",
+    "diameter": "pod_screw_d",
+    "height": "back_t + 2 mm",
+    "base": [
+     "pod_x0",
+     "half_w - 1 mm",
+     "pod_z0"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pod screw 2",
+    "operation": "cut",
+    "diameter": "pod_screw_d",
+    "height": "back_t + 2 mm",
+    "base": [
+     "pod_x1",
+     "half_w - 1 mm",
+     "pod_z1"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pod screw 3",
+    "operation": "cut",
+    "diameter": "pod_screw_d",
+    "height": "back_t + 2 mm",
+    "base": [
+     "pod_x0",
+     "half_w - 1 mm",
+     "pod_z_top"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pod screw 4",
+    "operation": "cut",
+    "diameter": "pod_screw_d",
+    "height": "back_t + 2 mm",
+    "base": [
+     "pod_x1",
+     "half_w - 1 mm",
+     "pod_z_top"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Switch hole",
+    "operation": "cut",
+    "diameter": "pod_sw_hole",
+    "height": "panel_t + 2 mm",
+    "base": [
+     "pod_sw_x",
+     "pod_front - panel_t - 1 mm",
+     "pod_sw_z"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Pot hole",
+    "operation": "cut",
+    "diameter": "pod_pot_hole",
+    "height": "panel_t + 2 mm",
+    "base": [
+     "pod_pot_x",
+     "pod_front - panel_t - 1 mm",
+     "pod_pot_z"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Button hole",
+    "operation": "cut",
+    "diameter": "btn12_hole",
+    "height": "pod_wall + 2 mm",
+    "base": [
+     "btn12_x",
+     "btn12_y",
+     "shell_z0 - 1 mm"
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Wire notch",
+    "operation": "cut",
+    "length": "(notch_x1) - (notch_x0)",
+    "width": "(half_w + notch_depth) - (half_w - 1 mm)",
+    "height": "(notch_z1) - (notch_z0)",
+    "center": [
+     "((notch_x0) + (notch_x1))/2",
+     "((half_w - 1 mm) + (half_w + notch_depth))/2",
+     "((notch_z0) + (notch_z1))/2"
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  }
+ ]
+}

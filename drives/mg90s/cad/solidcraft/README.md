@@ -4,7 +4,7 @@ The MG90S drive's printed parts, rebuilt natively in SolidCraft from the history
 
 `MG90S SolidCraft v52.solidcraft` holds the 13 parts SolidCraft builds, in Fusion's positions, plus Fusion's STEP of the two it can't build yet. The bought parts (servo, XIAO, PD board, screws) are not in it.
 
-This is a trial, as the [N20 drive's](../../../n20/cad/solidcraft/pipeline/README.md) was. Fusion is still where the design is changed, and the [STLs](../stl/README.md) still come from Fusion.
+This is a trial, as the [N20 drive's](../../../n20/cad/solidcraft/pipeline/README.md) was. It records Fusion version 52, and the [STLs](../stl/README.md) still come from Fusion. Rev B's mount and pod are rebuilt from user parameters in [`rev-b/`](rev-b/README.md), and that is where they are changed.
 
 ## How close it is
 

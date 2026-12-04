@@ -7,7 +7,8 @@ The design lives in Autodesk Fusion, as the document *Cam Rotation Starter* in M
 | [`step/`](step) | `cam-rotation-starter.step`, the full assembly (opens in FreeCAD, Onshape, SolidWorks and most CAD tools), and `cam-rotation-starter.f3d`, a Fusion archive with the full parametric history |
 | [`stl/`](stl/README.md) | Print-ready parts, already oriented, with print settings |
 | [`fusion/`](fusion) | Python scripts run inside Fusion (wiring, renders) and on the command line (STL orientation) |
-| [`solidcraft/`](solidcraft/README.md) | A trial port of the printed parts to SolidCraft, from Fusion version 52, checked against Fusion part by part |
+| [`solidcraft/`](solidcraft/README.md) | A port of the printed parts to SolidCraft, from Fusion version 52, checked against Fusion part by part |
+| [`solidcraft/rev-b/`](solidcraft/rev-b/README.md) | Rev B's mount and pod, rebuilt from user parameters in SolidCraft for the perfboard; rev B is edited there, not in Fusion |
 
 ## Opening the parametric model
 
