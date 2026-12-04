@@ -9,6 +9,7 @@ This is where rev B's mount, pod and cover are edited. The [v52 port](../README.
 | `MG90S rev B.solidcraft` | The design: `Servo_Mount`, `Control_Pod` and `Electronics_Cover`, each in its own component, driven by one set of 109 user parameters. It's saved without a body cache, so SolidCraft rebuilds the bodies on opening. |
 | `servo_mount.js`, `control_pod.js`, `electronics_cover.js` | Each part's parameters (with comments) and features |
 | `build.js`, `lib.js` | Write `mg90s_rev_b.commands.json`, the command script that builds the design |
+| `export_stl.json` | Exports the three bodies to [`../../stl/raw`](../../stl/README.md#rev-b) (see [Print files](#print-files)) |
 | `perfboard.js` | The [perfboard layout](../../../docs/perfboard.md) as data: checks its nets and draws `docs/images/perfboard.svg` |
 
 ## Changing it
@@ -82,9 +83,19 @@ Fusion's history built the cover the wrong way round, mirrored it, trimmed it an
 - **Volumes:** `Servo_Mount` 47,424.98 mm³ (Fusion version 52: 43,322.54), `Control_Pod` 8,094.51 mm³ (Fusion version 52, with the switch and pot holes: 7,962.16), `Electronics_Cover` 6,397.90 mm³. The committed file was reopened and rebuilt to these numbers with no feature errors.
 - **Clearances:** unchanged from Fusion version 52. The side walls are still 14.675 mm from the servo axis inside, and the pod's interior is still 23 × 34 × 22 mm.
 
+## Print files
+
+`Servo_Mount_RevB`, `Control_Pod_RevB` and `Electronics_Cover_RevB` are in [`../../stl`](../../stl/README.md#rev-b), beside the rev A parts. Rev A's files keep their names until the wiring and assembly pages switch over. To make them again after a change, from this folder:
+
+```sh
+solidcraft-cli run export_stl.json --in "MG90S rev B.solidcraft" --script-relative
+python3 ../../fusion/orient_stl.py
+```
+
+The STL chord tolerance is 0.05 mm. The meshes are closed, with every edge shared by exactly two triangles, and each is within 0.05% of the design's volume (a little over, because the facets of each hole lie inside its circle). [`orient_stl.py`](../../fusion/orient_stl.py) lays the mount wall face down, as before (the perfboard gussets are there for that), the pod front panel down and the cover top down.
+
 ## Not done yet
 
 - **The perfboard layout is done** ([perfboard.md](../../../docs/perfboard.md), 2026-12-04), but the wiring page, cut list and schematic still describe the loose-wired drive until rev B is built.
 - **A test fit.** The cover clears the mount and the pod in CAD, but nothing has been built on a real rev B mount and board.
-- **Print files.** [`../../stl`](../../stl/README.md) still holds Fusion version 52's parts. Export the three bodies as STL and orient them with [`orient_stl.py`](../../fusion/orient_stl.py). Print the cover top down. Print the mount wall face down, as before: the gussets are there for that orientation.
 - **The adapters, bushings, clamps, shims and coupons** are unchanged by rev B. Their v52 port and the Fusion STLs still apply.

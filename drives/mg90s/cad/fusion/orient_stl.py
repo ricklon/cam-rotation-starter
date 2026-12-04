@@ -35,6 +35,10 @@ PLAN = {
     'Dowel_Gauge_0625': (FLIP, '5/8 dowel gauge strip, flat'),
     'Dowel_Gauge_025': (FLIP, '1/4 dowel gauge strip, flat'),
 }
+# Rev B (perfboard), exported from SolidCraft (cad/solidcraft/rev-b) beside the rev A parts until the docs switch over.
+PLAN['Servo_Mount_RevB'] = (FLIP, 'rev B: flange (wall face) down')
+PLAN['Control_Pod_RevB'] = (SIDE + FLIP, 'rev B: front panel down, open back up')
+PLAN['Electronics_Cover_RevB'] = (SIDE, 'rev B: top down, posts up')
 for _n, _d in (('19p0', '19.0'), ('18p5', '18.5'), ('18p0', '18.0'), ('17p5', '17.5')):
     PLAN['Shim_075_for_%smm' % _n] = (FLIP, 'shim for %s mm dowel, on end' % _d)
 
