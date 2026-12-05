@@ -1,29 +1,29 @@
 # Print files
 
-Exported from Fusion and oriented for printing (z = 0 is the bed) by [`../fusion/orient_stl.py`](../fusion/orient_stl.py). All files are binary STL in millimetres.
+Exported from the SolidCraft design [`../solidcraft/rev-b`](../solidcraft/rev-b/README.md#print-files), except rev A's `Servo_Mount`, `Control_Pod` and `Panel_Fit_Coupon`, which come from Fusion. All are oriented for printing (z = 0 is the bed) by [`../fusion/orient_stl.py`](../fusion/orient_stl.py), and all are binary STL in millimetres.
 
 <!-- parts -->
 | Part | Orientation | Size on bed (mm) | Bed contact (mm²) |
 |---|---|---|---|
 | Servo_Mount | flange (wall face) down | 109.0 × 41.3 × 48.6 | 3432 |
 | Control_Pod | front panel down, open back up | 39.2 × 38.0 × 24.0 | 955 |
-| Adapter_075 | spline end down, socket up | 25.4 × 25.4 × 24.0 | 447 |
+| Adapter_075 | spline end down, socket up | 25.3 × 25.3 × 24.0 | 447 |
 | Adapter_0625 | spline end down, socket up | 22.2 × 22.2 × 24.0 | 332 |
 | Adapter_025 | spline end down, socket up | 12.6 × 12.6 × 24.0 | 84 |
-| Bushing_075 | flange down | 34.0 × 29.0 × 6.0 | 478 |
+| Bushing_075 | flange down | 34.0 × 29.0 × 6.0 | 479 |
 | Bushing_0625 | flange down | 34.0 × 29.0 × 6.0 | 574 |
 | Bushing_025 | flange down | 34.0 × 29.0 × 6.0 | 765 |
-| Fit_Test_Coupon | flat side down | 80.0 × 45.0 × 6.0 | 2598 |
+| Fit_Test_Coupon | flat side down | 80.0 × 45.0 × 6.0 | 2597 |
 | Adapter_Clamp_0625 | 5/8 clamp, spline end down | 26.5 × 24.3 × 24.0 | 332 |
-| Clamp_0625_cap | 5/8 clamp cap, split face down | 26.5 × 12.5 × 17.5 | 165 |
+| Clamp_0625_cap | 5/8 clamp cap, split face down | 26.5 × 17.5 × 12.5 | 163 |
 | Adapter_Clamp_025 | 1/4 clamp, spline end down | 19.9 × 16.3 × 24.0 | 130 |
-| Clamp_025_cap | 1/4 clamp cap, split face down | 19.9 × 9.2 × 17.5 | 130 |
+| Clamp_025_cap | 1/4 clamp cap, split face down | 19.9 × 17.5 × 9.2 | 218 |
 | Adapter_075_Sleeved | 3/4 sleeved, spline end down | 26.5 × 26.5 × 24.0 | 492 |
 | Panel_Fit_Coupon | front panel down, like the pod | 27.0 × 38.0 × 20.7 | 955 |
-| Dowel_Gauge_075 | 3/4 dowel gauge strip, flat | 151.5 × 28.8 × 4.0 | 2584 |
-| Dowel_Gauge_0625 | 5/8 dowel gauge strip, flat | 132.4 × 25.6 × 4.0 | 2148 |
-| Dowel_Gauge_025 | 1/4 dowel gauge strip, flat | 75.3 × 16.1 × 4.0 | 997 |
-| Servo_Mount_RevB | rev B: flange (wall face) down | 109.0 × 47.2 × 48.6 | 3506 |
+| Dowel_Gauge_075 | 3/4 dowel gauge strip, flat | 151.5 × 28.8 × 4.0 | 2582 |
+| Dowel_Gauge_0625 | 5/8 dowel gauge strip, flat | 132.4 × 25.6 × 4.0 | 2146 |
+| Dowel_Gauge_025 | 1/4 dowel gauge strip, flat | 75.3 × 16.1 × 4.0 | 996 |
+| Servo_Mount_RevB | rev B: flange (wall face) down | 109.0 × 47.2 × 48.6 | 3505 |
 | Control_Pod_RevB | rev B: front panel down, open back up | 39.2 × 38.0 × 24.0 | 1026 |
 | Electronics_Cover_RevB | rev B: top down, posts up | 55.2 × 42.1 × 12.5 | 2052 |
 | Shim_075_for_19p0mm | shim for 19.0 mm dowel, on end | 21.5 × 21.5 × 17.5 | 73 |
@@ -32,7 +32,9 @@ Exported from Fusion and oriented for printing (z = 0 is the bed) by [`../fusion
 | Shim_075_for_17p5mm | shim for 17.5 mm dowel, on end | 21.5 × 21.5 × 17.5 | 115 |
 <!-- /parts -->
 
-All files were checked: watertight, no non-manifold edges, and volumes match Fusion. `print_orientation_preview.png` shows how each sits on the bed. `raw/` holds the same parts in the model's coordinates, if you'd rather orient them yourself.
+All files were checked: watertight, no non-manifold edges, and volumes match the design. `print_orientation_preview.png` shows how each sits on the bed. `raw/` holds the same parts in the model's coordinates, if you'd rather orient them yourself.
+
+**Updated 2026-12-04: the shared parts now come from SolidCraft.** The adapters, clamps and caps, shims, bushings, fit-test coupon and dowel gauges are exported from the [SolidCraft design](../solidcraft/rev-b/README.md#the-shared-parts), built from Fusion's parameters. They're the same parts: each file's volume is within 0.14% of the Fusion file it replaces, the adapters' countersinks differ by up to 0.27 mm, and the gauges' labels are in a slightly different font. Nothing needs reprinting. One change: both clamp caps now lie split face down, as the [clamp notes](#sanded-dowels-clamps-and-shims) say; the Fusion files had them standing on end.
 
 **Updated 2026-11-03 (Fusion *Cam Rotation Starter* version 50): `Servo_Mount` and the three bushings.** The mount's top-plate bore is now Ø29.2 mm (was Ø23.75), so the assembled 5/8 clamp drops through from above, and the bushings are Ø29.0 mm with a Ø34 mm double-D flange (flats 28.8 mm apart, parallel to the side walls), retained from below as before; the flange recess is double-D too, so the side walls aren't undercut. Dowel bores unchanged. Reprint `Servo_Mount` and the bushings together: old bushings don't fit the new bore, and new ones don't fit an old mount. The N20 drive has the same bore and bushings (a shared part, per `AGENTS.md`). Box wall hole: Ø20 mm is enough if the dowel and clamp go through the mount before it's screwed to the box; to push them in from inside the box with the drive mounted, it needs ≥ Ø29.2 mm.
 
@@ -49,16 +51,16 @@ All files were checked: watertight, no non-manifold edges, and volumes match Fus
 
 `print_orientation_preview.png` doesn't show the rev B parts.
 
-The parameters named below (`fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel`) are also in the SolidCraft design, [`rev-b`](../solidcraft/rev-b/README.md#the-shared-parts), under the same names. The shared parts' files here still come from Fusion: change a parameter in SolidCraft and you'll need to export that part from there yourself.
+The parameters named below (`fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel`) are also in the SolidCraft design, [`rev-b`](../solidcraft/rev-b/README.md#the-shared-parts), under the same names. After changing one, export and orient the files again as its [Print files](../solidcraft/rev-b/README.md#print-files) section shows.
 
 ## Print order for a fit test
 
 1. **Panel_Fit_Coupon**: a slice of the control pod with the button, switch and pot holes and the wall next to the button nut, printed the same way up as the pod. Fit all three controls and tighten the button's nut: it has only 0.2 mm to spare against the side wall. If anything is tight, fix it before printing the full pod (see "If the panel coupon doesn't fit" below).
-2. **Fit_Test_Coupon** next; it is the quickest print. Push it onto the servo spline: the pocket that grips without forcing should be the 5.0 mm one the adapters use (`spline_dia`). If a different pocket fits best, change `spline_dia` in Fusion and re-export the adapters.
+2. **Fit_Test_Coupon** next; it is the quickest print. Push it onto the servo spline: the pocket that grips without forcing should be the 5.0 mm one the adapters use (`spline_dia`). If a different pocket fits best, change `spline_dia` in SolidCraft and re-export the adapters.
 3. **Dowel_Gauge_075 / _0625 / _025**, one strip per dowel size you have. Each strip has six holes, labelled with how much bigger than the nominal dowel they are: +0.1, +0.2, **+0.3 A**, +0.4, **+0.5 B**, +0.7 mm. Try a real dowel in each:
    - **A** is the adapter socket clearance (`fit_clear`). The dowel should push in snugly by hand.
    - **B** is the bushing bore clearance (`hole_clear`). The dowel should slide and turn freely.
-   - If a different hole gives the right feel, set `fit_clear` or `hole_clear` to that number in Fusion and re-export the adapters or bushings. A dowel that won't enter even +0.7 is oversize or swollen; one that rattles in +0.1 is sanded, so use the clamps or shims below.
+   - If a different hole gives the right feel, set `fit_clear` or `hole_clear` to that number in SolidCraft and re-export the adapters or bushings. A dowel that won't enter even +0.7 is oversize or swollen; one that rattles in +0.1 is sanded, so use the clamps or shims below.
 4. **Bushings and adapters** for your dowel sizes, once the gauge says the clearances are right.
 5. **Servo_Mount and Control_Pod** last. They are the long prints.
 
@@ -99,7 +101,7 @@ If a dowel has been sanded below its nominal size, use these instead of the plai
 | 1/4" sanded up to 1.5 mm | `Adapter_Clamp_025` + `Clamp_025_cap` | 2 × M3 × 10 flat head thread-forming | Same design, on a 20 mm body. |
 | 3/4" sanded | `Adapter_075_Sleeved` + one `Shim_075_for_…` | the two #4 × 3/8" wood screws | A larger bore takes a slit sleeve; the shim's holes line up with the adapter's screw holes. |
 
-**Shims:** measure the dowel and print the shim closest to it: 19.0, 18.5, 18.0 or 17.5 mm. For any other size, set `shim_dowel` in Fusion and re-export. Put the slit away from the screw holes, line up the holes, slide the dowel in, then drive the two wood screws through.
+**Shims:** measure the dowel and print the shim closest to it: 19.0, 18.5, 18.0 or 17.5 mm. For any other size, set `shim_dowel` in SolidCraft and re-export. Put the slit away from the screw holes, line up the holes, slide the dowel in, then drive the two wood screws through.
 
 **Clamps:** fit the cap loosely before sliding onto the shaft. Turn the adapter by hand so each screw faces an open end of the mount, then tighten evenly until the gap closes on the dowel. Before turning the shaft, tighten both screws until their heads sit below the cap's surface. The clamp body and cap stay within 13.25 mm of the axis, but the 5/8 clamp's screw heads reach 13.4 mm even when tight, and a head backed out more than about 4 mm hits the mount's side wall.
 

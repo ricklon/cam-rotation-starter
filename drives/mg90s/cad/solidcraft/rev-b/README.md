@@ -9,7 +9,7 @@ This is where the MG90S's printed parts are edited. The [v52 port](../README.md)
 | `MG90S rev B.solidcraft` | The design: `Servo_Mount`, `Control_Pod`, `Electronics_Cover` and the [shared parts](#the-shared-parts), each in its own component, driven by one set of 162 user parameters. It's saved without a body cache, so SolidCraft rebuilds the bodies on opening. |
 | `servo_mount.js`, `control_pod.js`, `electronics_cover.js`, `shared_parts.js` | Each part's parameters (with comments) and features |
 | `build.js`, `lib.js` | Write `mg90s_rev_b.commands.json`, the command script that builds the design |
-| `export_stl.json` | Exports rev B's mount, pod and cover to [`../../stl/raw`](../../stl/README.md#rev-b) (see [Print files](#print-files)) |
+| `export_stl.json` | Exports every part's print file to [`../../stl/raw`](../../stl/README.md#rev-b) (see [Print files](#print-files)) |
 | `perfboard.js` | The [perfboard layout](../../../docs/perfboard.md) as data: checks its nets and draws `docs/images/perfboard.svg` |
 
 ## Changing it
@@ -105,18 +105,17 @@ The parts rev A and rev B both use, rebuilt from Fusion's user parameters and ex
 
 ## Print files
 
-`Servo_Mount_RevB`, `Control_Pod_RevB` and `Electronics_Cover_RevB` are in [`../../stl`](../../stl/README.md#rev-b), beside the rev A parts. Rev A's files keep their names until the wiring and assembly pages switch over. To make them again after a change, from this folder:
+Every print file in [`../../stl`](../../stl/README.md) comes from this design except rev A's `Servo_Mount`, `Control_Pod` and `Panel_Fit_Coupon`. Rev B's mount, pod and cover are `Servo_Mount_RevB`, `Control_Pod_RevB` and `Electronics_Cover_RevB`, beside the rev A parts, whose files keep their names until the wiring and assembly pages switch over. `export_stl.json` writes the four shims by setting `shim_dowel` to 19.0, 18.5, 18.0 and 17.5 mm in turn, then back to 18.5. To make them all again after a change, from this folder:
 
 ```sh
 solidcraft-cli run export_stl.json --in "MG90S rev B.solidcraft" --script-relative
 python3 ../../fusion/orient_stl.py
 ```
 
-The STL chord tolerance is 0.05 mm. The meshes are closed, with every edge shared by exactly two triangles, and each is within 0.05% of the design's volume (a little over, because the facets of each hole lie inside its circle). [`orient_stl.py`](../../fusion/orient_stl.py) lays the mount wall face down, as before (the perfboard gussets are there for that), the pod front panel down and the cover top down.
+The STL chord tolerance is 0.02 mm, so a printed bore comes out at most 0.04 mm tight from the facets, well inside a printer's tolerance. At 0.05 mm it would have been 0.1 mm, a third of `fit_clear`. SolidCraft adds triangles on flat faces that Fusion leaves bare, so its files are about three times the size of Fusion's for the same accuracy (the shared parts: 8.5 MB against 2.8 MB). The meshes are closed, with every edge shared by exactly two triangles. [`orient_stl.py`](../../fusion/orient_stl.py) lays the mount wall face down, as before (the perfboard gussets are there for that), the pod front panel down and the cover top down.
 
 ## Not done yet
 
 - **The perfboard layout is done** ([perfboard.md](../../../docs/perfboard.md), 2026-12-04), but the wiring page, cut list and schematic still describe the loose-wired drive until rev B is built.
 - **A test fit.** The cover clears the mount and the pod in CAD, but nothing has been built on a real rev B mount and board.
-- **The shared parts' print files** still come from Fusion. They match this design except for the adapters' countersinks and the gauges' label font. Export them from here once the gauges' labels have been checked on a print.
 - **A panel fit coupon for rev B**, testing only the button hole and its nut against the side wall.
