@@ -47,3 +47,5 @@ python3 cad/fusion/orient_stl.py
 ```
 
 Rev B's parts come from SolidCraft instead: see [`solidcraft/rev-b`](solidcraft/rev-b/README.md#print-files). For each part it tries the sensible orientations, keeps the one with the most flat contact on the bed (which also needs the least support), drops it to z = 0, centres it, and updates the parts table in `stl/README.md`.
+
+**`fusion/preview_stl.py`** then draws `stl/print_orientation_preview.png`: every print file on its bed, labelled from that parts table (`uv run --no-project --with pyvista --with matplotlib --with pillow python cad/fusion/preview_stl.py`).

@@ -33,7 +33,7 @@ Exported from the SolidCraft design [`../solidcraft/rev-b`](../solidcraft/rev-b/
 | Shim_075_for_17p5mm | shim for 17.5 mm dowel, on end | 21.5 × 21.5 × 17.5 | 115 |
 <!-- /parts -->
 
-All files were checked: watertight, no non-manifold edges, and volumes match the design. `print_orientation_preview.png` shows how each sits on the bed. `raw/` holds the same parts in the model's coordinates, if you'd rather orient them yourself.
+All files were checked: watertight, no non-manifold edges, and volumes match the design. [`print_orientation_preview.png`](print_orientation_preview.png) shows how each sits on the bed; [`../fusion/preview_stl.py`](../fusion/preview_stl.py) draws it from these files, so run it after `orient_stl.py`. `raw/` holds the same parts in the model's coordinates, if you'd rather orient them yourself.
 
 **Updated 2026-12-04: the shared parts now come from SolidCraft.** The adapters, clamps and caps, shims, bushings, fit-test coupon and dowel gauges are exported from the [SolidCraft design](../solidcraft/rev-b/README.md#the-shared-parts), built from Fusion's parameters. They're the same parts: each file's volume is within 0.14% of the Fusion file it replaces, the adapters' countersinks differ by up to 0.27 mm, and the gauges' labels are in a slightly different font. Nothing needs reprinting. One change: both clamp caps now lie split face down, as the [clamp notes](#sanded-dowels-clamps-and-shims) say; the Fusion files had them standing on end.
 
@@ -50,7 +50,6 @@ All files were checked: watertight, no non-manifold edges, and volumes match the
 - **Print settings:** print the mount and the pod as rev A's. Print the cover top down at 0.2 mm, with 3 walls, 20% infill and no supports.
 - **Hardware:** the cover takes three M2 × 20 pan-head screws through its posts and the board into the mount, and RV1's nut on the outside of its knob wall.
 
-`print_orientation_preview.png` doesn't show the rev B parts.
 
 The parameters named below (`fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel`) are also in the SolidCraft design, [`rev-b`](../solidcraft/rev-b/README.md#the-shared-parts), under the same names. After changing one, export and orient the files again as its [Print files](../solidcraft/rev-b/README.md#print-files) section shows.
 
