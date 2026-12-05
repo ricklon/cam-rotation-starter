@@ -39,6 +39,7 @@ PLAN = {
 PLAN['Servo_Mount_RevB'] = (FLIP, 'rev B: flange (wall face) down')
 PLAN['Control_Pod_RevB'] = (SIDE + FLIP, 'rev B: front panel down, open back up')
 PLAN['Electronics_Cover_RevB'] = (SIDE, 'rev B: top down, posts up')
+PLAN['Panel_Fit_Coupon_RevB'] = (SIDE, 'rev B: front panel down, like the pod')
 for _n, _d in (('19p0', '19.0'), ('18p5', '18.5'), ('18p0', '18.0'), ('17p5', '17.5')):
     PLAN['Shim_075_for_%smm' % _n] = (FLIP, 'shim for %s mm dowel, on end' % _d)
 

@@ -32,7 +32,7 @@ Print files and settings are in [`cad/stl`](../cad/stl/README.md).
 | `Control_Pod` | 1 | Front panel down |
 | `Adapter_075` / `Adapter_0625` / `Adapter_025` | 1 for your dowel | Spline end down |
 | `Bushing_075` / `Bushing_0625` / `Bushing_025` | 1 to match | Flange down |
-| `Panel_Fit_Coupon` | 1 | Test the button, switch and knob holes before printing the pod |
+| `Panel_Fit_Coupon` | 1 | Test the button, switch and knob holes before printing the pod (rev B: `Panel_Fit_Coupon_RevB`, the button hole only) |
 | `Fit_Test_Coupon` | 1 | Print first to check the spline fit |
 | `Dowel_Gauge_075` / `_0625` / `_025` | 1 for your dowel | Find the right socket and bushing clearance for your dowels |
 | Clamps, sleeved adapter, shims | optional | For sanded dowels; see [assembly](assembly.md#sanded-or-undersize-dowels) |
