@@ -23,6 +23,16 @@
   {
    "command": "file.export_stl",
    "params": {
+    "path": "../../stl/raw/Panel_Fit_Coupon_RevB.stl",
+    "bodies": [
+     "Panel_Fit_Coupon"
+    ],
+    "chord": 0.02
+   }
+  },
+  {
+   "command": "file.export_stl",
+   "params": {
     "path": "../../stl/raw/Electronics_Cover_RevB.stl",
     "bodies": [
      "Electronics_Cover"

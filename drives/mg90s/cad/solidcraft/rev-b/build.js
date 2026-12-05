@@ -4,7 +4,7 @@
 //   node build.js   -> mg90s_rev_b.commands.json
 // A parameter both parts declare must have the same expression in both, or this stops.
 const { script } = require('./lib');
-const parts = [require('./servo_mount'), require('./control_pod'), require('./electronics_cover'), require('./shared_parts')];
+const parts = [require('./servo_mount'), require('./control_pod'), require('./panel_fit_coupon'), require('./electronics_cover'), require('./shared_parts')];
 
 const P = [], seen = new Map();
 for (const part of parts)

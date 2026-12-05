@@ -26,6 +26,7 @@ Exported from the SolidCraft design [`../solidcraft/rev-b`](../solidcraft/rev-b/
 | Servo_Mount_RevB | rev B: flange (wall face) down | 109.0 × 47.2 × 48.6 | 3505 |
 | Control_Pod_RevB | rev B: front panel down, open back up | 39.2 × 38.0 × 24.0 | 1026 |
 | Electronics_Cover_RevB | rev B: top down, posts up | 55.2 × 42.1 × 12.5 | 2052 |
+| Panel_Fit_Coupon_RevB | rev B: front panel down, like the pod | 27.0 × 10.0 × 24.0 | 270 |
 | Shim_075_for_19p0mm | shim for 19.0 mm dowel, on end | 21.5 × 21.5 × 17.5 | 73 |
 | Shim_075_for_18p5mm | shim for 18.5 mm dowel, on end | 21.5 × 21.5 × 17.5 | 88 |
 | Shim_075_for_18p0mm | shim for 18.0 mm dowel, on end | 21.5 × 21.5 × 17.5 | 102 |
@@ -42,7 +43,7 @@ All files were checked: watertight, no non-manifold edges, and volumes match the
 
 ## Rev B
 
-`Servo_Mount_RevB`, `Control_Pod_RevB` and `Electronics_Cover_RevB` are for [rev B](../../docs/perfboard.md), with the electronics on a perfboard. They come from SolidCraft ([`../solidcraft/rev-b`](../solidcraft/rev-b/README.md#print-files)), not Fusion. Every other part here is the same for rev A and rev B.
+`Servo_Mount_RevB`, `Control_Pod_RevB`, `Electronics_Cover_RevB` and `Panel_Fit_Coupon_RevB` are for [rev B](../../docs/perfboard.md), with the electronics on a perfboard. They come from SolidCraft ([`../solidcraft/rev-b`](../solidcraft/rev-b/README.md#print-files)), not Fusion. Every other part here is the same for rev A and rev B.
 
 - **Which to print:** the files without `_RevB` are rev A, the loose-wired XIAO that the [wiring page](../../docs/wiring.md) and [assembly guide](../../docs/assembly.md) still describe. Print one set or the other.
 - **Not test-fitted:** nothing in rev B has been built yet, and RV1's body size and C3's position are assumed. The N20's `N20_Electronics_Cover` also fits a rev B board (its motor-cable notch unused).
@@ -55,7 +56,7 @@ The parameters named below (`fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel
 
 ## Print order for a fit test
 
-1. **Panel_Fit_Coupon**: a slice of the control pod with the button, switch and pot holes and the wall next to the button nut, printed the same way up as the pod. Fit all three controls and tighten the button's nut: it has only 0.2 mm to spare against the side wall. If anything is tight, fix it before printing the full pod (see "If the panel coupon doesn't fit" below).
+1. **Panel_Fit_Coupon**: a slice of the control pod with the button, switch and pot holes and the wall next to the button nut, printed the same way up as the pod. Fit all three controls and tighten the button's nut: it has only 0.2 mm to spare against the side wall. If anything is tight, fix it before printing the full pod (see "If the panel coupon doesn't fit" below). For rev B print **Panel_Fit_Coupon_RevB** instead: the bottom of the rev B pod, with only the button hole. Fit the button and tighten its nut: it has about 0.1 mm to spare against the +X wall.
 2. **Fit_Test_Coupon** next; it is the quickest print. Push it onto the servo spline: the pocket that grips without forcing should be the 5.0 mm one the adapters use (`spline_dia`). If a different pocket fits best, change `spline_dia` in SolidCraft and re-export the adapters.
 3. **Dowel_Gauge_075 / _0625 / _025**, one strip per dowel size you have. Each strip has six holes, labelled with how much bigger than the nominal dowel they are: +0.1, +0.2, **+0.3 A**, +0.4, **+0.5 B**, +0.7 mm. Try a real dowel in each:
    - **A** is the adapter socket clearance (`fit_clear`). The dowel should push in snugly by hand.

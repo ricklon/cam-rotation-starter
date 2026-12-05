@@ -1,13 +1,13 @@
 # MG90S rev B in SolidCraft
 
-Every printed part of the MG90S drive, built natively in SolidCraft from user parameters: rev B's mount, control pod and electronics cover, and the parts rev A and rev B share (the adapters, clamps, sleeved adapter and shim, bushings, fit-test coupon and dowel gauges). Rev B puts the electronics on the N20's perfboard (see [change request item 6](../../../docs/change-request-rev-b.md#6-perfboard-and-esp32-c6-super-mini)). The mount loses every cut the loose-wired boards needed and gains the N20's perfboard seat. Built with solidcraft-cli 0.54.1 on 2026-12-03.
+Every printed part of the MG90S drive, built natively in SolidCraft from user parameters: rev B's mount, control pod, electronics cover and panel fit coupon, and the parts rev A and rev B share (the adapters, clamps, sleeved adapter and shim, bushings, fit-test coupon and dowel gauges). Rev B puts the electronics on the N20's perfboard (see [change request item 6](../../../docs/change-request-rev-b.md#6-perfboard-and-esp32-c6-super-mini)). The mount loses every cut the loose-wired boards needed and gains the N20's perfboard seat. Built with solidcraft-cli 0.54.1 on 2026-12-03.
 
 This is where the MG90S's printed parts are edited. The [v52 port](../README.md) is kept only as the record of Fusion version 52, the last MG90S design in Fusion: it still has rev A's mount and pod, with all their history.
 
 | File | What |
 |---|---|
-| `MG90S rev B.solidcraft` | The design: `Servo_Mount`, `Control_Pod`, `Electronics_Cover` and the [shared parts](#the-shared-parts), each in its own component, driven by one set of 162 user parameters. It's saved without a body cache, so SolidCraft rebuilds the bodies on opening. |
-| `servo_mount.js`, `control_pod.js`, `electronics_cover.js`, `shared_parts.js` | Each part's parameters (with comments) and features |
+| `MG90S rev B.solidcraft` | The design: `Servo_Mount`, `Control_Pod`, `Panel_Fit_Coupon`, `Electronics_Cover` and the [shared parts](#the-shared-parts), each in its own component, driven by one set of 164 user parameters. It's saved without a body cache, so SolidCraft rebuilds the bodies on opening. |
+| `servo_mount.js`, `control_pod.js`, `panel_fit_coupon.js`, `electronics_cover.js`, `shared_parts.js` | Each part's parameters (with comments) and features |
 | `build.js`, `lib.js` | Write `mg90s_rev_b.commands.json`, the command script that builds the design |
 | `export_stl.json` | Exports every part's print file to [`../../stl/raw`](../../stl/README.md#rev-b) (see [Print files](#print-files)) |
 | `perfboard.js` | The [perfboard layout](../../../docs/perfboard.md) as data: checks its nets and draws `docs/images/perfboard.svg` |
@@ -52,6 +52,8 @@ The fillets and chamfers pick their edges by points written as numbers in `servo
   - One of the two overlapping wire notches. The remaining notch is one rectangle covering both.
   - The direction switch and speed pot holes in the front panel (2026-12-04): the switch is dropped and the knob moves onto the perfboard ([change request items 7 and 8](../../../docs/change-request-rev-b.md#7-the-direction-switch)).
 - **Kept:** the 12 mm button in the bottom wall.
+
+**`Panel_Fit_Coupon`**, 3 features (new, 2026-12-04): the bottom 10 mm of the pod (`coupon_h`), with the button hole in its bottom wall and the side walls and front panel round it, built from the pod's own parameters, so it follows them. It stands `coupon_dx` (45 mm) along X from the pod. It leaves out the pod's back frame and wire notch, which the button doesn't touch. The button's centre is 7 mm from the inside of the +X wall, so its 13.8 mm nut has about 0.1 mm to spare there; the front panel and the open back are 10 and 12 mm away. Volume 2,198.20 mm³, as worked out from its sizes; it doesn't interfere with any other part.
 
 ## The electronics cover
 
@@ -101,11 +103,11 @@ The parts rev A and rev B both use, rebuilt from Fusion's user parameters and ex
 - **Checked:**
   - Against the rev B mount, pod and cover, none of these parts interferes (`inspect.interference`), at the defaults or with the parameters changed. The adapters and clamps sit on the same axis, one inside another, so they're checked against the mount, not each other.
   - `fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel` and `bush_od` were changed and set back in one run, then `dowel_large`, `socket_depth`, `wall`, `clamp_gap` and `grip_z1` in another. Every part rebuilt without an error and followed (the mount's bore with the bushings, the 3/4 gauge's holes and labels with the dowel), and every volume came back exactly.
-- **Not ported:** rev A's `Panel_Fit_Coupon`, which tests the pod's button, switch and pot holes. Rev B's pod has only the button. Its print file is still Fusion's.
+- **Not ported:** rev A's `Panel_Fit_Coupon`, which tests the pod's button, switch and pot holes. Its print file is still Fusion's. Rev B's pod has only the button, and has [its own coupon](#what-changed-from-fusion-version-52).
 
 ## Print files
 
-Every print file in [`../../stl`](../../stl/README.md) comes from this design except rev A's `Servo_Mount`, `Control_Pod` and `Panel_Fit_Coupon`. Rev B's mount, pod and cover are `Servo_Mount_RevB`, `Control_Pod_RevB` and `Electronics_Cover_RevB`, beside the rev A parts, whose files keep their names until the wiring and assembly pages switch over. `export_stl.json` writes the four shims by setting `shim_dowel` to 19.0, 18.5, 18.0 and 17.5 mm in turn, then back to 18.5. To make them all again after a change, from this folder:
+Every print file in [`../../stl`](../../stl/README.md) comes from this design except rev A's `Servo_Mount`, `Control_Pod` and `Panel_Fit_Coupon`. Rev B's mount, pod, cover and panel fit coupon are `Servo_Mount_RevB`, `Control_Pod_RevB`, `Electronics_Cover_RevB` and `Panel_Fit_Coupon_RevB`, beside the rev A parts, whose files keep their names until the wiring and assembly pages switch over. `export_stl.json` writes the four shims by setting `shim_dowel` to 19.0, 18.5, 18.0 and 17.5 mm in turn, then back to 18.5. To make them all again after a change, from this folder:
 
 ```sh
 solidcraft-cli run export_stl.json --in "MG90S rev B.solidcraft" --script-relative
@@ -118,4 +120,3 @@ The STL chord tolerance is 0.02 mm, so a printed bore comes out at most 0.04 mm 
 
 - **The perfboard layout is done** ([perfboard.md](../../../docs/perfboard.md), 2026-12-04), but the wiring page, cut list and schematic still describe the loose-wired drive until rev B is built.
 - **A test fit.** The cover clears the mount and the pod in CAD, but nothing has been built on a real rev B mount and board.
-- **A panel fit coupon for rev B**, testing only the button hole and its nut against the side wall.

@@ -659,6 +659,22 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "coupon_h",
+    "expression": "10 mm",
+    "comment": "panel fit coupon: height from the outside of the bottom wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "coupon_dx",
+    "expression": "45 mm",
+    "comment": "panel fit coupon: offset along X from the pod, to stand clear of it"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "pb_t",
     "expression": "1.6 mm",
     "comment": "perfboard thickness"
@@ -2069,6 +2085,64 @@
      "((half_w - 1 mm) + (half_w + notch_depth))/2",
      "((notch_z0) + (notch_z1))/2"
     ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Panel_Fit_Coupon"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Coupon shell",
+    "operation": "new",
+    "length": "(coupon_dx + shell_x1) - (coupon_dx + shell_x0)",
+    "width": "(pod_front) - (half_w)",
+    "height": "(shell_z0 + coupon_h) - (shell_z0)",
+    "center": [
+     "((coupon_dx + shell_x0) + (coupon_dx + shell_x1))/2",
+     "((half_w) + (pod_front))/2",
+     "((shell_z0) + (shell_z0 + coupon_h))/2"
+    ],
+    "body_name": "Panel_Fit_Coupon"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Coupon inside",
+    "operation": "cut",
+    "length": "(coupon_dx + shell_x1 - pod_wall) - (coupon_dx + shell_x0 + pod_wall)",
+    "width": "(pod_front - panel_t) - (half_w - 1 mm)",
+    "height": "(shell_z0 + coupon_h + 1 mm) - (shell_z0 + pod_wall)",
+    "center": [
+     "((coupon_dx + shell_x0 + pod_wall) + (coupon_dx + shell_x1 - pod_wall))/2",
+     "((half_w - 1 mm) + (pod_front - panel_t))/2",
+     "((shell_z0 + pod_wall) + (shell_z0 + coupon_h + 1 mm))/2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Coupon button hole",
+    "operation": "cut",
+    "diameter": "btn12_hole",
+    "height": "pod_wall + 2 mm",
+    "base": [
+     "coupon_dx + btn12_x",
+     "btn12_y",
+     "shell_z0 - 1 mm"
+    ],
+    "axis": "Z"
    }
   },
   {
