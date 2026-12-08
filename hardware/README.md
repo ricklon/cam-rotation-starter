@@ -20,7 +20,7 @@ Every fastener in the Fusion model, with its source and fit. McMaster STEP files
 
 ## Check the horn screw when the servo arrives
 
-Tower Pro doesn't publish the horn screw size, and clones vary (M2 × 4 is common, M1.7 × 3 turns up too). Measure it with calipers and update these Fusion parameters; the model rebuilds:
+Tower Pro doesn't publish the horn screw size, and clones vary (M2 × 4 is common, M1.7 × 3 turns up too). Measure it with calipers. These parameters of the MG90S's rev A Fusion model describe it there; no printed part depends on them, and that model is frozen, so they're a record of the screw rather than something to change:
 
 - `hs_thread`: thread diameter (2.0 mm)
 - `hs_len`: length under the head (4.0 mm)

@@ -11,7 +11,7 @@ The design lives in Autodesk Fusion, as the document *Cam Rotation N20* in Movem
 
 ## Opening the parametric model
 
-Import `step/cam-rotation-n20.f3d` into Fusion (File → Open → Open from my computer). It keeps the MG90S drive's user parameters (see [the MG90S CAD notes](../../mg90s/cad/README.md#opening-the-parametric-model)); the parameters added for the N20 are listed under [Fusion design](../README.md#fusion-design) in this drive's README.
+Import `step/cam-rotation-n20.f3d` into Fusion (File → Open → Open from my computer). It keeps the MG90S drive's user parameters (see [the MG90S's Fusion model](../../mg90s/cad/README.md#rev-as-fusion-model) and the shared parameters [above it](../../mg90s/cad/README.md#changing-the-design)); the parameters added for the N20 are listed under [Fusion design](../README.md#fusion-design) in this drive's README.
 
 ## Scripts
 

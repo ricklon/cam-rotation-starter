@@ -1,6 +1,6 @@
 # Print files
 
-Exported from the SolidCraft design [`../solidcraft/rev-b`](../solidcraft/rev-b/README.md#print-files), except rev A's `Servo_Mount`, `Control_Pod` and `Panel_Fit_Coupon`, which come from Fusion. All are oriented for printing (z = 0 is the bed) by [`../fusion/orient_stl.py`](../fusion/orient_stl.py), and all are binary STL in millimetres.
+Exported from the SolidCraft design [`../solidcraft/rev-b`](../solidcraft/rev-b/README.md#print-files), except rev A's `Servo_Mount`, `Control_Pod` and `Panel_Fit_Coupon`, which come from rev A's Fusion design, frozen at version 53. All are oriented for printing (z = 0 is the bed) by [`../fusion/orient_stl.py`](../fusion/orient_stl.py), and all are binary STL in millimetres.
 
 <!-- parts -->
 | Part | Orientation | Size on bed (mm) | Bed contact (mm²) |
@@ -51,7 +51,7 @@ All files were checked: watertight, no non-manifold edges, and volumes match the
 - **Hardware:** the cover takes three M2 × 20 pan-head screws through its posts and the board into the mount, and RV1's nut on the outside of its knob wall.
 
 
-The parameters named below (`fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel`) are also in the SolidCraft design, [`rev-b`](../solidcraft/rev-b/README.md#the-shared-parts), under the same names. After changing one, export and orient the files again as its [Print files](../solidcraft/rev-b/README.md#print-files) section shows.
+The parameters named below (`fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel`, `btn12_hole`, `btn12_x`) are user parameters of the SolidCraft design, [`rev-b`](../solidcraft/rev-b/README.md#the-shared-parts). After changing one, export and orient the files again as its [Print files](../solidcraft/rev-b/README.md#print-files) section shows.
 
 ## Print order for a fit test
 
@@ -118,4 +118,4 @@ Print caps split face down. Print the clamp bodies, sleeved adapter and shims st
 | Switch or pot won't go in | Ream the hole, or raise `pod_sw_hole` (6.2 mm) or `pod_pot_hole` (7.2 mm) by 0.2 mm. |
 | Everything loose | Your printer prints holes large; lower the hole parameters, or reduce the slicer's hole compensation. |
 
-Change the parameter in Fusion, then re-export the pod and the coupon.
+On rev B, change `btn12_hole` or `btn12_x` in the SolidCraft design, then export the pod and the coupon again. Rev A's pod is frozen in Fusion, so for rev A ream the hole or turn the nut instead.

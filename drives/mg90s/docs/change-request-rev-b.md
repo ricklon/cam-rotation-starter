@@ -8,7 +8,7 @@ Findings from the MG90S's own first build, still in progress, belong here too. A
 
 ## Part 1: fixes to carry over
 
-Small changes to the mount and its print files. Each can be checked with a coupon before a full mount is printed. Suggested as one Fusion version.
+Small changes to the mount and its print files. Each can be checked with a coupon before a full mount is printed. Suggested as one change to the design.
 
 | # | Change | Why (from the N20) | What to do on the MG90S |
 |---|---|---|---|
@@ -22,7 +22,7 @@ After part 1: re-run `wires.py` for any moved wire and update [`cut-list.csv`](c
 
 ## Part 2: decisions to make
 
-Each of these changes how the drive is built, not just how it fits. Decide them before starting the Fusion work, because 6 changes where most of part 1 lands.
+Each of these changes how the drive is built, not just how it fits. Decide them before starting the CAD work, because 6 changes where most of part 1 lands.
 
 ### 6. Perfboard and ESP32-C6 Super Mini
 
@@ -84,12 +84,14 @@ Record what the first MG90S build turns up here: what didn't fit, what was hard 
 |---|---|---|
 | | | |
 
-## Checklist for the Fusion work
+## Checklist for the CAD work
+
+The design moved to SolidCraft on 2026-12-07 ([`cad/solidcraft/rev-b`](../cad/solidcraft/rev-b/README.md)); Fusion's *Cam Rotation Starter* is frozen at version 53 as rev A's record.
 
 - [ ] Decide 6–10, and whether to do 12.
-- [ ] Part 1 changes (or the perfboard design, if 6 is yes) in *Cam Rotation Starter*, as one new version.
-- [ ] `design.snapshots.add()` after moving any occurrence.
+- [ ] Part 1 changes (or the perfboard design, if 6 is yes) in the SolidCraft design.
+- [ ] `inspect.interference` across the design after moving anything.
 - [ ] Clearances: the 13.5 mm swept radius around the servo axis, the pod's 23 × 34 × 22 mm interior.
-- [ ] `wires.py`, the cut list, the wire list and the schematic (bump the REV).
-- [ ] STLs through `orient_stl.py`; re-render the changed images with `photo.py` / `steps.py`.
-- [ ] Update [`cad/README.md`](../cad/README.md) with the Fusion version, and tag `v1.1-mg90s` (or `v2.0-mg90s` if 6 is yes) once a unit is built from it.
+- [ ] The cut list, the wire list and the schematic (bump the REV). `wires.py` works on rev A's Fusion design only.
+- [ ] STLs through `export_stl.json` and `orient_stl.py`, then `preview_stl.py`. New images for rev B: `photo.py` / `steps.py` work on rev A's Fusion design only.
+- [ ] Update [`cad/README.md`](../cad/README.md) with the design's commit, and tag `v1.1-mg90s` (or `v2.0-mg90s` if 6 is yes) once a unit is built from it.
