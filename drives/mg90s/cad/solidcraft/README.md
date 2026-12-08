@@ -31,7 +31,7 @@ None of the N20's workarounds were needed. On 0.54.1 that drive's repros all bui
 
 ## What it isn't yet
 
-- **Not parametric.** The pipeline copies Fusion's features as numbers in world space, not as expressions. `spline_dia`, `fit_clear`, `hole_clear` and the other [user parameters](../README.md#opening-the-parametric-model) don't drive these parts. To change one, change it in Fusion and run the pipeline again.
+- **Not parametric.** The pipeline copies Fusion's features as numbers in world space, not as expressions. `spline_dia`, `fit_clear`, `hole_clear` and the other [user parameters](../README.md#changing-the-design) don't drive these parts. They're changed in the [rev B design](rev-b/README.md) instead.
 - **No bought parts.** `export22.py` can export them from Fusion, but several are third-party models (the XIAO, the MG90S, McMaster screws), under their own terms, so they are not in the repository.
 - **One shim.** Fusion holds one 3/4" shim, at the default `shim_dowel` of 18.5 mm; the other three shim STLs are that part at other values.
 

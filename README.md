@@ -35,7 +35,7 @@ Both run from any USB-C charger through a PD trigger board set to 5 V, on a Seee
 
 ```
 drives/
-  mg90s/      MG90S servo drive: cad/ (Fusion exports, STLs, scripts) and docs/ (parts, wiring, assembly, images)
+  mg90s/      MG90S servo drive: cad/ (SolidCraft design, rev A's Fusion exports, STLs, scripts) and docs/ (parts, wiring, assembly, images)
   n20/        N20 gearmotor drive: same layout, being designed
 firmware/     ESP-IDF firmware and the Vite web app it serves (shared by all drives)
 hardware/     fastener list and McMaster STEP models (shared)
@@ -59,7 +59,7 @@ CI only runs what a change touches. The docs check (links, anchors, story JSON, 
 ## Versions
 
 - Each drive's releases are tagged `vMAJOR.MINOR-<drive>`, for example `v1.0-mg90s`.
-- The Fusion design for each drive is its own document in the owner's Fusion project (MovementStudy › Cam Rotation Tool). Each drive's `cad/README.md` names the document and the Fusion version a tag was cut from.
+- The N20's design is its own document in the owner's Fusion project (MovementStudy › Cam Rotation Tool). The MG90S's design is in SolidCraft, in [`drives/mg90s/cad/solidcraft/rev-b`](drives/mg90s/cad/solidcraft/rev-b/README.md); its Fusion document is frozen as rev A's record. Each drive's `cad/README.md` names the design and the version a tag was cut from.
 
 ## License
 

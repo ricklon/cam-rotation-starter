@@ -5,7 +5,7 @@ The original Cam Rotation Starter drive: an MG90S continuous-rotation micro serv
 ![X-ray view of the drive unit: a 3D-printed mount with the servo, the adapter that grips the dowel, the electronics on one side and the control pod on the other.](docs/images/xray_minusY.png)
 
 - **Release:** [`v1.0-mg90s`](https://github.com/ricklon/cam-rotation-starter/releases/tag/v1.0-mg90s)
-- **Fusion design:** *Cam Rotation Starter* in MovementStudy › Cam Rotation Tool
+- **Design:** SolidCraft, in [`cad/solidcraft/rev-b`](cad/solidcraft/rev-b/README.md), since 2026-12-07. Rev A's Fusion design, *Cam Rotation Starter* in MovementStudy › Cam Rotation Tool, is frozen at version 53 as its record (see [cad/README.md](cad/README.md)).
 
 ## Start here
 
@@ -37,6 +37,6 @@ The original Cam Rotation Starter drive: an MG90S continuous-rotation micro serv
 ## Folder layout
 
 ```
-cad/     Fusion exports (STEP + .f3d), print-ready STLs, Fusion and STL scripts
+cad/     the SolidCraft design, print-ready STLs, rev A's Fusion exports (STEP + .f3d), Fusion and STL scripts
 docs/    parts, BOM, wiring, cut list, assembly guide, rendered images and schematic
 ```

@@ -31,6 +31,6 @@ cd web && npm run build               # bundle + gzip into ../data/www
 For UI changes, run `npm run dev` with `CAMBOX=http://<box>` against real hardware, or mock `/api/*` and `/ws` (Playwright `page.route` + `page.route_web_socket` works well). Test at 390 px wide.
 
 ## Hardware context
-The mechanical design (Fusion 360: "Cam Rotation Starter") mounts an MG90S-class 360° servo on the outside of a box wall. It drives 1/4" or 3/4" dowel camshafts through printed adapters. The power path is a USB-C PD trigger set to 5 V, then a Schottky diode and a bulk capacitor, then the servo and the XIAO's 5V pin. A long story at high speed can stall a small servo on a heavy cam, so be conservative about defaults that increase torque demand (e.g. a higher `slew`).
+The mechanical design (SolidCraft, `drives/mg90s/cad/solidcraft/rev-b`; rev A frozen in Fusion 360 as "Cam Rotation Starter") mounts an MG90S-class 360° servo on the outside of a box wall. It drives 1/4" or 3/4" dowel camshafts through printed adapters. The power path is a USB-C PD trigger set to 5 V, then a Schottky diode and a bulk capacitor, then the servo and the XIAO's 5V pin. A long story at high speed can stall a small servo on a heavy cam, so be conservative about defaults that increase torque demand (e.g. a higher `slew`).
 
 This project is for teaching students to tell stories with cams and found objects, and for automating Sonia Yaco's hand-cranked cam pieces. Simple, legible behaviour beats clever behaviour.

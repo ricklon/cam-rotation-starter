@@ -2,7 +2,7 @@
 
 Every printed part of the MG90S drive, built natively in SolidCraft from user parameters: rev B's mount, control pod, electronics cover and panel fit coupon, and the parts rev A and rev B share (the adapters, clamps, sleeved adapter and shim, bushings, fit-test coupon and dowel gauges). Rev B puts the electronics on the N20's perfboard (see [change request item 6](../../../docs/change-request-rev-b.md#6-perfboard-and-esp32-c6-super-mini)). The mount loses every cut the loose-wired boards needed and gains the N20's perfboard seat. Built with solidcraft-cli 0.54.1 on 2026-12-03.
 
-This is where the MG90S's printed parts are edited. The [v52 port](../README.md) is kept only as the record of Fusion version 52, the last MG90S design in Fusion: it still has rev A's mount and pod, with all their history.
+This is the MG90S's design, where its printed parts are edited (since 2026-12-07). Fusion's *Cam Rotation Starter* is frozen at version 53 as the record of rev A, whose mount, pod and panel coupon exist only there. The [v52 port](../README.md) is kept as the record of Fusion version 52 in SolidCraft (version 53 has the same geometry): it still has rev A's mount and pod, with all their history.
 
 | File | What |
 |---|---|
@@ -87,7 +87,7 @@ Fusion's history built the cover the wrong way round, mirrored it, trimmed it an
 
 ## The shared parts
 
-The parts rev A and rev B both use, rebuilt from Fusion's user parameters and expressions, with Fusion's names. The expressions were read from *Cam Rotation Starter* version 53, and the parts checked against version 52's STEP. So `fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel` and the rest are changed here as the [print notes](../../stl/README.md) describe for Fusion. Each sits where it does in Fusion: the adapters and clamps on the servo axis, the bushings in the mount's bore, and the coupon and gauges off to one side.
+The parts rev A and rev B both use, rebuilt from Fusion's user parameters and expressions, with Fusion's names. The expressions were read from *Cam Rotation Starter* version 53, and the parts checked against version 52's STEP. So `fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel` and the rest are changed here as the [print notes](../../stl/README.md) describe. Each sits where it does in Fusion: the adapters and clamps on the servo axis, the bushings in the mount's bore, and the coupon and gauges off to one side.
 
 | Part | Features | Against Fusion's STEP (0.01 mm) |
 |---|---|---|
