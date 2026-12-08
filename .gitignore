@@ -9,6 +9,7 @@ firmware/web/node_modules/
 firmware/web/dist/
 # CAD scratch
 drives/*/cad/stl/raw/
+drives/mg90s/cad/stl/all.3mf
 __pycache__/
 *.pyc
 # OS
