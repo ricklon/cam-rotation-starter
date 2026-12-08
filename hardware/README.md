@@ -20,11 +20,12 @@ Every fastener in the Fusion model, with its source and fit. McMaster STEP files
 
 ## Check the horn screw when the servo arrives
 
-Tower Pro doesn't publish the horn screw size, and clones vary (M2 × 4 is common, M1.7 × 3 turns up too). Measure it with calipers. These parameters of the MG90S's rev A Fusion model describe it there; no printed part depends on them, and that model is frozen, so they're a record of the screw rather than something to change:
+Tower Pro doesn't publish the horn screw size, and clones vary (M2 × 4 is common, M1.7 × 3 turns up too). Measure it with calipers. The MG90S adapters' hole for it follows three parameters in the drive's [SolidCraft design](../drives/mg90s/cad/solidcraft/rev-b/README.md#the-shared-parts); if your screw doesn't fit, change them and export the adapters again:
 
-- `hs_thread`: thread diameter (2.0 mm)
-- `hs_len`: length under the head (4.0 mm)
-- `hs_head_dia`, `hs_head_h`: head size (4.0 × 1.4 mm)
+- `horn_screw_dia`: clearance hole through the adapter floor (2.2 mm)
+- `horn_head_dia`, `horn_head_depth`: counterbore for the head in the socket floor (4.5 × 1.5 mm)
+
+The MG90S's rev A Fusion model, now frozen, also models the screw itself, with `hs_thread` (2.0 mm), `hs_len` (3.8 mm under the head) and `hs_head_dia` × `hs_head_h` (4.0 × 1.4 mm). No printed part depends on those.
 
 If it's shorter than about 4 mm under the head, it will only catch 1–2 threads of the spline; use an M2 × 5 pan-head screw instead. Driving it needs a long, thin #0 or #1 Phillips, because the head sits at the bottom of the 18 mm socket.
 

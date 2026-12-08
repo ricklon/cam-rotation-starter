@@ -87,7 +87,7 @@ Fusion's history built the cover the wrong way round, mirrored it, trimmed it an
 
 ## The shared parts
 
-The parts rev A and rev B both use, rebuilt from Fusion's user parameters and expressions, with Fusion's names. The expressions were read from *Cam Rotation Starter* version 53, and the parts checked against version 52's STEP. So `fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel` and the rest are changed here as the [print notes](../../stl/README.md) describe for Fusion. Each sits where it does in Fusion: the adapters and clamps on the servo axis, the bushings in the mount's bore, and the coupon and gauges off to one side.
+The parts rev A and rev B both use, rebuilt from Fusion's user parameters and expressions, with Fusion's names. The expressions were read from *Cam Rotation Starter* version 53, and the parts checked against version 52's STEP. So `fit_clear`, `hole_clear`, `spline_dia`, `shim_dowel` and the rest are changed here as the [print notes](../../stl/README.md) describe. Each sits where it does in Fusion: the adapters and clamps on the servo axis, the bushings in the mount's bore, and the coupon and gauges off to one side.
 
 | Part | Features | Against Fusion's STEP (0.01 mm) |
 |---|---|---|

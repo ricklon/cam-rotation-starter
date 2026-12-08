@@ -38,8 +38,8 @@ Import `step/cam-rotation-starter.f3d` into Fusion (File → Open → Open from 
 
 | Parameter | Default | What it controls |
 |---|---|---|
-| `box_wall_thk` | 0.5 in | Thickness of the box wall the unit mounts on (positions the assembly) |
-| `hs_len` | 3.8 mm | Servo horn screw length under the head (measured; the modelled screw only) |
+| `box_wall_thk` | 0.5 in | Thickness of the modelled box wall the unit mounts on |
+| `hs_len` | 3.8 mm | Servo horn screw length under the head (measured), for the modelled screw; the adapters' hole for it follows `horn_screw_dia` and `horn_head_*` |
 | `c1_seat_dia`, `c1_seat_depth` | 8.0, 4.9 mm | Capacitor press-fit seat in the electronics-side wall |
 | `d1_seat_dia`, `d1_lead_slot`, `d1_lead_hole` | 2.9, 1.1, 1.0 mm | Diode channel on the inside of that wall, and the holes its leads go out through |
 

@@ -118,4 +118,4 @@ Print caps split face down. Print the clamp bodies, sleeved adapter and shims st
 | Switch or pot won't go in | Ream the hole, or raise `pod_sw_hole` (6.2 mm) or `pod_pot_hole` (7.2 mm) by 0.2 mm. |
 | Everything loose | Your printer prints holes large; lower the hole parameters, or reduce the slicer's hole compensation. |
 
-On rev B, change `btn12_hole` or `btn12_x` in the SolidCraft design, then export the pod and the coupon again. Rev A's pod is frozen in Fusion, so for rev A ream the hole or turn the nut instead.
+On rev B, change `btn12_hole` or `btn12_x` in the SolidCraft design, then export the pod and the coupon again. Rev A's pod is frozen in Fusion: ream the hole or turn the nut, or change the parameter in your own copy of [`../step/cam-rotation-starter.f3d`](../step/cam-rotation-starter.f3d) and export rev A's pod and coupon from it. `pod_sw_hole` and `pod_pot_hole` are only there, since rev B's pod has no switch or pot.
